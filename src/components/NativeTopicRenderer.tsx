@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
-import { Copy, Check, Info, AlertCircle, Code, FileText, ChevronDown, ChevronUp } from 'lucide-react';
+import { Copy, Check, Info, Code } from 'lucide-react';
 
 interface NativeTopicRendererProps {
   content: string;

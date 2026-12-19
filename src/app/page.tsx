@@ -39,7 +39,7 @@ const MODULES = [
 ];
 
 export default function Home() {
-  const { data: session } = authClient.useSession();
+  authClient.useSession();
   const [stats, setStats] = useState({
     completedTopics: 0,
     testsTaken: 0,

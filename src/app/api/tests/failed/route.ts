@@ -3,7 +3,7 @@ import { headers } from 'next/headers';
 import { neon } from '@neondatabase/serverless';
 import { auth } from '@/lib/auth/server';
 
-export async function GET(req: Request) {
+export async function GET() {
   try {
     const session = await auth.api.getSession({
       headers: await headers()

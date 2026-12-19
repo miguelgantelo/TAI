@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-import { Sparkles, RotateCw, CheckCircle, Brain, LogIn } from 'lucide-react';
+import { RotateCw, CheckCircle, Brain, LogIn } from 'lucide-react';
 import flashcardsData from '@/data/flashcards.json';
 import { getFlashcardProgress, saveFlashcardProgress, SM2Progress } from './actions';
 import { useRouter } from 'next/navigation';

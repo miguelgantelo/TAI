@@ -86,7 +86,7 @@ export default function PrivacyPage() {
           <ul className="list-disc pl-5 space-y-2">
             <li><strong>Acceso:</strong> solicitar copia de tus datos</li>
             <li><strong>Rectificación:</strong> corregir datos inexactos</li>
-            <li><strong>Supresión:</strong> solicitar eliminar datos ("derecho al olvido")</li>
+            <li><strong>Supresión:</strong> solicitar eliminar datos («derecho al olvido»)</li>
             <li><strong>Portabilidad:</strong> recibir datos en formato portable</li>
             <li><strong>Oposición:</strong> rechazar el procesamiento de datos</li>
             <li><strong>Revocación de Consentimiento:</strong> retirar consentimiento en cualquier momento</li>

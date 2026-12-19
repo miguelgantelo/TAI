@@ -9,10 +9,7 @@ import {
   CheckSquare,
   Sparkles,
   Trophy,
-  Star,
-  GraduationCap,
   ArrowRight,
-  Zap,
 } from 'lucide-react';
 
 const features = [

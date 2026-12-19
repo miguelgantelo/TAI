@@ -59,7 +59,7 @@ export default function TermsPage() {
         <section>
           <h2 className="text-xl font-semibold mt-6 mb-3">6. Disclaimer de Contenido</h2>
           <p>
-            El contenido educativo (preguntas, temario, respuestas) se proporciona "tal cual".
+            El contenido educativo (preguntas, temario, respuestas) se proporciona «tal cual».
             Aunque nos esforzamos por precisión, no garantizamos que sea completo ni que coincida
             exactamente con los exámenes oficiales de la AGE.
           </p>

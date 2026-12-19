@@ -3,7 +3,6 @@
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { BookX, ArrowRight, CheckCircle2 } from 'lucide-react';
-import questionsData from '@/data/questions.json';
 
 export default function FallosPage() {
   const [failedCount, setFailedCount] = useState<number | null>(null);

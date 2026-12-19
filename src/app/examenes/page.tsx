@@ -4,15 +4,9 @@ import React, { useState, Suspense } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { 
   CheckSquare, 
-  Clock, 
   Sparkles, 
-  HelpCircle, 
   RotateCcw, 
   Play, 
-  ShieldCheck, 
-  Zap, 
-  Database, 
-  Network,
   Award
 } from 'lucide-react';
 import topicsData from '@/data/topics.json';
