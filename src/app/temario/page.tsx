@@ -47,8 +47,8 @@ function TemarioContent() {
       {/* Header */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-black/[0.06] pb-5">
         <div>
-          <h1 className="text-3xl font-extrabold text-[#1c1c1e] tracking-tight flex items-center gap-3">
-            <BookOpen className="w-8 h-8 text-[#007aff]" />
+          <h1 className="text-3xl font-extrabold text-[var(--color-ink)] tracking-tight flex items-center gap-3">
+            <BookOpen className="w-8 h-8 text-[var(--color-accent)]" />
             Temario Oficial TAI
           </h1>
           <p className="text-zinc-500 text-sm mt-1">
@@ -64,21 +64,21 @@ function TemarioContent() {
             placeholder="Buscar tema por título o concepto..."
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            className="w-full pl-10 pr-4 py-2 bg-white border border-black/[0.08] rounded-xl text-sm text-[#1c1c1e] placeholder-zinc-400 focus:outline-none focus:border-[#007aff] transition-colors shadow-sm"
+            className="w-full pl-10 pr-4 py-2 bg-white border border-black/[0.08] rounded-xl text-sm text-[var(--color-ink)] placeholder-zinc-400 focus:outline-none focus:border-[var(--color-accent)] transition-colors shadow-sm"
           />
         </div>
       </div>
 
       {/* Block Segmented Control Tabs */}
-      <div className="flex items-center gap-1.5 overflow-x-auto pb-1 bg-black/[0.04] p-1.5 rounded-2xl w-fit">
+      <div className="flex items-center gap-1.5 overflow-x-auto pb-1 bg-black/[0.04] p-1.5 rounded-lg w-fit">
         {blocksList.map(b => (
           <button
             key={b}
             onClick={() => setSelectedBlock(b)}
             className={`px-4 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
               selectedBlock === b
-                ? 'bg-white text-[#007aff] shadow-sm font-bold'
-                : 'text-zinc-600 hover:text-[#1c1c1e]'
+                ? 'bg-white text-[var(--color-accent)] shadow-sm font-bold'
+                : 'text-zinc-600 hover:text-[var(--color-ink)]'
             }`}
           >
             {b}
@@ -107,8 +107,8 @@ function TemarioContent() {
               {/* Block Group Header */}
               <div className="flex items-center justify-between border-b border-black/[0.06] pb-3">
                 <div className="flex items-center gap-3">
-                  <div className="w-2.5 h-6 rounded-full bg-[#007aff]" />
-                  <h2 className="text-xl font-bold text-[#1c1c1e] tracking-tight">{blockName}</h2>
+                  <div className="w-2.5 h-6 rounded-full bg-[var(--color-accent)]" />
+                  <h2 className="text-xl font-bold text-[var(--color-ink)] tracking-tight">{blockName}</h2>
                 </div>
 
                 <div className="flex items-center gap-3">
@@ -117,7 +117,7 @@ function TemarioContent() {
                   </div>
                   <div className="w-24 h-2 rounded-full bg-black/[0.06] overflow-hidden">
                     <div 
-                      className="h-full bg-[#007aff] transition-all duration-300"
+                      className="h-full bg-[var(--color-accent)] transition-all duration-300"
                       style={{ width: `${percentBlock}%` }}
                     />
                   </div>
@@ -132,16 +132,16 @@ function TemarioContent() {
                     <Link
                       key={t.id}
                       href={`/temario/${t.id}`}
-                      className="system-card p-4 rounded-2xl flex items-center justify-between gap-4 group"
+                      className="system-card p-4 rounded-lg flex items-center justify-between gap-4 group"
                     >
                       <div className="flex items-center gap-4 min-w-0">
                         {/* Topic Index Pill */}
-                        <div className="w-8 h-8 rounded-xl bg-black/[0.04] border border-black/[0.06] flex items-center justify-center text-xs font-bold text-[#1c1c1e] shrink-0">
+                        <div className="w-8 h-8 rounded-xl bg-black/[0.04] border border-black/[0.06] flex items-center justify-center text-xs font-bold text-[var(--color-ink)] shrink-0">
                           {idx + 1}
                         </div>
 
                         <div className="min-w-0 space-y-0.5">
-                          <h3 className="text-sm font-bold text-[#1c1c1e] group-hover:text-[#007aff] transition-colors truncate">
+                          <h3 className="text-sm font-bold text-[var(--color-ink)] group-hover:text-[var(--color-accent)] transition-colors truncate">
                             {t.title}
                           </h3>
                           <div className="flex items-center gap-3 text-xs text-zinc-400">
@@ -168,7 +168,7 @@ function TemarioContent() {
                           )}
                         </button>
 
-                        <ChevronRight className="w-4 h-4 text-zinc-400 group-hover:translate-x-0.5 group-hover:text-[#007aff] transition-all" />
+                        <ChevronRight className="w-4 h-4 text-zinc-400 group-hover:translate-x-0.5 group-hover:text-[var(--color-accent)] transition-all" />
                       </div>
                     </Link>
                   );

@@ -130,12 +130,12 @@ export default function FlashcardsPage() {
           <LogIn className="w-10 h-10 text-[#ff3b30]" />
         </div>
         <div>
-          <h2 className="text-2xl font-bold text-[#1c1c1e]">Inicia sesión para continuar</h2>
+          <h2 className="text-2xl font-bold text-[var(--color-ink)]">Inicia sesión para continuar</h2>
           <p className="text-zinc-500 mt-2 max-w-md mx-auto">Tus repasos se guardan en la nube para asegurar que nunca pierdas tu progreso. Por favor, inicia sesión.</p>
         </div>
         <button 
           onClick={() => router.push('/login')}
-          className="px-6 py-3 bg-[#007aff] text-white font-bold rounded-xl shadow-lg shadow-[#007aff]/30"
+          className="px-6 py-3 bg-[var(--color-accent)] text-white font-bold rounded-xl  shadow-[var(--color-accent)]/30"
         >
           Ir a Iniciar Sesión
         </button>
@@ -148,19 +148,19 @@ export default function FlashcardsPage() {
   return (
     <div className="space-y-6 max-w-2xl mx-auto pb-8">
       {/* Header & Stats */}
-      <div className="system-card p-6 rounded-3xl">
+      <div className="system-card p-6 rounded-xl">
         <div className="flex items-center justify-between mb-4">
-          <h1 className="text-2xl font-extrabold text-[#1c1c1e] flex items-center gap-2">
-            <Brain className="w-6 h-6 text-[#007aff]" />
+          <h1 className="text-2xl font-extrabold text-[var(--color-ink)] flex items-center gap-2">
+            <Brain className="w-6 h-6 text-[var(--color-accent)]" />
             Repaso Espaciado (SM-2)
           </h1>
         </div>
         
         <div className="flex items-center gap-4 text-xs font-semibold">
-          <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-50 text-blue-600">
+          <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[var(--color-paper)] text-[var(--color-accent)]">
             <span>Nuevas: {stats.new}</span>
           </div>
-          <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-orange-50 text-orange-600">
+          <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[var(--color-paper)] text-[var(--color-accent)]">
             <span>Repaso: {stats.review}</span>
           </div>
           <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-green-50 text-green-600">
@@ -170,11 +170,11 @@ export default function FlashcardsPage() {
       </div>
 
       {isComplete ? (
-        <div className="system-card p-12 rounded-3xl text-center space-y-4">
+        <div className="system-card p-12 rounded-xl text-center space-y-4">
           <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
             <CheckCircle className="w-10 h-10 text-green-500" />
           </div>
-          <h2 className="text-2xl font-bold text-[#1c1c1e]">¡Todo al día!</h2>
+          <h2 className="text-2xl font-bold text-[var(--color-ink)]">¡Todo al día!</h2>
           <p className="text-zinc-500">Has repasado todas las tarjetas programadas para hoy. Vuelve mañana para continuar consolidando tu memoria.</p>
         </div>
       ) : (
@@ -182,7 +182,7 @@ export default function FlashcardsPage() {
           {/* Card Meta */}
           <div className="flex justify-between items-center px-2 text-xs font-bold text-zinc-400">
             <span>Tarjeta {currentIndex + 1} de {dueCards.length}</span>
-            <span className="text-[#007aff]">{dueCards[currentIndex].category}</span>
+            <span className="text-[var(--color-accent)]">{dueCards[currentIndex].category}</span>
           </div>
 
           {/* 3D Flip Card */}
@@ -190,25 +190,25 @@ export default function FlashcardsPage() {
             onClick={() => setIsFlipped(!isFlipped)}
             className="w-full min-h-[350px] cursor-pointer perspective-1000"
           >
-            <div className={`relative w-full min-h-[350px] rounded-3xl transition-transform duration-500 transform-style-3d shadow-sm ${
+            <div className={`relative w-full min-h-[350px] rounded-xl transition-transform duration-500 transform-style-3d shadow-sm ${
               isFlipped ? 'rotate-y-180' : ''
             }`}>
               {/* Front Face */}
-              <div className="absolute inset-0 bg-white p-8 rounded-3xl border border-black/[0.08] flex flex-col justify-between backface-hidden">
-                <div className="text-xs text-[#007aff] font-bold uppercase tracking-wider">Pregunta</div>
-                <div className="text-xl md:text-2xl font-bold text-[#1c1c1e] text-center py-8 leading-relaxed">
+              <div className="absolute inset-0 bg-white p-8 rounded-xl border border-black/[0.08] flex flex-col justify-between backface-hidden">
+                <div className="text-xs text-[var(--color-accent)] font-bold  ">Pregunta</div>
+                <div className="text-xl md:text-2xl font-bold text-[var(--color-ink)] text-center py-8 leading-relaxed">
                   {dueCards[currentIndex].front}
                 </div>
                 <div className="text-center text-xs text-zinc-400 flex items-center justify-center gap-2">
-                  <RotateCw className="w-4 h-4 text-[#007aff]" />
+                  <RotateCw className="w-4 h-4 text-[var(--color-accent)]" />
                   <span>Toca para ver respuesta</span>
                 </div>
               </div>
 
               {/* Back Face */}
-              <div className="absolute inset-0 bg-[#f2f2f7] p-8 rounded-3xl border border-[#007aff]/30 flex flex-col justify-between backface-hidden rotate-y-180">
-                <div className="text-xs text-[#007aff] font-bold uppercase tracking-wider">Respuesta</div>
-                <div className="text-base md:text-lg font-semibold text-[#1c1c1e] text-center py-6 leading-relaxed whitespace-pre-line">
+              <div className="absolute inset-0 bg-[var(--color-paper)] p-8 rounded-xl border border-[var(--color-accent)]/30 flex flex-col justify-between backface-hidden rotate-y-180">
+                <div className="text-xs text-[var(--color-accent)] font-bold  ">Respuesta</div>
+                <div className="text-base md:text-lg font-semibold text-[var(--color-ink)] text-center py-6 leading-relaxed whitespace-pre-line">
                   {dueCards[currentIndex].back}
                 </div>
                 <div className="text-center text-xs text-zinc-500 font-semibold">
@@ -223,13 +223,13 @@ export default function FlashcardsPage() {
             <div className="flex items-center justify-center gap-3 pt-4">
               <button
                 onClick={(e) => { e.stopPropagation(); handleRating(1); }}
-                className="flex-1 py-4 rounded-2xl bg-[#ff3b30] text-white text-xs font-bold shadow-md hover:bg-[#d63328] transition-all"
+                className="flex-1 py-4 rounded-lg bg-[#ff3b30] text-white text-xs font-bold  hover:bg-[#d63328] transition-all"
               >
                 Difícil<br/><span className="text-[10px] opacity-80">&lt; 1 día</span>
               </button>
               <button
                 onClick={(e) => { e.stopPropagation(); handleRating(3); }}
-                className="flex-1 py-4 rounded-2xl bg-[#ff9500] text-white text-xs font-bold shadow-md hover:bg-[#e08400] transition-all"
+                className="flex-1 py-4 rounded-lg bg-[#ff9500] text-white text-xs font-bold  hover:bg-[#e08400] transition-all"
               >
                 Normal<br/><span className="text-[10px] opacity-80">
                   {dueCards[currentIndex].progress?.repetitions ? 'Días variados' : '1 día'}
@@ -237,7 +237,7 @@ export default function FlashcardsPage() {
               </button>
               <button
                 onClick={(e) => { e.stopPropagation(); handleRating(5); }}
-                className="flex-1 py-4 rounded-2xl bg-[#34c759] text-white text-xs font-bold shadow-md hover:bg-[#2eaf4f] transition-all"
+                className="flex-1 py-4 rounded-lg bg-[#34c759] text-white text-xs font-bold  hover:bg-[#2eaf4f] transition-all"
               >
                 Fácil<br/><span className="text-[10px] opacity-80">
                   {dueCards[currentIndex].progress?.repetitions ? 'Mayor plazo' : '6 días'}

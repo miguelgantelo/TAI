@@ -73,7 +73,7 @@ export default function ReviewWidget() {
         className={`pointer-events-auto transition-all duration-300 overflow-hidden rounded-l-2xl ${
           state === 'closed'
             ? 'w-80 translate-x-[288px] bg-transparent border-transparent'
-            : `${state === 'expanded' ? 'w-80' : 'w-96'} translate-x-0 bg-white shadow-2xl border border-black/[0.08]`
+            : `${state === 'expanded' ? 'w-80' : 'w-96'} translate-x-0 bg-white  border border-black/[0.08]`
         }`}
         onMouseEnter={handleMouseEnter}
         onMouseLeave={handleMouseLeave}
@@ -83,14 +83,14 @@ export default function ReviewWidget() {
           <div className="p-4 flex flex-col items-center justify-center gap-3 min-h-[120px] relative">
             {state === 'closed' && (
               <ChevronLeft
-                className="absolute left-0 w-8 h-8 text-[#007aff]"
+                className="absolute left-0 w-8 h-8 text-[var(--color-accent)]"
                 style={{ animation: 'bounce-horizontal 1s infinite' }}
               />
             )}
-            <h3 className="font-bold text-[#1c1c1e] text-center text-sm">Dejar una reseña</h3>
+            <h3 className="font-bold text-[var(--color-ink)] text-center text-sm">Dejar una reseña</h3>
             <button
               onClick={() => setState('fullOpen')}
-              className="bg-[#007aff] hover:bg-[#0062cc] text-white px-4 py-1.5 rounded-lg font-semibold text-xs transition-all"
+              className="bg-[var(--color-accent)] hover:bg-[var(--color-accent-hover)] text-white px-4 py-1.5 rounded-lg font-semibold text-xs transition-all"
             >
               Reseña
             </button>
@@ -100,11 +100,11 @@ export default function ReviewWidget() {
         {/* Full open state */}
         {state === 'fullOpen' && (
           <div className="p-6">
-            <h3 className="font-bold text-[#1c1c1e] mb-4 text-lg">Tu opinión nos importa</h3>
+            <h3 className="font-bold text-[var(--color-ink)] mb-4 text-lg">Tu opinión nos importa</h3>
 
             {success ? (
               <div className="text-center py-6">
-                <div className="text-4xl mb-2">✅</div>
+                
                 <p className="text-sm text-zinc-600">¡Gracias por tu reseña!</p>
               </div>
             ) : (
@@ -124,7 +124,7 @@ export default function ReviewWidget() {
                         <Star
                           className={`w-6 h-6 ${
                             star <= rating
-                              ? 'fill-[#007aff] text-[#007aff]'
+                              ? 'fill-[var(--color-accent)] text-[var(--color-accent)]'
                               : 'text-zinc-300'
                           }`}
                         />
@@ -141,7 +141,7 @@ export default function ReviewWidget() {
                     value={comment}
                     onChange={(e) => setComment(e.target.value)}
                     placeholder="Cuéntanos qué te parece..."
-                    className="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#007aff] resize-none"
+                    className="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)] resize-none"
                     rows="3"
                   />
                 </div>
@@ -152,7 +152,7 @@ export default function ReviewWidget() {
                   className={`w-full py-2 rounded-lg text-white text-sm font-semibold flex items-center justify-center gap-2 transition-all ${
                     loading || rating === 0
                       ? 'bg-gray-400 cursor-not-allowed'
-                      : 'bg-[#007aff] hover:bg-[#0062cc]'
+                      : 'bg-[var(--color-accent)] hover:bg-[var(--color-accent-hover)]'
                   }`}
                 >
                   <Send className="w-4 h-4" />

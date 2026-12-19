@@ -38,20 +38,20 @@ export default async function PerfilPage() {
   return (
     <div className="max-w-3xl mx-auto space-y-8 pb-20 md:pb-0">
       <div className="space-y-2">
-        <h1 className="text-3xl font-extrabold text-[#1c1c1e] tracking-tight flex items-center gap-3">
-          <User className="w-8 h-8 text-[#007aff]" />
+        <h1 className="text-3xl font-extrabold text-[var(--color-ink)] tracking-tight flex items-center gap-3">
+          <User className="w-8 h-8 text-[var(--color-accent)]" />
           Mi Perfil
         </h1>
         <p className="text-zinc-500 text-sm">Gestiona tu cuenta y cierra sesión.</p>
       </div>
 
-      <div className="system-card p-6 md:p-8 rounded-3xl space-y-6">
+      <div className="system-card p-6 md:p-8 rounded-xl space-y-6">
         <div className="flex items-center gap-4">
-          <div className="w-16 h-16 rounded-full bg-[#007aff]/10 flex items-center justify-center text-[#007aff] font-bold text-2xl uppercase border border-[#007aff]/20">
+          <div className="w-16 h-16 rounded-full bg-[var(--color-accent)]/10 flex items-center justify-center text-[var(--color-accent)] font-bold text-2xl  border border-[var(--color-accent)]/20">
             {user.name?.charAt(0) || user.email?.charAt(0)}
           </div>
           <div>
-            <h2 className="text-xl font-bold text-[#1c1c1e]">{user.name || 'Usuario'}</h2>
+            <h2 className="text-xl font-bold text-[var(--color-ink)]">{user.name || 'Usuario'}</h2>
             <p className="text-zinc-500">{user.email}</p>
           </div>
         </div>
@@ -62,21 +62,21 @@ export default async function PerfilPage() {
       </div>
 
       {isAdmin && (
-        <div className="system-card p-6 md:p-8 rounded-3xl space-y-6 border border-purple-200 bg-purple-50/50">
+        <div className="system-card p-6 md:p-8 rounded-xl space-y-6 border border-[var(--color-rule)] bg-[var(--color-paper)]">
           <div className="flex items-center gap-3">
-            <ShieldAlert className="w-6 h-6 text-purple-600" />
-            <h2 className="text-xl font-bold text-purple-900">Panel de Administrador</h2>
+            <ShieldAlert className="w-6 h-6 text-[var(--color-accent)]" />
+            <h2 className="text-xl font-bold text-[var(--color-accent)]">Panel de Administrador</h2>
           </div>
-          <p className="text-sm text-purple-700">Bienvenido admin, aquí tienes algunas métricas globales de la plataforma.</p>
+          <p className="text-sm text-[var(--color-accent)]">Bienvenido admin, aquí tienes algunas métricas globales de la plataforma.</p>
           
           <div className="grid grid-cols-2 gap-4 pt-2">
-            <div className="p-4 bg-white rounded-2xl border border-purple-100">
-              <div className="text-xs font-bold text-purple-400 uppercase tracking-wider">Usuarios Registrados</div>
-              <div className="text-3xl font-black text-purple-700 mt-1">{globalStats?.totalUsers}</div>
+            <div className="p-4 bg-white rounded-lg border border-[var(--color-rule)]">
+              <div className="text-xs font-bold text-[var(--color-accent)]  ">Usuarios Registrados</div>
+              <div className="text-3xl font-black text-[var(--color-accent)] mt-1">{globalStats?.totalUsers}</div>
             </div>
-            <div className="p-4 bg-white rounded-2xl border border-purple-100">
-              <div className="text-xs font-bold text-purple-400 uppercase tracking-wider">Simulacros Realizados</div>
-              <div className="text-3xl font-black text-purple-700 mt-1">{globalStats?.totalTests}</div>
+            <div className="p-4 bg-white rounded-lg border border-[var(--color-rule)]">
+              <div className="text-xs font-bold text-[var(--color-accent)]  ">Simulacros Realizados</div>
+              <div className="text-3xl font-black text-[var(--color-accent)] mt-1">{globalStats?.totalTests}</div>
             </div>
           </div>
         </div>

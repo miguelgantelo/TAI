@@ -212,9 +212,9 @@ export default function TopicDetailPage() {
   if (!topic) {
     return (
       <div className="text-center py-20 space-y-4">
-        <h2 className="text-2xl font-bold text-[#1c1c1e]">Tema no encontrado</h2>
+        <h2 className="text-2xl font-bold text-[var(--color-ink)]">Tema no encontrado</h2>
         <p className="text-zinc-500 text-sm">El tema solicitado no existe o ha cambiado de identificador.</p>
-        <Link href="/temario" className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#007aff] text-white text-xs font-semibold">
+        <Link href="/temario" className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[var(--color-accent)] text-white text-xs font-semibold">
           <ArrowLeft className="w-4 h-4" /> Volver al temario
         </Link>
       </div>
@@ -228,12 +228,12 @@ export default function TopicDetailPage() {
           <LogIn className="w-10 h-10 text-[#ff3b30]" />
         </div>
         <div>
-          <h2 className="text-2xl font-bold text-[#1c1c1e]">Inicia sesión para continuar</h2>
+          <h2 className="text-2xl font-bold text-[var(--color-ink)]">Inicia sesión para continuar</h2>
           <p className="text-zinc-500 mt-2 max-w-md mx-auto">Tu progreso, notas y marcapáginas se guardan de forma segura en la nube. Inicia sesión para acceder al temario.</p>
         </div>
         <button 
           onClick={() => router.push('/login')}
-          className="px-6 py-3 bg-[#007aff] text-white font-bold rounded-xl shadow-lg shadow-[#007aff]/30"
+          className="px-6 py-3 bg-[var(--color-accent)] text-white font-bold rounded-xl  shadow-[var(--color-accent)]/30"
         >
           Ir a Iniciar Sesión
         </button>
@@ -250,7 +250,7 @@ export default function TopicDetailPage() {
       {/* ── Reading Progress Bar ─────────────────────────────────────── */}
       <div className="fixed top-0 left-0 right-0 h-1 z-50 bg-black/[0.05]">
         <div
-          className="h-full bg-[#007aff] transition-all duration-150"
+          className="h-full bg-[var(--color-accent)] transition-all duration-150"
           style={{ width: `${readProgress}%` }}
         />
       </div>
@@ -259,7 +259,7 @@ export default function TopicDetailPage() {
       <div className="flex items-center justify-between gap-3 flex-wrap">
         <Link
           href="/temario"
-          className="inline-flex items-center gap-2 text-xs font-semibold text-zinc-500 hover:text-[#1c1c1e] transition-colors"
+          className="inline-flex items-center gap-2 text-xs font-semibold text-zinc-500 hover:text-[var(--color-ink)] transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
           <span>Temario</span>
@@ -297,7 +297,7 @@ export default function TopicDetailPage() {
             onClick={() => { setShowCommentPanel(!showCommentPanel); setShowBookmarkPanel(false); setShowTOC(false); }}
             className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold transition-all border shadow-sm ${
               notes.trim().length > 0
-                ? 'bg-[#007aff]/10 border-[#007aff]/30 text-[#007aff]'
+                ? 'bg-[var(--color-accent)]/10 border-[var(--color-accent)]/30 text-[var(--color-accent)]'
                 : 'bg-white border-black/[0.08] text-zinc-700 hover:bg-zinc-50'
             }`}
           >
@@ -321,7 +321,7 @@ export default function TopicDetailPage() {
           {/* Test Button */}
           <Link
             href={`/examenes?topic=${encodeURIComponent(topic.id)}`}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#007aff] hover:bg-[#0062cc] text-white text-xs font-semibold transition-colors shadow-sm"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[var(--color-accent)] hover:bg-[var(--color-accent-hover)] text-white text-xs font-semibold transition-colors shadow-sm"
           >
             <CheckSquare className="w-3.5 h-3.5" />
             Test
@@ -339,11 +339,11 @@ export default function TopicDetailPage() {
 
       {/* ── Bookmark Panel ───────────────────────────────────────────── */}
       {showBookmarkPanel && (
-        <div className="system-card rounded-2xl p-5 border border-[#ff9f0a]/20 space-y-4">
+        <div className="system-card rounded-lg p-5 border border-[#ff9f0a]/20 space-y-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
               <Bookmark className="w-4 h-4 text-[#ff9f0a]" />
-              <span className="text-sm font-bold text-[#1c1c1e]">Marcadores de este tema</span>
+              <span className="text-sm font-bold text-[var(--color-ink)]">Marcadores de este tema</span>
             </div>
             <button onClick={() => setShowBookmarkPanel(false)} className="text-zinc-400 hover:text-zinc-600">
               <X className="w-4 h-4" />
@@ -392,7 +392,7 @@ export default function TopicDetailPage() {
                     className="flex-1 flex items-center gap-2 text-left px-3 py-2 rounded-xl hover:bg-[#ff9f0a]/10 transition-colors"
                   >
                     <Bookmark className="w-3.5 h-3.5 text-[#ff9f0a] shrink-0" />
-                    <span className="text-xs font-semibold text-[#1c1c1e] truncate">{bm.label}</span>
+                    <span className="text-xs font-semibold text-[var(--color-ink)] truncate">{bm.label}</span>
                     <span className="ml-auto text-[10px] text-zinc-400 whitespace-nowrap">
                       {new Date(bm.createdAt).toLocaleDateString('es-ES', { month: 'short', day: 'numeric' })}
                     </span>
@@ -421,11 +421,11 @@ export default function TopicDetailPage() {
 
       {/* ── Comment Panel ────────────────────────────────────────────── */}
       {showCommentPanel && (
-        <div className="system-card rounded-2xl p-5 border border-[#007aff]/20 space-y-4">
+        <div className="system-card rounded-lg p-5 border border-[var(--color-accent)]/20 space-y-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <StickyNote className="w-4 h-4 text-[#007aff]" />
-              <span className="text-sm font-bold text-[#1c1c1e]">Mis Notas de Estudio</span>
+              <StickyNote className="w-4 h-4 text-[var(--color-accent)]" />
+              <span className="text-sm font-bold text-[var(--color-ink)]">Mis Notas de Estudio</span>
             </div>
             <button onClick={() => setShowCommentPanel(false)} className="text-zinc-400 hover:text-zinc-600">
               <X className="w-4 h-4" />
@@ -438,12 +438,12 @@ export default function TopicDetailPage() {
               onChange={(e) => setNotes(e.target.value)}
               placeholder="Anota esquemas, reglas mnemotécnicas o dudas aquí..."
               rows={8}
-              className="w-full text-xs px-4 py-3 rounded-xl border border-black/[0.08] bg-white focus:outline-none focus:ring-2 focus:ring-[#007aff]/40 resize-y leading-relaxed shadow-inner"
+              className="w-full text-xs px-4 py-3 rounded-xl border border-black/[0.08] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)]/40 resize-y leading-relaxed shadow-inner"
             />
             <div className="flex justify-end">
               <button
                 onClick={saveNotes}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#007aff] text-white text-xs font-bold hover:bg-[#0062cc] transition-colors shadow-md"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[var(--color-accent)] text-white text-xs font-bold hover:bg-[var(--color-accent-hover)] transition-colors "
               >
                 Guardar Notas en la Nube
               </button>
@@ -454,11 +454,11 @@ export default function TopicDetailPage() {
 
       {/* ── TOC Panel ───────────────────────────────────────────────── */}
       {showTOC && headings.length > 0 && (
-        <div className="system-card rounded-2xl p-5 border border-black/[0.06] space-y-3">
+        <div className="system-card rounded-lg p-5 border border-black/[0.06] space-y-3">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
               <AlignJustify className="w-4 h-4 text-zinc-500" />
-              <span className="text-sm font-bold text-[#1c1c1e]">Índice del tema</span>
+              <span className="text-sm font-bold text-[var(--color-ink)]">Índice del tema</span>
             </div>
             <button onClick={() => setShowTOC(false)} className="text-zinc-400 hover:text-zinc-600">
               <X className="w-4 h-4" />
@@ -472,8 +472,8 @@ export default function TopicDetailPage() {
                   document.getElementById(h.id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
                   setShowTOC(false);
                 }}
-                className={`block text-left w-full text-xs hover:text-[#007aff] transition-colors py-1 ${
-                  h.level === 2 ? 'font-semibold text-[#1c1c1e]' : 'pl-4 text-zinc-500'
+                className={`block text-left w-full text-xs hover:text-[var(--color-accent)] transition-colors py-1 ${
+                  h.level === 2 ? 'font-semibold text-[var(--color-ink)]' : 'pl-4 text-zinc-500'
                 }`}
               >
                 {h.text}
@@ -485,19 +485,19 @@ export default function TopicDetailPage() {
 
       {/* ── Restored position notice ─────────────────────────────────── */}
       {readProgress > 5 && readProgress < 100 && (
-        <div className="flex items-center gap-3 px-4 py-3 rounded-2xl bg-[#007aff]/[0.07] border border-[#007aff]/20 text-xs">
-          <BookOpen className="w-4 h-4 text-[#007aff] shrink-0" />
+        <div className="flex items-center gap-3 px-4 py-3 rounded-lg bg-[var(--color-accent)]/[0.07] border border-[var(--color-accent)]/20 text-xs">
+          <BookOpen className="w-4 h-4 text-[var(--color-accent)] shrink-0" />
           <span className="text-zinc-700">
-            Posición restaurada de la nube — estás en el <strong className="text-[#007aff]">{readProgress}%</strong> del tema.
+            Posición restaurada de la nube — estás en el <strong className="text-[var(--color-accent)]">{readProgress}%</strong> del tema.
           </span>
-          <button onClick={resetScroll} className="ml-auto text-[#007aff] font-semibold hover:underline whitespace-nowrap">
+          <button onClick={resetScroll} className="ml-auto text-[var(--color-accent)] font-semibold hover:underline whitespace-nowrap">
             Ir al inicio
           </button>
         </div>
       )}
 
       {/* ── Main Topic Card ───────────────────────────────────────────── */}
-      <div className="system-card p-6 md:p-10 rounded-3xl space-y-6">
+      <div className="system-card p-6 md:p-10 rounded-xl space-y-6">
         {/* Header */}
         <div className="space-y-3 border-b border-black/[0.06] pb-6">
           <div className="flex items-center gap-3">
@@ -512,7 +512,7 @@ export default function TopicDetailPage() {
             <div className="ml-auto flex items-center gap-2">
               <div className="w-20 h-1.5 bg-black/[0.06] rounded-full overflow-hidden">
                 <div
-                  className="h-full bg-[#007aff] rounded-full transition-all"
+                  className="h-full bg-[var(--color-accent)] rounded-full transition-all"
                   style={{ width: `${readProgress}%` }}
                 />
               </div>
@@ -520,7 +520,7 @@ export default function TopicDetailPage() {
             </div>
           </div>
 
-          <h1 className="text-2xl md:text-3xl font-extrabold text-[#1c1c1e] tracking-tight leading-snug">
+          <h1 className="text-2xl md:text-3xl font-extrabold text-[var(--color-ink)] tracking-tight leading-snug">
             {topic.title}
           </h1>
         </div>
@@ -536,12 +536,12 @@ export default function TopicDetailPage() {
         {prevTopic ? (
           <Link
             href={`/temario/${prevTopic.id}`}
-            className="system-card p-4 rounded-2xl flex items-center gap-3 max-w-[48%] group"
+            className="system-card p-4 rounded-lg flex items-center gap-3 max-w-[48%] group"
           >
-            <ChevronLeft className="w-5 h-5 text-[#007aff] group-hover:-translate-x-0.5 transition-transform" />
+            <ChevronLeft className="w-5 h-5 text-[var(--color-accent)] group-hover:-translate-x-0.5 transition-transform" />
             <div className="text-left overflow-hidden">
-              <div className="text-[10px] text-zinc-400 uppercase font-semibold">Anterior</div>
-              <div className="text-xs font-bold text-[#1c1c1e] truncate">{prevTopic.title}</div>
+              <div className="text-[10px] text-zinc-400  font-semibold">Anterior</div>
+              <div className="text-xs font-bold text-[var(--color-ink)] truncate">{prevTopic.title}</div>
             </div>
           </Link>
         ) : <div />}
@@ -549,13 +549,13 @@ export default function TopicDetailPage() {
         {nextTopic ? (
           <Link
             href={`/temario/${nextTopic.id}`}
-            className="system-card p-4 rounded-2xl flex items-center gap-3 max-w-[48%] ml-auto group"
+            className="system-card p-4 rounded-lg flex items-center gap-3 max-w-[48%] ml-auto group"
           >
             <div className="text-right overflow-hidden">
-              <div className="text-[10px] text-zinc-400 uppercase font-semibold">Siguiente</div>
-              <div className="text-xs font-bold text-[#1c1c1e] truncate">{nextTopic.title}</div>
+              <div className="text-[10px] text-zinc-400  font-semibold">Siguiente</div>
+              <div className="text-xs font-bold text-[var(--color-ink)] truncate">{nextTopic.title}</div>
             </div>
-            <ChevronRight className="w-5 h-5 text-[#007aff] group-hover:translate-x-0.5 transition-transform" />
+            <ChevronRight className="w-5 h-5 text-[var(--color-accent)] group-hover:translate-x-0.5 transition-transform" />
           </Link>
         ) : <div />}
       </div>

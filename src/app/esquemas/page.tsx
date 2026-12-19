@@ -85,8 +85,8 @@ export default function EsquemasPage() {
     <div className="space-y-8 max-w-5xl mx-auto">
       {/* Header */}
       <div className="border-b border-black/[0.06] pb-5 space-y-2">
-        <h1 className="text-3xl font-extrabold text-[#1c1c1e] tracking-tight flex items-center gap-3">
-          <Layers className="w-8 h-8 text-[#007aff]" />
+        <h1 className="text-3xl font-extrabold text-[var(--color-ink)] tracking-tight flex items-center gap-3">
+          <Layers className="w-8 h-8 text-[var(--color-accent)]" />
           Esquemas Visuales e Infografías
         </h1>
         <p className="text-zinc-500 text-sm">
@@ -100,16 +100,16 @@ export default function EsquemasPage() {
           <div
             key={scheme.id}
             onClick={() => setSelectedScheme(scheme)}
-            className="system-card p-6 rounded-2xl space-y-4 cursor-pointer group"
+            className="system-card p-6 rounded-lg space-y-4 cursor-pointer group"
           >
             <div className="flex items-center justify-between">
               <span className="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-black/[0.05] text-zinc-600 border border-black/[0.06]">
                 {scheme.category}
               </span>
-              <ZoomIn className="w-5 h-5 text-zinc-400 group-hover:text-[#007aff] transition-colors" />
+              <ZoomIn className="w-5 h-5 text-zinc-400 group-hover:text-[var(--color-accent)] transition-colors" />
             </div>
 
-            <h3 className="text-lg font-bold text-[#1c1c1e] group-hover:text-[#007aff] transition-colors">
+            <h3 className="text-lg font-bold text-[var(--color-ink)] group-hover:text-[var(--color-accent)] transition-colors">
               {scheme.title}
             </h3>
 
@@ -120,7 +120,7 @@ export default function EsquemasPage() {
             <div className="pt-2 border-t border-black/[0.05] space-y-1">
               {scheme.details.slice(0, 3).map((d, idx) => (
                 <div key={idx} className="text-[11px] text-zinc-600 flex items-center gap-2">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#007aff]" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-accent)]" />
                   <span>{d}</span>
                 </div>
               ))}
@@ -132,11 +132,11 @@ export default function EsquemasPage() {
       {/* Detail Modal */}
       {selectedScheme && (
         <div className="fixed inset-0 z-50 bg-black/40 backdrop-blur-md flex items-center justify-center p-4">
-          <div className="bg-white p-6 md:p-8 rounded-3xl border border-black/[0.08] shadow-2xl max-w-2xl w-full space-y-6">
+          <div className="bg-white p-6 md:p-8 rounded-xl border border-black/[0.08]  max-w-2xl w-full space-y-6">
             <div className="flex items-center justify-between border-b border-black/[0.06] pb-4">
               <div>
-                <span className="text-xs text-[#007aff] font-semibold uppercase">{selectedScheme.category}</span>
-                <h3 className="text-xl font-bold text-[#1c1c1e]">{selectedScheme.title}</h3>
+                <span className="text-xs text-[var(--color-accent)] font-semibold ">{selectedScheme.category}</span>
+                <h3 className="text-xl font-bold text-[var(--color-ink)]">{selectedScheme.title}</h3>
               </div>
               <button
                 onClick={() => setSelectedScheme(null)}
@@ -148,12 +148,12 @@ export default function EsquemasPage() {
 
             <p className="text-sm text-zinc-600 leading-relaxed">{selectedScheme.description}</p>
 
-            <div className="space-y-2 p-4 rounded-2xl bg-[#f2f2f7] border border-black/[0.06]">
-              <h4 className="text-xs font-bold text-[#1c1c1e] uppercase tracking-wider">Desglose Técnico:</h4>
+            <div className="space-y-2 p-4 rounded-lg bg-[var(--color-paper)] border border-black/[0.06]">
+              <h4 className="text-xs font-bold text-[var(--color-ink)]  ">Desglose Técnico:</h4>
               <ul className="space-y-2 pt-2">
                 {selectedScheme.details.map((d, idx) => (
                   <li key={idx} className="text-xs text-zinc-700 flex items-start gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#007aff] mt-1" />
+                    <span className="w-2 h-2 rounded-full bg-[var(--color-accent)] mt-1" />
                     <span>{d}</span>
                   </li>
                 ))}

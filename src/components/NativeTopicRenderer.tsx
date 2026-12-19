@@ -22,10 +22,10 @@ function CodeBlock({ children, className }: { children: any; className?: string 
   };
 
   return (
-    <div className="my-4 rounded-xl border border-black/[0.08] overflow-hidden bg-[#1c1c1e] shadow-sm">
+    <div className="my-4 rounded-xl border border-black/[0.08] overflow-hidden bg-[var(--color-ink)] shadow-sm">
       <div className="flex items-center justify-between px-4 py-2 bg-[#2c2c2e] border-b border-white/10 text-xs text-zinc-300 font-mono">
-        <span className="flex items-center gap-1.5 uppercase font-semibold text-[10px] tracking-wider text-zinc-400">
-          <Code className="w-3.5 h-3.5 text-[#007aff]" />
+        <span className="flex items-center gap-1.5  font-semibold text-[10px]  text-zinc-400">
+          <Code className="w-3.5 h-3.5 text-[var(--color-accent)]" />
           {lang}
         </span>
         <button
@@ -58,20 +58,20 @@ export default function NativeTopicRenderer({ content }: NativeTopicRendererProp
         components={{
           // Main headings become native cards
           h1: ({ children }) => (
-            <h1 className="text-2xl md:text-3xl font-extrabold text-[#1c1c1e] tracking-tight border-b border-black/[0.08] pb-3 mb-6 mt-2">
+            <h1 className="text-2xl md:text-3xl font-extrabold text-[var(--color-ink)] tracking-tight border-b border-black/[0.08] pb-3 mb-6 mt-2">
               {children}
             </h1>
           ),
           h2: ({ children }) => (
             <div className="pt-6 pb-2 border-b border-black/[0.06] mb-4 flex items-center gap-2">
-              <div className="w-1.5 h-5 rounded-full bg-[#007aff]" />
-              <h2 className="text-xl font-bold text-[#1c1c1e] tracking-tight">
+              <div className="w-1.5 h-5 rounded-full bg-[var(--color-accent)]" />
+              <h2 className="text-xl font-bold text-[var(--color-ink)] tracking-tight">
                 {children}
               </h2>
             </div>
           ),
           h3: ({ children }) => (
-            <h3 className="text-base font-bold text-[#1c1c1e] tracking-tight mt-6 mb-3 flex items-center gap-2">
+            <h3 className="text-base font-bold text-[var(--color-ink)] tracking-tight mt-6 mb-3 flex items-center gap-2">
               <span className="w-1.5 h-1.5 rounded-full bg-zinc-400" />
               {children}
             </h3>
@@ -82,8 +82,8 @@ export default function NativeTopicRenderer({ content }: NativeTopicRendererProp
             </p>
           ),
           blockquote: ({ children }) => (
-            <div className="my-4 p-4 rounded-2xl bg-[#007aff]/5 border border-[#007aff]/20 flex items-start gap-3">
-              <Info className="w-5 h-5 text-[#007aff] shrink-0 mt-0.5" />
+            <div className="my-4 p-4 rounded-lg bg-[var(--color-accent)]/5 border border-[var(--color-accent)]/20 flex items-start gap-3">
+              <Info className="w-5 h-5 text-[var(--color-accent)] shrink-0 mt-0.5" />
               <div className="text-xs text-zinc-700 leading-relaxed font-medium">
                 {children}
               </div>
@@ -101,19 +101,19 @@ export default function NativeTopicRenderer({ content }: NativeTopicRendererProp
           ),
           li: ({ children }) => (
             <li className="text-sm text-zinc-700 flex items-start gap-2.5 leading-relaxed">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#007aff] shrink-0 mt-2" />
+              <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-accent)] shrink-0 mt-2" />
               <span>{children}</span>
             </li>
           ),
           table: ({ children }) => (
-            <div className="my-6 overflow-x-auto rounded-2xl border border-black/[0.08] shadow-sm bg-white">
+            <div className="my-6 overflow-x-auto rounded-lg border border-black/[0.08] shadow-sm bg-white">
               <table className="w-full text-left text-xs">
                 {children}
               </table>
             </div>
           ),
           thead: ({ children }) => (
-            <thead className="bg-[#f2f2f7] border-b border-black/[0.08] text-[#1c1c1e] font-bold uppercase tracking-wider">
+            <thead className="bg-[var(--color-paper)] border-b border-black/[0.08] text-[var(--color-ink)] font-bold  ">
               {children}
             </thead>
           ),
@@ -141,7 +141,7 @@ export default function NativeTopicRenderer({ content }: NativeTopicRendererProp
             const isInline = !className && typeof children === 'string' && !children.includes('\n');
             if (isInline) {
               return (
-                <code className="px-1.5 py-0.5 rounded-md bg-black/[0.06] text-[#007aff] font-mono text-xs font-semibold">
+                <code className="px-1.5 py-0.5 rounded-md bg-black/[0.06] text-[var(--color-accent)] font-mono text-xs font-semibold">
                   {children}
                 </code>
               );
@@ -149,14 +149,14 @@ export default function NativeTopicRenderer({ content }: NativeTopicRendererProp
             return <CodeBlock className={className}>{children}</CodeBlock>;
           },
           strong: ({ children }) => (
-            <strong className="font-bold text-[#1c1c1e]">{children}</strong>
+            <strong className="font-bold text-[var(--color-ink)]">{children}</strong>
           ),
           a: ({ href, children }) => (
             <a
               href={href}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[#007aff] font-semibold underline underline-offset-2 hover:text-[#0062cc]"
+              className="text-[var(--color-accent)] font-semibold underline underline-offset-2 hover:text-[var(--color-accent-hover)]"
             >
               {children}
             </a>

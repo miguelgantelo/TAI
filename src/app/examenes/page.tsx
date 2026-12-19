@@ -41,7 +41,7 @@ function ExamenesContent() {
     <div className="space-y-8 max-w-4xl mx-auto">
       {/* Header */}
       <div className="border-b border-black/[0.06] pb-5 space-y-2">
-        <h1 className="text-3xl font-extrabold text-[#1c1c1e] tracking-tight flex items-center gap-3">
+        <h1 className="text-3xl font-extrabold text-[var(--color-ink)] tracking-tight flex items-center gap-3">
           <CheckSquare className="w-8 h-8 text-[#0a84ff]" />
           Simuladores y Banco de Tests TAI
         </h1>
@@ -55,23 +55,23 @@ function ExamenesContent() {
         {/* Mode 1: Simulacro Oficial */}
         <div
           onClick={() => setSelectedMode('simulacro')}
-          className={`p-6 rounded-3xl border cursor-pointer transition-all ${
+          className={`p-6 rounded-xl border cursor-pointer transition-all ${
             selectedMode === 'simulacro'
-              ? 'bg-[#0a84ff]/15 border-[#0a84ff] shadow-xl shadow-[#0a84ff]/10'
+              ? 'bg-[#0a84ff]/15 border-[#0a84ff]  shadow-[#0a84ff]/10'
               : 'system-card hover:border-black/[0.12]'
           }`}
         >
           <div className="flex items-start justify-between">
             <div className="space-y-2">
-              <span className="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#0a84ff]/20 text-[#64d2ff] border border-[#0a84ff]/30">
+              <span className="px-3 py-1 rounded-full text-[10px] font-bold   bg-[#0a84ff]/20 text-[#64d2ff] border border-[#0a84ff]/30">
                 Recomendado
               </span>
-              <h3 className="text-lg font-bold text-[#1c1c1e]">Simulacro Oficial TAI</h3>
+              <h3 className="text-lg font-bold text-[var(--color-ink)]">Simulacro Oficial TAI</h3>
               <p className="text-xs text-zinc-500 leading-relaxed">
                 80 preguntas oficiales + 5 de reserva, temporizador real de 100 minutos y cálculo de nota oficial (Acierto +1, fallo -0.33).
               </p>
             </div>
-            <div className="p-3 rounded-2xl bg-[#0a84ff]/10 text-[#0a84ff]">
+            <div className="p-3 rounded-lg bg-[#0a84ff]/10 text-[#0a84ff]">
               <Award className="w-6 h-6" />
             </div>
           </div>
@@ -80,23 +80,23 @@ function ExamenesContent() {
         {/* Mode 2: Test Aleatorio Rapido */}
         <div
           onClick={() => setSelectedMode('random')}
-          className={`p-6 rounded-3xl border cursor-pointer transition-all ${
+          className={`p-6 rounded-xl border cursor-pointer transition-all ${
             selectedMode === 'random'
-              ? 'bg-[#bf5af2]/15 border-[#bf5af2] shadow-xl shadow-[#bf5af2]/10'
+              ? 'bg-[#bf5af2]/15 border-[#bf5af2]  shadow-[#bf5af2]/10'
               : 'system-card hover:border-black/[0.12]'
           }`}
         >
           <div className="flex items-start justify-between">
             <div className="space-y-2">
-              <span className="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#bf5af2]/20 text-[#bf5af2] border border-[#bf5af2]/30">
+              <span className="px-3 py-1 rounded-full text-[10px] font-bold   bg-[#bf5af2]/20 text-[#bf5af2] border border-[#bf5af2]/30">
                 Rápido · 20 Preguntas
               </span>
-              <h3 className="text-lg font-bold text-[#1c1c1e]">Test Aleatorio</h3>
+              <h3 className="text-lg font-bold text-[var(--color-ink)]">Test Aleatorio</h3>
               <p className="text-xs text-zinc-500 leading-relaxed">
                 20 preguntas mezcladas de todos los bloques para repasar conceptos clave en poco tiempo.
               </p>
             </div>
-            <div className="p-3 rounded-2xl bg-[#bf5af2]/10 text-[#bf5af2]">
+            <div className="p-3 rounded-lg bg-[#bf5af2]/10 text-[#bf5af2]">
               <Sparkles className="w-6 h-6" />
             </div>
           </div>
@@ -105,23 +105,23 @@ function ExamenesContent() {
         {/* Mode 3: Test Especifico por Tema */}
         <div
           onClick={() => setSelectedMode('topic')}
-          className={`p-6 rounded-3xl border cursor-pointer transition-all ${
+          className={`p-6 rounded-xl border cursor-pointer transition-all ${
             selectedMode === 'topic'
-              ? 'bg-[#30d158]/15 border-[#30d158] shadow-xl shadow-[#30d158]/10'
+              ? 'bg-[#30d158]/15 border-[#30d158]  shadow-[#30d158]/10'
               : 'system-card hover:border-black/[0.12]'
           }`}
         >
           <div className="flex items-start justify-between">
             <div className="space-y-2">
-              <span className="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#30d158]/20 text-[#30d158] border border-[#30d158]/30">
+              <span className="px-3 py-1 rounded-full text-[10px] font-bold   bg-[#30d158]/20 text-[#30d158] border border-[#30d158]/30">
                 Por Tema
               </span>
-              <h3 className="text-lg font-bold text-[#1c1c1e]">Test por Tema</h3>
+              <h3 className="text-lg font-bold text-[var(--color-ink)]">Test por Tema</h3>
               <p className="text-xs text-zinc-500 leading-relaxed">
                 Selecciona un tema concreto del temario para evaluar tu nivel y afianzar la materia.
               </p>
             </div>
-            <div className="p-3 rounded-2xl bg-[#30d158]/10 text-[#30d158]">
+            <div className="p-3 rounded-lg bg-[#30d158]/10 text-[#30d158]">
               <CheckSquare className="w-6 h-6" />
             </div>
           </div>
@@ -130,23 +130,23 @@ function ExamenesContent() {
         {/* Mode 4: Cuaderno de Errores */}
         <div
           onClick={() => setSelectedMode('errors')}
-          className={`p-6 rounded-3xl border cursor-pointer transition-all ${
+          className={`p-6 rounded-xl border cursor-pointer transition-all ${
             selectedMode === 'errors'
-              ? 'bg-[#ffd60a]/15 border-[#ffd60a] shadow-xl shadow-[#ffd60a]/10'
+              ? 'bg-[#ffd60a]/15 border-[#ffd60a]  shadow-[#ffd60a]/10'
               : 'system-card hover:border-black/[0.12]'
           }`}
         >
           <div className="flex items-start justify-between">
             <div className="space-y-2">
-              <span className="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#ffd60a]/20 text-[#ffd60a] border border-[#ffd60a]/30">
+              <span className="px-3 py-1 rounded-full text-[10px] font-bold   bg-[#ffd60a]/20 text-[#ffd60a] border border-[#ffd60a]/30">
                 Repaso Intensivo
               </span>
-              <h3 className="text-lg font-bold text-[#1c1c1e]">Cuaderno de Errores</h3>
+              <h3 className="text-lg font-bold text-[var(--color-ink)]">Cuaderno de Errores</h3>
               <p className="text-xs text-zinc-500 leading-relaxed">
                 Repite únicamente aquellas preguntas que has fallado previamente en simulacros anteriores.
               </p>
             </div>
-            <div className="p-3 rounded-2xl bg-[#ffd60a]/10 text-[#ffd60a]">
+            <div className="p-3 rounded-lg bg-[#ffd60a]/10 text-[#ffd60a]">
               <RotateCcw className="w-6 h-6" />
             </div>
           </div>
@@ -155,12 +155,12 @@ function ExamenesContent() {
 
       {/* Mode Configurations */}
       {selectedMode === 'topic' && (
-        <div className="system-card p-6 rounded-3xl border border-black/[0.06] space-y-4">
-          <label className="block text-sm font-bold text-[#1c1c1e]">Selecciona el tema para el test:</label>
+        <div className="system-card p-6 rounded-xl border border-black/[0.06] space-y-4">
+          <label className="block text-sm font-bold text-[var(--color-ink)]">Selecciona el tema para el test:</label>
           <select
             value={selectedTopic}
             onChange={(e) => setSelectedTopic(e.target.value)}
-            className="w-full p-3 bg-white border border-black/[0.12] rounded-2xl text-sm text-[#1c1c1e] focus:outline-none focus:border-[#007aff]"
+            className="w-full p-3 bg-white border border-black/[0.12] rounded-lg text-sm text-[var(--color-ink)] focus:outline-none focus:border-[var(--color-accent)]"
           >
             {topicsData.map((t) => (
               <option key={t.id} value={t.id}>
@@ -172,8 +172,8 @@ function ExamenesContent() {
       )}
 
       {selectedMode === 'random' && (
-        <div className="system-card p-6 rounded-3xl border border-black/[0.06] space-y-4">
-          <label className="block text-sm font-bold text-[#1c1c1e]">Filtrar preguntas por bloque (opcional):</label>
+        <div className="system-card p-6 rounded-xl border border-black/[0.06] space-y-4">
+          <label className="block text-sm font-bold text-[var(--color-ink)]">Filtrar preguntas por bloque (opcional):</label>
           <div className="flex flex-wrap gap-2">
             {['Todos', 'Bloque I', 'Bloque II', 'Bloque III', 'Bloque IV'].map(b => (
               <button
@@ -181,7 +181,7 @@ function ExamenesContent() {
                 onClick={() => setSelectedBlockFilter(b)}
                 className={`px-4 py-2 rounded-xl text-xs font-semibold transition-all ${
                   selectedBlockFilter === b
-                    ? 'bg-[#007aff] text-white'
+                    ? 'bg-[var(--color-accent)] text-white'
                     : 'bg-white text-zinc-500 border border-black/[0.12]'
                 }`}
               >
@@ -196,7 +196,7 @@ function ExamenesContent() {
       <div className="pt-4">
         <button
           onClick={startTest}
-          className="w-full py-4 rounded-2xl bg-[#0a84ff] hover:bg-[#007aff] text-white font-bold text-base shadow-xl shadow-[#0a84ff]/25 flex items-center justify-center gap-3 transition-all hover:scale-[1.01] active:scale-[0.99]"
+          className="w-full py-4 rounded-lg bg-[#0a84ff] hover:bg-[var(--color-accent)] text-white font-bold text-base  shadow-[#0a84ff]/25 flex items-center justify-center gap-3 transition-all hover:scale-[1.01] active:scale-[0.99]"
         >
           <Play className="w-5 h-5 fill-current" />
           <span>Comenzar Examen</span>

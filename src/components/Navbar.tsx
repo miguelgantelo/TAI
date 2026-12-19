@@ -77,13 +77,13 @@ export default function Navbar() {
       <div className="max-w-6xl mx-auto flex items-center justify-between">
         {/* Brand Logo */}
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="w-9 h-9 rounded-full bg-white flex items-center justify-center shadow-md shadow-[#007aff]/20 group-hover:scale-105 transition-transform duration-200 overflow-hidden">
+          <div className="w-9 h-9 rounded-full bg-white flex items-center justify-center  shadow-[var(--color-accent)]/20 group-hover:scale-105 transition-transform duration-200 overflow-hidden">
             <img src="/logo.png" alt="TAI Oposición Logo" className="w-full h-full object-cover" />
           </div>
           <div>
-            <div className="font-extrabold text-sm tracking-tight text-[#1c1c1e] flex items-center gap-1.5">
+            <div className="font-extrabold text-sm tracking-tight text-[var(--color-ink)] flex items-center gap-1.5">
               <span>TAI Oposición</span>
-              <span className="text-[9px] px-1.5 py-0.5 rounded-full bg-[#007aff]/10 text-[#007aff] font-bold tracking-wider uppercase">
+              <span className="text-[9px] px-1.5 py-0.5 rounded-full bg-[var(--color-accent)]/10 text-[var(--color-accent)] font-bold  ">
                 AGE
               </span>
             </div>
@@ -104,11 +104,11 @@ export default function Navbar() {
                 href={item.href}
                 className={`flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all duration-200 ${
                   isActive
-                    ? 'bg-white text-[#007aff] shadow-sm font-bold'
-                    : 'text-zinc-600 hover:text-[#1c1c1e] hover:bg-white/50'
+                    ? 'bg-white text-[var(--color-accent)] shadow-sm font-bold'
+                    : 'text-zinc-600 hover:text-[var(--color-ink)] hover:bg-white/50'
                 }`}
               >
-                <Icon className={`w-3.5 h-3.5 ${isActive ? 'text-[#007aff]' : 'text-zinc-400'}`} />
+                <Icon className={`w-3.5 h-3.5 ${isActive ? 'text-[var(--color-accent)]' : 'text-zinc-400'}`} />
                 {item.label}
               </Link>
             );
@@ -120,7 +120,7 @@ export default function Navbar() {
           {isInstallable && (
             <button
               onClick={handleInstallClick}
-              className="hidden sm:flex items-center gap-2 bg-[#007aff] hover:bg-[#0062cc] text-white text-xs font-semibold px-3.5 py-1.5 rounded-xl shadow-sm transition-all duration-200 active:scale-95"
+              className="hidden sm:flex items-center gap-2 bg-[var(--color-accent)] hover:bg-[var(--color-accent-hover)] text-white text-xs font-semibold px-3.5 py-1.5 rounded-xl shadow-sm transition-all duration-200 active:scale-95"
               title="Instalar aplicación"
             >
               <Download className="w-3.5 h-3.5" />
@@ -130,7 +130,7 @@ export default function Navbar() {
 
           {/* Mobile Menu Button */}
           <button 
-            className="md:hidden p-2 bg-black/[0.04] text-[#1c1c1e] rounded-xl hover:bg-black/[0.08] transition-colors"
+            className="md:hidden p-2 bg-black/[0.04] text-[var(--color-ink)] rounded-xl hover:bg-black/[0.08] transition-colors"
             onClick={() => setMobileOpen(!mobileOpen)}
           >
             {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -140,7 +140,7 @@ export default function Navbar() {
 
       {/* Mobile Navigation Menu */}
       {mobileOpen && (
-        <nav className="md:hidden mt-4 bg-white/90 backdrop-blur-xl border border-black/[0.08] rounded-2xl p-2 shadow-lg flex flex-col gap-1">
+        <nav className="md:hidden mt-4 bg-white/90 backdrop-blur-xl border border-black/[0.08] rounded-lg p-2  flex flex-col gap-1">
           {navItems.map((item) => {
             const Icon = item.icon;
             const isActive = pathname === item.href || (item.href !== '/' && pathname.startsWith(item.href));
@@ -151,11 +151,11 @@ export default function Navbar() {
                 onClick={() => setMobileOpen(false)}
                 className={`flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-semibold transition-all duration-200 ${
                   isActive
-                    ? 'bg-[#007aff]/10 text-[#007aff]'
-                    : 'text-zinc-600 hover:bg-black/[0.04] hover:text-[#1c1c1e]'
+                    ? 'bg-[var(--color-accent)]/10 text-[var(--color-accent)]'
+                    : 'text-zinc-600 hover:bg-black/[0.04] hover:text-[var(--color-ink)]'
                 }`}
               >
-                <Icon className={`w-5 h-5 ${isActive ? 'text-[#007aff]' : 'text-zinc-400'}`} />
+                <Icon className={`w-5 h-5 ${isActive ? 'text-[var(--color-accent)]' : 'text-zinc-400'}`} />
                 {item.label}
               </Link>
             );

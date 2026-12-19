@@ -33,12 +33,12 @@ export default function BottomNav() {
               key={item.href}
               href={item.href}
               className={`flex flex-col items-center justify-center w-full py-1 gap-0.5 transition-all ${
-                isActive ? 'text-[#007aff]' : 'text-zinc-400 hover:text-zinc-600'
+                isActive ? 'text-[var(--color-accent)]' : 'text-zinc-400 hover:text-zinc-600'
               }`}
               aria-current={isActive ? 'page' : undefined}
             >
-              <Icon className={`w-6 h-6 ${isActive ? 'fill-[#007aff]/10' : ''}`} />
-              <span className={`text-[10px] font-semibold ${isActive ? 'text-[#007aff]' : 'text-zinc-500'}`}>
+              <Icon className={`w-6 h-6 ${isActive ? 'fill-[var(--color-accent)]/10' : ''}`} />
+              <span className={`text-[10px] font-semibold ${isActive ? 'text-[var(--color-accent)]' : 'text-zinc-500'}`}>
                 {item.label}
               </span>
             </Link>

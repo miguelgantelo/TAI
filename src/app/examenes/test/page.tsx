@@ -240,18 +240,18 @@ function TestExecutionContent() {
   if (noQuestions) {
     return (
       <div className="flex flex-col items-center justify-center text-center py-20 space-y-6 max-w-md mx-auto">
-        <div className="w-16 h-16 rounded-2xl bg-[#ffd60a]/10 flex items-center justify-center">
+        <div className="w-16 h-16 rounded-lg bg-[#ffd60a]/10 flex items-center justify-center">
           <CheckCircle2 className="w-8 h-8 text-[#ffd60a]" />
         </div>
         <div className="space-y-2">
-          <h2 className="text-xl font-bold text-[#1c1c1e]">¡Sin errores pendientes!</h2>
+          <h2 className="text-xl font-bold text-[var(--color-ink)]">¡Sin errores pendientes!</h2>
           <p className="text-sm text-zinc-500 leading-relaxed">
             No tienes preguntas falladas sin resolver en tu cuaderno de errores. Sigue haciendo tests para llenar tu cuaderno.
           </p>
         </div>
         <Link
           href="/examenes"
-          className="px-6 py-3 rounded-xl bg-[#007aff] text-white text-sm font-bold hover:bg-[#0062cc] transition-colors"
+          className="px-6 py-3 rounded-xl bg-[var(--color-accent)] text-white text-sm font-bold hover:bg-[var(--color-accent-hover)] transition-colors"
         >
           Hacer un test nuevo
         </Link>
@@ -262,7 +262,7 @@ function TestExecutionContent() {
   if (questions.length === 0) {
     return (
       <div className="flex flex-col items-center justify-center text-center py-20 space-y-4">
-        <div className="w-8 h-8 border-2 border-[#007aff] border-t-transparent rounded-full animate-spin" />
+        <div className="w-8 h-8 border-2 border-[var(--color-accent)] border-t-transparent rounded-full animate-spin" />
         <p className="text-zinc-500 text-sm">Cargando preguntas...</p>
       </div>
     );
@@ -277,9 +277,9 @@ function TestExecutionContent() {
 
   const renderGridModal = () => (
     <div className={`fixed inset-0 z-[60] flex items-end justify-center sm:items-center sm:p-4 bg-black/40 backdrop-blur-sm transition-opacity ${isGridOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}>
-      <div className={`bg-[#f2f2f7] w-full sm:max-w-md rounded-t-3xl sm:rounded-3xl p-6 shadow-2xl transform transition-transform ${isGridOpen ? 'translate-y-0' : 'translate-y-full sm:scale-95'}`}>
+      <div className={`bg-[var(--color-paper)] w-full sm:max-w-md rounded-t-3xl sm:rounded-xl p-6  transform transition-transform ${isGridOpen ? 'translate-y-0' : 'translate-y-full sm:scale-95'}`}>
         <div className="flex items-center justify-between mb-6">
-          <h3 className="text-lg font-bold text-[#1c1c1e]">Mapa del Examen</h3>
+          <h3 className="text-lg font-bold text-[var(--color-ink)]">Mapa del Examen</h3>
           <button onClick={() => setIsGridOpen(false)} className="p-2 bg-black/[0.05] rounded-full text-zinc-500 hover:text-black">
             <X className="w-5 h-5" />
           </button>
@@ -296,11 +296,11 @@ function TestExecutionContent() {
                 onClick={() => { setCurrentIndex(idx); setIsGridOpen(false); }}
                 className={`aspect-square rounded-xl text-xs font-semibold flex items-center justify-center transition-all ${
                   isCur
-                    ? 'bg-[#007aff] text-white ring-2 ring-[#007aff]/30'
+                    ? 'bg-[var(--color-accent)] text-white ring-2 ring-[var(--color-accent)]/30'
                     : isFlg
                     ? 'bg-[#ff9500]/20 text-[#ff9500] border border-[#ff9500]/30'
                     : isAns
-                    ? 'bg-zinc-200 text-[#1c1c1e]'
+                    ? 'bg-zinc-200 text-[var(--color-ink)]'
                     : 'bg-white border border-black/[0.08] text-zinc-400 hover:bg-zinc-50'
                 }`}
               >
@@ -318,10 +318,10 @@ function TestExecutionContent() {
       {renderGridModal()}
       
       {/* Top Controls Bar */}
-      <div className="system-card p-4 rounded-2xl flex items-center justify-between gap-2 md:gap-4 flex-wrap">
+      <div className="system-card p-4 rounded-lg flex items-center justify-between gap-2 md:gap-4 flex-wrap">
         <button
           onClick={() => router.push('/examenes')}
-          className="inline-flex items-center gap-1 md:gap-2 text-xs font-semibold text-zinc-500 hover:text-[#1c1c1e] transition-colors"
+          className="inline-flex items-center gap-1 md:gap-2 text-xs font-semibold text-zinc-500 hover:text-[var(--color-ink)] transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
           <span className="hidden sm:inline">Salir</span>
@@ -329,14 +329,14 @@ function TestExecutionContent() {
 
         {/* Timer & Pause */}
         <div className="flex items-center gap-1">
-          <div className={`flex items-center gap-2 px-3.5 py-1.5 rounded-l-xl text-sm font-semibold font-mono ${isPaused ? 'bg-orange-100 text-orange-600' : 'bg-black/[0.04] text-[#1c1c1e]'}`}>
+          <div className={`flex items-center gap-2 px-3.5 py-1.5 rounded-l-xl text-sm font-semibold font-mono ${isPaused ? 'bg-[var(--color-paper)] text-[var(--color-accent)]' : 'bg-black/[0.04] text-[var(--color-ink)]'}`}>
             <Clock className="w-4 h-4" />
             <span>{formatTime(timeLeft)}</span>
           </div>
           {!isFinished && (
             <button 
               onClick={() => setIsPaused(!isPaused)} 
-              className={`p-1.5 rounded-r-xl transition-colors ${isPaused ? 'bg-orange-100 text-orange-600 hover:bg-orange-200' : 'bg-black/[0.04] text-zinc-600 hover:text-black hover:bg-black/[0.08]'}`}
+              className={`p-1.5 rounded-r-xl transition-colors ${isPaused ? 'bg-[var(--color-paper)] text-[var(--color-accent)] hover:bg-[var(--color-paper)]' : 'bg-black/[0.04] text-zinc-600 hover:text-black hover:bg-black/[0.08]'}`}
               title={isPaused ? "Reanudar" : "Pausar"}
             >
               {isPaused ? <Play className="w-5 h-5" /> : <Pause className="w-5 h-5" />}
@@ -369,15 +369,15 @@ function TestExecutionContent() {
         <div className="relative">
           {/* Pause Overlay */}
           {isPaused && (
-            <div className="absolute inset-0 z-10 bg-white/80 backdrop-blur-md rounded-3xl flex flex-col items-center justify-center gap-4 border border-black/[0.08]">
-              <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center">
-                <Pause className="w-8 h-8 text-orange-500" />
+            <div className="absolute inset-0 z-10 bg-white/80 backdrop-blur-md rounded-xl flex flex-col items-center justify-center gap-4 border border-black/[0.08]">
+              <div className="w-16 h-16 bg-[var(--color-paper)] rounded-full flex items-center justify-center">
+                <Pause className="w-8 h-8 text-[var(--color-accent)]" />
               </div>
-              <h2 className="text-xl font-bold text-[#1c1c1e]">Examen en Pausa</h2>
+              <h2 className="text-xl font-bold text-[var(--color-ink)]">Examen en Pausa</h2>
               <p className="text-zinc-500 text-sm">El cronómetro está detenido y las preguntas ocultas.</p>
               <button
                 onClick={() => setIsPaused(false)}
-                className="mt-4 px-6 py-2.5 rounded-xl bg-[#007aff] text-white font-bold hover:bg-[#0062cc] shadow-sm transition-colors"
+                className="mt-4 px-6 py-2.5 rounded-xl bg-[var(--color-accent)] text-white font-bold hover:bg-[var(--color-accent-hover)] shadow-sm transition-colors"
               >
                 Reanudar Examen
               </button>
@@ -388,12 +388,12 @@ function TestExecutionContent() {
             onTouchStart={onTouchStart}
             onTouchMove={onTouchMove}
             onTouchEnd={onTouchEndHandler}
-            className={`system-card p-6 md:p-8 rounded-3xl space-y-6 transition-opacity ${isPaused ? 'opacity-30 pointer-events-none' : 'opacity-100'}`}
+            className={`system-card p-6 md:p-8 rounded-xl space-y-6 transition-opacity ${isPaused ? 'opacity-30 pointer-events-none' : 'opacity-100'}`}
           >
             {/* Question Meta Header */}
             <div className="flex items-center justify-between border-b border-black/[0.06] pb-4">
               <div className="flex items-center gap-3 flex-wrap">
-                <span className="px-3 py-1 rounded-full text-xs font-bold bg-[#007aff]/10 text-[#007aff]">
+                <span className="px-3 py-1 rounded-full text-xs font-bold bg-[var(--color-accent)]/10 text-[var(--color-accent)]">
                   Pregunta {currentIndex + 1} de {questions.length}
                 </span>
                 <span className="text-xs text-zinc-500 line-clamp-1 max-w-[200px] sm:max-w-full" title={currentQ.block}>{currentQ.block}</span>
@@ -414,7 +414,7 @@ function TestExecutionContent() {
 
             {/* Question Prompt */}
             <div className="space-y-4">
-              <h2 className="text-lg md:text-xl font-bold text-[#1c1c1e] leading-relaxed">
+              <h2 className="text-lg md:text-xl font-bold text-[var(--color-ink)] leading-relaxed">
                 {currentQ.question}
               </h2>
 
@@ -426,15 +426,15 @@ function TestExecutionContent() {
                     <button
                       key={optIdx}
                       onClick={() => selectAnswer(optIdx)}
-                      className={`w-full p-4 rounded-2xl border text-left text-sm md:text-base font-medium transition-all flex items-center justify-between ${
+                      className={`w-full p-4 rounded-lg border text-left text-sm md:text-base font-medium transition-all flex items-center justify-between ${
                         isSelected
-                          ? 'bg-[#007aff]/10 border-[#007aff] text-[#007aff] font-semibold ring-1 ring-[#007aff]/20'
+                          ? 'bg-[var(--color-accent)]/10 border-[var(--color-accent)] text-[var(--color-accent)] font-semibold ring-1 ring-[var(--color-accent)]/20'
                           : 'bg-white border-black/[0.08] text-zinc-800 hover:bg-zinc-50 active:bg-zinc-100'
                       }`}
                     >
                       <span className="pr-4">{opt}</span>
                       <div className={`shrink-0 w-6 h-6 rounded-full border flex items-center justify-center text-[11px] font-bold ${
-                        isSelected ? 'bg-[#007aff] text-white border-[#007aff]' : 'border-zinc-300 text-zinc-400'
+                        isSelected ? 'bg-[var(--color-accent)] text-white border-[var(--color-accent)]' : 'border-zinc-300 text-zinc-400'
                       }`}>
                         {String.fromCharCode(65 + optIdx)}
                       </div>
@@ -466,11 +466,11 @@ function TestExecutionContent() {
                       onClick={() => setCurrentIndex(idx)}
                       className={`shrink-0 w-8 h-8 rounded-lg text-xs font-semibold flex items-center justify-center transition-all ${
                         isCur
-                          ? 'bg-[#007aff] text-white ring-2 ring-[#007aff]/30'
+                          ? 'bg-[var(--color-accent)] text-white ring-2 ring-[var(--color-accent)]/30'
                           : isFlg
                           ? 'bg-[#ff9500]/20 text-[#ff9500]'
                           : isAns
-                          ? 'bg-zinc-200 text-[#1c1c1e]'
+                          ? 'bg-zinc-200 text-[var(--color-ink)]'
                           : 'bg-black/[0.04] text-zinc-400 hover:bg-black/[0.08]'
                       }`}
                     >
@@ -488,7 +488,7 @@ function TestExecutionContent() {
                 Siguiente <ChevronRight className="w-4 h-4" />
               </button>
             </div>
-            <div className="md:hidden text-center mt-2 opacity-50 text-[10px] uppercase font-bold tracking-widest text-zinc-400">
+            <div className="md:hidden text-center mt-2 opacity-50 text-[10px]  font-bold  text-zinc-400">
               {currentIndex > 0 ? '← Desliza ' : ''}Desliza para cambiar{currentIndex < questions.length - 1 ? ' →' : ''}
             </div>
           </div>
@@ -497,34 +497,34 @@ function TestExecutionContent() {
         /* Results Breakdown Screen */
         <div className="space-y-8">
           {/* Result Banner */}
-          <div className={`p-8 rounded-3xl border flex flex-col md:flex-row items-center justify-between gap-6 ${
+          <div className={`p-8 rounded-xl border flex flex-col md:flex-row items-center justify-between gap-6 ${
             scoreData?.passed
               ? 'bg-[#34c759]/10 border-[#34c759]/30'
               : 'bg-[#ff3b30]/10 border-[#ff3b30]/30'
           }`}>
             <div className="space-y-2 text-center md:text-left">
-              <span className={`px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider inline-block ${
+              <span className={`px-3 py-1 rounded-full text-xs font-bold   inline-block ${
                 scoreData?.passed ? 'bg-[#34c759]/20 text-[#34c759]' : 'bg-[#ff3b30]/20 text-[#ff3b30]'
               }`}>
                 {scoreData?.passed ? '¡Apto! - Examen Superado' : 'No Apto - Necesita Repaso'}
               </span>
-              <h2 className="text-3xl font-extrabold text-[#1c1c1e]">
-                Nota Ponderada: <span className="text-[#007aff]">{scoreData?.netScore}</span> / {questions.length}
+              <h2 className="text-3xl font-extrabold text-[var(--color-ink)]">
+                Nota Ponderada: <span className="text-[var(--color-accent)]">{scoreData?.netScore}</span> / {questions.length}
               </h2>
               <p className="text-zinc-600 text-xs">
                 Aciertos: {scoreData?.correct} | Fallos: {scoreData?.incorrect} | Blancas: {scoreData?.unanswered}
               </p>
             </div>
 
-            <div className="text-center p-6 rounded-2xl bg-white border border-black/[0.08] min-w-[160px] shadow-sm">
-              <div className="text-4xl font-extrabold text-[#1c1c1e]">{scoreData?.scorePercent}%</div>
+            <div className="text-center p-6 rounded-lg bg-white border border-black/[0.08] min-w-[160px] shadow-sm">
+              <div className="text-4xl font-extrabold text-[var(--color-ink)]">{scoreData?.scorePercent}%</div>
               <div className="text-xs text-zinc-500 mt-1">Porcentaje Global</div>
             </div>
           </div>
 
           {/* Detailed Question Review List */}
           <div className="space-y-4">
-            <h3 className="text-xl font-bold text-[#1c1c1e]">Revisión Detallada de Preguntas</h3>
+            <h3 className="text-xl font-bold text-[var(--color-ink)]">Revisión Detallada de Preguntas</h3>
 
             {questions.map((q, idx) => {
               const userAns = userAnswers[idx];
@@ -534,7 +534,7 @@ function TestExecutionContent() {
               return (
                 <div
                   key={q.id}
-                  className={`p-6 rounded-2xl border space-y-3 ${
+                  className={`p-6 rounded-lg border space-y-3 ${
                     isCorrect
                       ? 'bg-[#34c759]/5 border-[#34c759]/30'
                       : isUnanswered
@@ -543,7 +543,7 @@ function TestExecutionContent() {
                   }`}
                 >
                   <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3 sm:gap-4">
-                    <h4 className="text-sm font-bold text-[#1c1c1e]">
+                    <h4 className="text-sm font-bold text-[var(--color-ink)]">
                       {idx + 1}. {q.question}
                     </h4>
                     <span className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold self-start sm:self-auto shrink-0 ${
@@ -568,9 +568,9 @@ function TestExecutionContent() {
                           key={optIdx}
                           className={`p-3 rounded-xl text-xs sm:text-sm font-medium border flex items-center justify-between ${
                             isCorrectChoice
-                              ? 'bg-[#34c759]/15 border-[#34c759]/40 text-[#1c1c1e] font-semibold'
+                              ? 'bg-[#34c759]/15 border-[#34c759]/40 text-[var(--color-ink)] font-semibold'
                               : isUserChoice
-                              ? 'bg-[#ff3b30]/15 border-[#ff3b30]/40 text-[#1c1c1e] font-semibold'
+                              ? 'bg-[#ff3b30]/15 border-[#ff3b30]/40 text-[var(--color-ink)] font-semibold'
                               : 'bg-white border-black/[0.06] text-zinc-600'
                           }`}
                         >
@@ -584,7 +584,7 @@ function TestExecutionContent() {
 
                   {/* Explanation */}
                   {q.explanation && (
-                    <div className="mt-3 p-3 rounded-xl bg-[#007aff]/5 border border-[#007aff]/20 text-xs sm:text-sm text-[#007aff] leading-relaxed">
+                    <div className="mt-3 p-3 rounded-xl bg-[var(--color-accent)]/5 border border-[var(--color-accent)]/20 text-xs sm:text-sm text-[var(--color-accent)] leading-relaxed">
                       <strong>Justificación:</strong> {q.explanation}
                     </div>
                   )}

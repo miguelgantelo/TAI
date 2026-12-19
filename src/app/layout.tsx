@@ -6,7 +6,12 @@ import DonationBanner from '@/components/DonationBanner';
 import ReviewWidget from '@/components/ReviewWidget';
 import BottomNav from '@/components/BottomNav';
 import CookieBanner from '@/components/CookieBanner';
+import { Newsreader, IBM_Plex_Sans } from 'next/font/google';
 import './globals.css';
+
+// Layout del HTML: `newsreader` = títulos, `plex` = interfaz (variables CSS en globals.css)
+const newsreader = Newsreader({ subsets: ['latin'], variable: '--font-newsreader', display: 'swap' });
+const plex = IBM_Plex_Sans({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-plex', display: 'swap' });
 
 export const metadata: Metadata = {
   title: {
@@ -59,7 +64,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: '#f2f2f7',
+  themeColor: 'var(--color-paper)',
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,
@@ -72,11 +77,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es" className="light">
+    <html lang="es" className={`light ${newsreader.variable} ${plex.variable}`}>
       <head>
         <link rel="apple-touch-icon" href="/icons/icon-192x192.png" />
       </head>
-      <body className="bg-[#f2f2f7] text-[#1c1c1e] antialiased min-h-screen flex flex-col selection:bg-[#007aff] selection:text-white md:pb-0 pb-16">
+      <body className="bg-[var(--color-paper)] text-[var(--color-ink)] antialiased min-h-screen flex flex-col selection:bg-[var(--color-accent)] selection:text-white md:pb-0 pb-16">
         <Navbar />
         <DonationBanner />
 
@@ -87,8 +92,8 @@ export default function RootLayout({
         <footer className="border-t border-black/[0.06] bg-white py-6 px-4 text-center text-xs text-zinc-500 mb-16 md:mb-0">
           <p>© 2026 TAI Oposición · Plataforma gratuita para la preparación de Técnico Auxiliar de Informática de la AGE.</p>
           <div className="mt-3 flex flex-wrap justify-center gap-4">
-            <a href="/privacidad" className="text-[#007aff] hover:underline">Privacidad</a>
-            <a href="/terminos" className="text-[#007aff] hover:underline">Términos</a>
+            <a href="/privacidad" className="text-[var(--color-accent)] hover:underline">Privacidad</a>
+            <a href="/terminos" className="text-[var(--color-accent)] hover:underline">Términos</a>
           </div>
         </footer>
 

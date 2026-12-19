@@ -54,7 +54,7 @@ export default function DonateWidget() {
   }, []);
 
   return (
-    <div className="space-y-4 p-6 bg-white rounded-lg shadow-md">
+    <div className="space-y-4 p-6 bg-white rounded-lg ">
       <h2 className="text-2xl font-bold">Apóyanos</h2>
       <p className="text-gray-600">Tu donación nos ayuda a mantener esta plataforma gratuita.</p>
 
@@ -68,7 +68,7 @@ export default function DonateWidget() {
             }}
             className={`px-4 py-2 rounded font-semibold transition-all ${
               amount === preset && !custom
-                ? 'bg-[#007aff] text-white'
+                ? 'bg-[var(--color-accent)] text-white'
                 : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
             }`}
           >
@@ -90,7 +90,7 @@ export default function DonateWidget() {
             setAmount(0);
           }}
           placeholder="Ingresa cantidad"
-          className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#007aff]"
+          className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)]"
         />
       </div>
 
@@ -102,7 +102,7 @@ export default function DonateWidget() {
           className={`px-6 py-2 rounded font-semibold text-white transition-all ${
             loading || displayAmount < 1
               ? 'bg-gray-400 cursor-not-allowed'
-              : 'bg-[#007aff] hover:bg-[#0051d5]'
+              : 'bg-[var(--color-accent)] hover:bg-[#0051d5]'
           }`}
         >
           {loading ? 'Procesando...' : 'Donar'}

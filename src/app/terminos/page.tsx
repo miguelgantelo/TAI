@@ -125,9 +125,9 @@ export default function TermsPage() {
           </p>
         </section>
 
-        <div className="bg-yellow-50 border border-yellow-200 p-4 rounded mt-8">
-          <p className="text-xs text-yellow-800">
-            <strong>⚠️ Aviso Legal:</strong> Estos términos requieren revisión de un abogado
+        <div className="bg-[var(--color-paper)] border border-[var(--color-rule)] p-4 rounded mt-8">
+          <p className="text-xs text-[var(--color-accent)]">
+            <strong>Aviso Legal:</strong> Estos términos requieren revisión de un abogado
             antes del lanzamiento. No reemplazan asesoramiento legal profesional.
           </p>
         </div>

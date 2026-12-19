@@ -136,9 +136,9 @@ export default function PrivacyPage() {
           </p>
         </section>
 
-        <div className="bg-yellow-50 border border-yellow-200 p-4 rounded mt-8">
-          <p className="text-xs text-yellow-800">
-            <strong>⚠️ Aviso Legal:</strong> Esta política requiere revisión y firma de un abogado especializado
+        <div className="bg-[var(--color-paper)] border border-[var(--color-rule)] p-4 rounded mt-8">
+          <p className="text-xs text-[var(--color-accent)]">
+            <strong>Aviso Legal:</strong> Esta política requiere revisión y firma de un abogado especializado
             en GDPR/CCPA antes del lanzamiento. No es un documento jurídicamente vinculante sin verificación legal.
           </p>
         </div>
