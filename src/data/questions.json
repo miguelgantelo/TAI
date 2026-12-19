@@ -46453,5 +46453,2735 @@
     "correctAnswer": 1,
     "explanation": "La seguridad en TI busca evitar el acceso no autorizado y proteger la confidencialidad, integridad y disponibilidad de los datos.",
     "source": "Examen TAI Oficial / EstudiaTAI"
+  },
+  {
+    "id": "b1_t7_n3",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "Según el RGPD, ¿qué se entiende por dato personal?",
+    "options": [
+      "a) Solo los datos sensibles de una persona física",
+      "b) Toda información sobre una persona física identificada o identificable",
+      "c) Cualquier dato almacenado en una base de datos pública",
+      "d) Únicamente el nombre y los apellidos"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 4.1 RGPD: toda información sobre una persona física identificada o identificable.",
+    "source": "RGPD art. 4"
+  },
+  {
+    "id": "b1_t7_n4",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Cuál es un principio relativo al tratamiento de datos personales según el art. 5 RGPD?",
+    "options": [
+      "a) Acumulación ilimitada de datos",
+      "b) Limitación de la finalidad",
+      "c) Conservación indefinida",
+      "d) Tratamiento oculto"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 5.1.b RGPD: limitación de la finalidad (fines determinados, explícitos y legítimos).",
+    "source": "RGPD art. 5"
+  },
+  {
+    "id": "b1_t7_n5",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué principio exige tratar solo los datos adecuados, pertinentes y limitados a lo necesario?",
+    "options": [
+      "a) Exactitud",
+      "b) Minimización de datos",
+      "c) Integridad",
+      "d) Transparencia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 5.1.c RGPD: minimización de datos.",
+    "source": "RGPD art. 5"
+  },
+  {
+    "id": "b1_t7_n6",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Cuál es el plazo general para responder a una solicitud de ejercicio de derechos del interesado?",
+    "options": [
+      "a) 10 días hábiles",
+      "b) 1 mes",
+      "c) 6 meses",
+      "d) 3 meses sin prórroga posible"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 12.3 RGPD: un mes, prorrogable dos meses más si la complejidad lo exige.",
+    "source": "RGPD art. 12"
+  },
+  {
+    "id": "b1_t7_n7",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué base jurídica del tratamiento requiere que el interesado haya dado su consentimiento?",
+    "options": [
+      "a) Ejecución de un contrato",
+      "b) Interés legítimo del responsable",
+      "c) Obligación legal",
+      "d) Consentimiento del interesado"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Art. 6.1.a RGPD: el interesado dio su consentimiento para uno o varios fines específicos.",
+    "source": "RGPD art. 6"
+  },
+  {
+    "id": "b1_t7_n8",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Cuál de las siguientes NO es una categoría especial de datos según el art. 9 RGPD?",
+    "options": [
+      "a) Datos de salud",
+      "b) Datos biométricos para identificar unívocamente",
+      "c) Opiniones políticas",
+      "d) Dirección postal"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La dirección postal es un dato personal ordinario, no una categoría especial.",
+    "source": "RGPD art. 9"
+  },
+  {
+    "id": "b1_t7_n9",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho permite obtener la supresión de los datos cuando ya no son necesarios para la finalidad?",
+    "options": [
+      "a) Derecho de acceso",
+      "b) Derecho de portabilidad",
+      "c) Derecho de supresión o derecho al olvido",
+      "d) Derecho de limitación"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Art. 17 RGPD: derecho de supresión (derecho al olvido).",
+    "source": "RGPD art. 17"
+  },
+  {
+    "id": "b1_t7_n10",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho permite recibir los datos personales en formato estructurado y de uso común para transmitirlos a otro responsable?",
+    "options": [
+      "a) Acceso",
+      "b) Rectificación",
+      "c) Portabilidad",
+      "d) Oposición"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Art. 20 RGPD: derecho a la portabilidad de los datos.",
+    "source": "RGPD art. 20"
+  },
+  {
+    "id": "b1_t7_n11",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Cuál es la edad mínima, según la LOPDGDD, para que un menor consienta el tratamiento de sus datos en servicios de la sociedad de la información?",
+    "options": [
+      "a) 13 años",
+      "b) 14 años",
+      "c) 16 años",
+      "d) 18 años"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 7 LOPDGDD: 14 años.",
+    "source": "LOPDGDD art. 7"
+  },
+  {
+    "id": "b1_t7_n12",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿En qué plazo debe notificarse una violación de seguridad de datos personales a la autoridad de control desde que se tiene constancia?",
+    "options": [
+      "a) 24 horas",
+      "b) 72 horas",
+      "c) 7 días",
+      "d) 30 días"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 33 RGPD: sin dilación indebida y, de ser posible, en 72 horas.",
+    "source": "RGPD art. 33"
+  },
+  {
+    "id": "b1_t7_n13",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Quién es la autoridad de control en materia de protección de datos en España?",
+    "options": [
+      "a) El Defensor del Pueblo",
+      "b) La Agencia Española de Protección de Datos (AEPD)",
+      "c) El Consejo de Transparencia",
+      "d) El Tribunal Constitucional"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La AEPD es la autoridad de control española (título VI LOPDGDD).",
+    "source": "LOPDGDD título VI"
+  },
+  {
+    "id": "b1_t7_n14",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué se entiende por encargado del tratamiento?",
+    "options": [
+      "a) Quien decide los fines y medios del tratamiento",
+      "b) Quien trata datos personales por cuenta del responsable",
+      "c) El interesado titular de los datos",
+      "d) La autoridad de control"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 4.8 RGPD: persona que trata datos por cuenta del responsable.",
+    "source": "RGPD art. 4"
+  },
+  {
+    "id": "b1_t7_n15",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué instrumento debe regular la relación entre responsable y encargado del tratamiento?",
+    "options": [
+      "a) Un contrato u otro acto jurídico que lo regule",
+      "b) Un acta notarial",
+      "c) Un convenio colectivo",
+      "d) Una declaración jurada ante la AEPD"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 28.3 RGPD: contrato u otro acto jurídico vinculante.",
+    "source": "RGPD art. 28"
+  },
+  {
+    "id": "b1_t7_n16",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Cuál de estas funciones corresponde al delegado de protección de datos (DPD)?",
+    "options": [
+      "a) Decidir los fines del tratamiento",
+      "b) Informar y asesorar al responsable y al encargado",
+      "c) Ejecutar las sanciones",
+      "d) Sustituir al interesado"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 39 RGPD: informar, asesorar y supervisar el cumplimiento.",
+    "source": "RGPD art. 39"
+  },
+  {
+    "id": "b1_t7_n17",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Cuál es la cuantía máxima de las multas por infracciones del art. 83.5 RGPD?",
+    "options": [
+      "a) 10 millones de euros o el 2 % de la facturación",
+      "b) 20 millones de euros o el 4 % de la facturación global anual",
+      "c) 1 millón de euros",
+      "d) 50 millones de euros"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 83.5 RGPD: 20 millones o 4 % del volumen de negocio mundial, el mayor.",
+    "source": "RGPD art. 83"
+  },
+  {
+    "id": "b1_t7_n18",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué es la evaluación de impacto relativa a la protección de datos (EIPD)?",
+    "options": [
+      "a) Un informe anual de la AEPD",
+      "b) Un análisis previo cuando el tratamiento entraña alto riesgo para los derechos de las personas",
+      "c) Un registro de consentimientos",
+      "d) Una auditoría financiera"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 35 RGPD: EIPD cuando el tratamiento probablemente suponga un alto riesgo.",
+    "source": "RGPD art. 35"
+  },
+  {
+    "id": "b1_t7_n19",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué obliga el principio de protección de datos desde el diseño?",
+    "options": [
+      "a) Aplicar medidas técnicas y organizativas adecuadas desde la concepción del tratamiento",
+      "b) Borrar todos los datos al año",
+      "c) Publicar los datos en abierto",
+      "d) No tratar datos personales"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 25.1 RGPD: protección de datos desde el diseño.",
+    "source": "RGPD art. 25"
+  },
+  {
+    "id": "b1_t7_n20",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué establece la protección de datos por defecto?",
+    "options": [
+      "a) Que solo se traten los datos necesarios para cada finalidad específica",
+      "b) Que todos los datos sean públicos",
+      "c) Que el usuario tenga que pagar por la privacidad",
+      "d) Que el tratamiento sea siempre automatizado"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 25.2 RGPD: por defecto solo los datos necesarios para cada fin.",
+    "source": "RGPD art. 25"
+  },
+  {
+    "id": "b1_t7_n21",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho permite oponerse al tratamiento basado en interés legítimo o misión pública?",
+    "options": [
+      "a) Derecho de oposición",
+      "b) Derecho de acceso",
+      "c) Derecho de rectificación",
+      "d) Derecho de portabilidad"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 21 RGPD: derecho de oposición.",
+    "source": "RGPD art. 21"
+  },
+  {
+    "id": "b1_t7_n22",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho protege frente a decisiones basadas únicamente en tratamiento automatizado que produzcan efectos jurídicos?",
+    "options": [
+      "a) Derecho a no ser objeto de decisiones individuales automatizadas",
+      "b) Derecho de acceso",
+      "c) Derecho de supresión",
+      "d) Derecho de rectificación"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 22 RGPD: decisiones individuales automatizadas, incluida la elaboración de perfiles.",
+    "source": "RGPD art. 22"
+  },
+  {
+    "id": "b1_t7_n23",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué significa el consentimiento 'libre' en el RGPD?",
+    "options": [
+      "a) Que se puede presumir por no responder",
+      "b) Que no puede condicionarse a la prestación de un servicio no necesario y debe poder retirarse",
+      "c) Que se da una sola vez para siempre",
+      "d) Que se otorga de forma verbal sin registro"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Arts. 4.11 y 7 RGPD: libre, específico, informado e inequívoco; revocable en cualquier momento.",
+    "source": "RGPD arts. 4 y 7"
+  },
+  {
+    "id": "b1_t7_n24",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Es válido el consentimiento tácito basado en casillas premarcadas?",
+    "options": [
+      "a) Sí, siempre",
+      "b) No; el consentimiento requiere una acción afirmativa clara",
+      "c) Solo en la Administración",
+      "d) Solo para menores"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Considerando 32 RGPD: no hay consentimiento por silencio, casillas premarcadas ni inacción.",
+    "source": "RGPD considerando 32"
+  },
+  {
+    "id": "b1_t7_n25",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho permite solicitar la limitación del tratamiento mientras se verifica la exactitud de los datos?",
+    "options": [
+      "a) Derecho de limitación del tratamiento",
+      "b) Derecho de acceso",
+      "c) Derecho de portabilidad",
+      "d) Derecho de supresión"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 18 RGPD: limitación del tratamiento.",
+    "source": "RGPD art. 18"
+  },
+  {
+    "id": "b1_t7_n26",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué artículo del RGPD regula el derecho de rectificación de datos inexactos?",
+    "options": [
+      "a) Art. 15",
+      "b) Art. 16",
+      "c) Art. 17",
+      "d) Art. 18"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 16 RGPD: derecho de rectificación.",
+    "source": "RGPD art. 16"
+  },
+  {
+    "id": "b1_t7_n27",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué artículo del RGPD regula el derecho de acceso del interesado?",
+    "options": [
+      "a) Artículo 15",
+      "b) Artículo 20",
+      "c) Artículo 25",
+      "d) Artículo 33"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 15 RGPD: derecho de acceso.",
+    "source": "RGPD art. 15"
+  },
+  {
+    "id": "b1_t7_n28",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué es un registro de actividades de tratamiento?",
+    "options": [
+      "a) Un listado de empleados",
+      "b) Un registro documental que describe los tratamientos de datos del responsable o encargado",
+      "c) Un libro de sentencias",
+      "d) Un inventario de hardware"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 30 RGPD: registro de actividades de tratamiento.",
+    "source": "RGPD art. 30"
+  },
+  {
+    "id": "b1_t7_n29",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué requisito básico tiene una transferencia internacional de datos fuera del EEE sin decisión de adecuación?",
+    "options": [
+      "a) Ninguno",
+      "b) Garantías adecuadas, como cláusulas contractuales tipo",
+      "c) Autorización del Consejo de Europa",
+      "d) Solo consentimiento verbal"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 46 RGPD: garantías adecuadas, incluidas cláusulas tipo.",
+    "source": "RGPD art. 46"
+  },
+  {
+    "id": "b1_t7_n30",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho digital reconoce la LOPDGDD para el acceso a internet en condiciones de igualdad?",
+    "options": [
+      "a) Derecho a la neutralidad de internet",
+      "b) Derecho al acceso universal a internet",
+      "c) Derecho a la desconexión digital",
+      "d) Derecho a la educación digital"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 81 LOPDGDD: derecho de acceso universal a internet.",
+    "source": "LOPDGDD art. 81"
+  },
+  {
+    "id": "b1_t7_n31",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho digital garantiza el descanso fuera del horario laboral?",
+    "options": [
+      "a) Derecho a la desconexión digital",
+      "b) Derecho a la neutralidad",
+      "c) Derecho a la portabilidad",
+      "d) Derecho al testamento digital"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 88 LOPDGDD: derecho a la desconexión digital en el ámbito laboral.",
+    "source": "LOPDGDD art. 88"
+  },
+  {
+    "id": "b1_t7_n32",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué establece la LOPDGDD sobre el uso de videovigilancia en el lugar de trabajo?",
+    "options": [
+      "a) Está prohibida en cualquier caso",
+      "b) Se permite con información previa, expresa, clara y concisa a trabajadores",
+      "c) Solo se permite en la vía pública",
+      "d) No requiere información alguna"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 89 LOPDGDD: deber de información previa a trabajadores y representantes.",
+    "source": "LOPDGDD art. 89"
+  },
+  {
+    "id": "b1_t7_n33",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho permite a los herederos decidir sobre los datos del causante en servicios digitales?",
+    "options": [
+      "a) Derecho al testamento digital",
+      "b) Derecho de acceso al registro civil",
+      "c) Derecho de portabilidad",
+      "d) Derecho de rectificación"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 96 LOPDGDD: testamento digital.",
+    "source": "LOPDGDD art. 96"
+  },
+  {
+    "id": "b1_t7_n34",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué es el principio de responsabilidad proactiva?",
+    "options": [
+      "a) Responder solo cuando la AEPD lo pida",
+      "b) Que el responsable debe poder demostrar el cumplimiento",
+      "c) Que el encargado asume todas las culpas",
+      "d) Que el interesado debe demostrar el daño"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 5.2 RGPD: principio de responsabilidad proactiva (accountability).",
+    "source": "RGPD art. 5"
+  },
+  {
+    "id": "b1_t7_n35",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué significa el principio de exactitud del art. 5 RGPD?",
+    "options": [
+      "a) Que los datos deben ser siempre verdaderos sin excepción",
+      "b) Que los datos deben mantenerse actualizados y suprimirse o rectificarse si son inexactos",
+      "c) Que no se pueden modificar",
+      "d) Que deben ser copias exactas de otros registros"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 5.1.d RGPD: exactitud y actualización.",
+    "source": "RGPD art. 5"
+  },
+  {
+    "id": "b1_t7_n36",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Cuál de estos datos NO se considera de categoría especial?",
+    "options": [
+      "a) Datos genéticos",
+      "b) Datos sobre afiliación sindical",
+      "c) Dirección de correo corporativo",
+      "d) Datos relativos a la vida sexual"
+    ],
+    "correctAnswer": 2,
+    "explanation": "El correo corporativo es un dato personal ordinario.",
+    "source": "RGPD art. 9"
+  },
+  {
+    "id": "b1_t7_n37",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Cuándo debe comunicarse una brecha de seguridad al interesado?",
+    "options": [
+      "a) Sin dilación indebida, si entraña alto riesgo para sus derechos",
+      "b) En 30 días siempre",
+      "c) En 6 meses",
+      "d) Nunca"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 34 RGPD: comunicación al interesado sin dilación indebida si hay alto riesgo.",
+    "source": "RGPD art. 34"
+  },
+  {
+    "id": "b1_t7_n38",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué base jurídica permite tratar datos cuando es necesario para cumplir una obligación legal?",
+    "options": [
+      "a) Art. 6.1.c RGPD",
+      "b) Art. 6.1.a RGPD",
+      "c) Art. 6.1.e RGPD",
+      "d) Art. 6.1.f RGPD"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 6.1.c RGPD: obligación legal.",
+    "source": "RGPD art. 6"
+  },
+  {
+    "id": "b1_t7_n39",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué base jurídica permite tratar datos para proteger intereses vitales?",
+    "options": [
+      "a) Art. 6.1.d RGPD",
+      "b) Art. 6.1.b RGPD",
+      "c) Art. 6.1.a RGPD",
+      "d) Art. 6.1.g RGPD"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 6.1.d RGPD: intereses vitales.",
+    "source": "RGPD art. 6"
+  },
+  {
+    "id": "b1_t7_n40",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué información debe facilitarse al interesado en el momento de la recogida de sus datos directamente de él?",
+    "options": [
+      "a) Identidad del responsable, finalidades y base jurídica",
+      "b) Solo el número de teléfono del DPD",
+      "c) Nada, si lo pide después",
+      "d) Solo la hora de la recogida"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 13 RGPD: información en la recogida.",
+    "source": "RGPD art. 13"
+  },
+  {
+    "id": "b1_t7_n41",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué artículo del RGPD regula la información cuando los datos no se obtienen del interesado?",
+    "options": [
+      "a) Art. 13",
+      "b) Art. 14",
+      "c) Art. 15",
+      "d) Art. 16"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 14 RGPD: datos no obtenidos del interesado.",
+    "source": "RGPD art. 14"
+  },
+  {
+    "id": "b1_t7_n42",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué regula el art. 32 RGPD?",
+    "options": [
+      "a) Derecho de acceso",
+      "b) Seguridad del tratamiento",
+      "c) Transferencias internacionales",
+      "d) Régimen sancionador"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 32 RGPD: seguridad del tratamiento.",
+    "source": "RGPD art. 32"
+  },
+  {
+    "id": "b1_t7_n43",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Cuál es la función principal de la Agencia Española de Protección de Datos?",
+    "options": [
+      "a) Dictar leyes orgánicas",
+      "b) Velar por el cumplimiento de la normativa de protección de datos",
+      "c) Gestionar el DNI electrónico",
+      "d) Resolver conflictos laborales"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La AEPD supervisa el cumplimiento de la normativa de protección de datos.",
+    "source": "LOPDGDD título VI"
+  },
+  {
+    "id": "b1_t7_n44",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué se considera tratamiento de datos personales?",
+    "options": [
+      "a) Solo la recogida de datos en papel",
+      "b) Cualquier operación sobre datos personales: recogida, registro, conservación, consulta, etc.",
+      "c) Solo el borrado de datos",
+      "d) Solo la transferencia a terceros"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 4.2 RGPD: definición amplia de tratamiento.",
+    "source": "RGPD art. 4"
+  },
+  {
+    "id": "b1_t7_n45",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho permite rectificar contenidos personales publicados en internet por medios de comunicación o redes sociales?",
+    "options": [
+      "a) Derecho de rectificación en internet",
+      "b) Derecho de acceso a la AEPD",
+      "c) Derecho de oposición sistemático",
+      "d) Derecho de portabilidad a la Administración"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 85 LOPDGDD: derecho de rectificación en internet.",
+    "source": "LOPDGDD art. 85"
+  },
+  {
+    "id": "b1_t7_n46",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho digital protege frente al uso de sistemas de geolocalización en el ámbito laboral?",
+    "options": [
+      "a) Derecho a la intimidad frente al uso de dispositivos de geolocalización",
+      "b) Derecho de acceso universal",
+      "c) Derecho de neutralidad",
+      "d) Derecho a la educación digital"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 90 LOPDGDD: derecho a la intimidad frente a sistemas de geolocalización.",
+    "source": "LOPDGDD art. 90"
+  },
+  {
+    "id": "b1_t7_n47",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho garantiza la neutralidad de internet según la LOPDGDD?",
+    "options": [
+      "a) Derecho a que el tráfico se trate sin discriminación",
+      "b) Derecho a bloquear sitios",
+      "c) Derecho a exigir publicidad",
+      "d) Derecho a cobrar por el acceso"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 80 LOPDGDD: neutralidad de internet.",
+    "source": "LOPDGDD art. 80"
+  },
+  {
+    "id": "b1_t7_n48",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho protege a los menores frente a contenidos inadecuados en internet?",
+    "options": [
+      "a) Derecho a la educación digital",
+      "b) Derecho de protección de los menores en internet",
+      "c) Derecho de portabilidad",
+      "d) Derecho al testamento digital"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 84 LOPDGDD: protección de los menores en internet.",
+    "source": "LOPDGDD art. 84"
+  },
+  {
+    "id": "b1_t7_n49",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Cuál es la diferencia entre responsable y encargado del tratamiento?",
+    "options": [
+      "a) El responsable decide fines y medios; el encargado trata por cuenta del responsable",
+      "b) No hay diferencia",
+      "c) El encargado decide los fines",
+      "d) El responsable es siempre una Administración"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Arts. 4.7 y 4.8 RGPD.",
+    "source": "RGPD art. 4"
+  },
+  {
+    "id": "b1_t7_n50",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué se requiere para tratar datos de salud sin consentimiento explícito?",
+    "options": [
+      "a) Nada",
+      "b) Otra excepción del art. 9.2, como fines de medicina preventiva o interés público",
+      "c) Solo la firma del médico",
+      "d) Autorización de la AEPD siempre"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 9.2 RGPD: excepciones al tratamiento de categorías especiales.",
+    "source": "RGPD art. 9"
+  },
+  {
+    "id": "b1_t7_n51",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué es un 'fichero' en el sentido del RGPD?",
+    "options": [
+      "a) Solo bases de datos electrónicas",
+      "b) Todo conjunto estructurado de datos personales accesible según criterios determinados, en soporte manual o automatizado",
+      "c) Solo los archivos de texto",
+      "d) Solo los registros públicos"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 4.6 RGPD: sistema de archivo.",
+    "source": "RGPD art. 4"
+  },
+  {
+    "id": "b1_t7_n52",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué sanción pueden imponer la AEPD por infracciones muy graves según la LOPDGDD?",
+    "options": [
+      "a) Apercibimiento",
+      "b) Multa de hasta 20 millones o 4 % del volumen de negocio",
+      "c) Cierre del local",
+      "d) Inhabilitación del DPD"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 83 RGPD aplicado por la LOPDGDD: multas administrativas.",
+    "source": "RGPD art. 83"
+  },
+  {
+    "id": "b1_t7_n53",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Quién debe designar un delegado de protección de datos en el sector público?",
+    "options": [
+      "a) Ninguna entidad",
+      "b) Todas las autoridades y organismos públicos",
+      "c) Solo las pymes",
+      "d) Solo los partidos políticos"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 37.1.a RGPD: autoridades y organismos públicos.",
+    "source": "RGPD art. 37"
+  },
+  {
+    "id": "b1_t7_n54",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho asiste a un interesado si considera vulnerados sus derechos de protección de datos?",
+    "options": [
+      "a) Presentar reclamación ante la autoridad de control",
+      "b) Solo acudir a un notario",
+      "c) Ninguno",
+      "d) Presentar una queja en la Mesa del Congreso"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 77 RGPD: derecho a presentar reclamación ante una autoridad de control.",
+    "source": "RGPD art. 77"
+  },
+  {
+    "id": "b1_t7_n55",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué se entiende por tratamiento transfronterizo?",
+    "options": [
+      "a) Tratamiento dentro de un único Estado miembro",
+      "b) Tratamiento en varios Estados miembros o que afecta a interesados de varios Estados",
+      "c) Tratamiento en papel",
+      "d) Tratamiento sin ordenador"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 4.23 RGPD: tratamiento transfronterizo.",
+    "source": "RGPD art. 4"
+  },
+  {
+    "id": "b1_t7_n56",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho tiene el interesado frente a un responsable que trata sus datos con fines de mercadotecnia directa?",
+    "options": [
+      "a) Derecho a oponerse en cualquier momento",
+      "b) Derecho a cobrar por ello",
+      "c) Derecho a ser olvidado sin petición",
+      "d) Ninguno"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 21.2 RGPD: oposición a la mercadotecnia directa.",
+    "source": "RGPD art. 21"
+  },
+  {
+    "id": "b1_t7_n57",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué indica el principio de limitación del plazo de conservación?",
+    "options": [
+      "a) Los datos se conservan indefinidamente",
+      "b) Los datos se mantienen solo el tiempo necesario para la finalidad",
+      "c) Los datos se borran en 24 horas",
+      "d) Los datos deben conservarse 100 años"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 5.1.e RGPD.",
+    "source": "RGPD art. 5"
+  },
+  {
+    "id": "b1_t7_n58",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué es el principio de integridad y confidencialidad?",
+    "options": [
+      "a) Que los datos sean públicos",
+      "b) Que se garantice seguridad adecuada frente a tratamiento no autorizado o pérdida",
+      "c) Que no existan copias de seguridad",
+      "d) Que el DPD revise cada dato"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 5.1.f RGPD.",
+    "source": "RGPD art. 5"
+  },
+  {
+    "id": "b1_t7_n59",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Cuándo debe consultarse a la autoridad de control antes de tratar datos?",
+    "options": [
+      "a) Cuando la EIPD muestre un alto riesgo residual",
+      "b) Nunca",
+      "c) Solo si lo pide el interesado",
+      "d) Cada vez que se actualiza una web"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 36 RGPD: consulta previa cuando el riesgo residual es alto.",
+    "source": "RGPD art. 36"
+  },
+  {
+    "id": "b1_t7_n60",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho permite solicitar el borrado de datos recogidos cuando el interesado era menor de edad?",
+    "options": [
+      "a) Derecho de supresión reforzado",
+      "b) Derecho de acceso",
+      "c) Derecho de oposición",
+      "d) Derecho de portabilidad"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Considerando 65 RGPD: supresión de datos recogidos siendo menor.",
+    "source": "RGPD considerando 65"
+  },
+  {
+    "id": "b1_t7_n61",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué es la información por capas en protección de datos?",
+    "options": [
+      "a) Ofrecer la información en niveles progresivos: primera capa resumida y segunda capa detallada",
+      "b) Ocultar la información",
+      "c) Enviar la información solo en papel",
+      "d) Informar solo al DPD"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Guía de la AEPD sobre el deber de informar por capas.",
+    "source": "AEPD guía información"
+  },
+  {
+    "id": "b1_t7_n62",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué órgano vela por el derecho de acceso a la información pública y la transparencia?",
+    "options": [
+      "a) Consejo de Transparencia y Buen Gobierno",
+      "b) AEPD",
+      "c) Tribunal de Cuentas",
+      "d) Defensor del Pueblo solamente"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Ley 19/2013: Consejo de Transparencia y Buen Gobierno.",
+    "source": "Ley 19/2013"
+  },
+  {
+    "id": "b1_t7_n63",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué es un dato anonimizado?",
+    "options": [
+      "a) Dato que no permite identificar a la persona por medios razonables, de forma irreversible",
+      "b) Dato cifrado",
+      "c) Dato seudonimizado",
+      "d) Dato de categoría especial"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Considerando 26 RGPD: datos anonimizados fuera del ámbito del RGPD.",
+    "source": "RGPD considerando 26"
+  },
+  {
+    "id": "b1_t7_n64",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué significa la portabilidad de datos respecto a la interoperabilidad?",
+    "options": [
+      "a) Compartir datos sin control",
+      "b) Permitir trasladar datos entre responsables en formato estructurado y de uso común",
+      "c) Vender datos",
+      "d) Eliminar copias"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 20 RGPD: portabilidad entre responsables.",
+    "source": "RGPD art. 20"
+  },
+  {
+    "id": "b1_t7_n65",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué norma europea sustituyó a la Directiva 95/46/CE?",
+    "options": [
+      "a) Reglamento (UE) 2016/679 (RGPD)",
+      "b) Directiva 2002/58/CE",
+      "c) Reglamento 2024/1689",
+      "d) Directiva 2019/790"
+    ],
+    "correctAnswer": 0,
+    "explanation": "El RGPD sustituyó a la Directiva 95/46/CE desde mayo de 2018.",
+    "source": "RGPD"
+  },
+  {
+    "id": "b1_t7_n66",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué norma española adapta el RGPD al ordenamiento jurídico?",
+    "options": [
+      "a) Ley Orgánica 3/2018 (LOPDGDD)",
+      "b) Ley 39/2015",
+      "c) Real Decreto 1720/2007",
+      "d) Ley 19/2013"
+    ],
+    "correctAnswer": 0,
+    "explanation": "LO 3/2018, de 5 de diciembre, LOPDGDD.",
+    "source": "LOPDGDD"
+  },
+  {
+    "id": "b1_t7_n67",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué tipo de sanción puede imponer la AEPD por infracciones leves según la LOPDGDD?",
+    "options": [
+      "a) Multa leve dentro de su tramo legal",
+      "b) Pena de prisión",
+      "c) Clausura definitiva",
+      "d) Expulsión del sector"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Arts. 73-74 LOPDGDD: infracciones leves con multas dentro de su tramo.",
+    "source": "LOPDGDD arts. 73-74"
+  },
+  {
+    "id": "b1_t7_n68",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho digital reconoce la LOPDGDD para la formación en competencias digitales?",
+    "options": [
+      "a) Derecho a la educación digital",
+      "b) Derecho a no formarse",
+      "c) Derecho a cobrar",
+      "d) Derecho al silencio"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 83 LOPDGDD: derecho a la educación digital.",
+    "source": "LOPDGDD art. 83"
+  },
+  {
+    "id": "b1_t7_n69",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué establece el derecho a la seguridad digital según la LOPDGDD?",
+    "options": [
+      "a) Que los usuarios deben garantizar la seguridad de sus comunicaciones",
+      "b) Que el Estado no puede vigilar internet",
+      "c) Que no hay obligaciones",
+      "d) Que se prohíbe el cifrado"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 82 LOPDGDD: derecho a la seguridad digital.",
+    "source": "LOPDGDD art. 82"
+  },
+  {
+    "id": "b1_t7_n70",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho permite exigir la limitación del tratamiento cuando es ilícito y el interesado prefiere no suprimir los datos?",
+    "options": [
+      "a) Derecho de limitación del tratamiento",
+      "b) Derecho de acceso",
+      "c) Derecho de portabilidad",
+      "d) Derecho de rectificación"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 18.1.b RGPD.",
+    "source": "RGPD art. 18"
+  },
+  {
+    "id": "b1_t7_n71",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho permite conocer si se tratan los propios datos, con copia gratuita en la primera solicitud?",
+    "options": [
+      "a) Derecho de acceso",
+      "b) Derecho de supresión",
+      "c) Derecho de oposición",
+      "d) Derecho de portabilidad"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 15 RGPD: derecho de acceso, con copia gratuita de los datos.",
+    "source": "RGPD art. 15"
+  },
+  {
+    "id": "b1_t7_n72",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué medida técnica es adecuada para la seguridad de datos personales según el art. 32 RGPD?",
+    "options": [
+      "a) Seudonimización y cifrado",
+      "b) Publicar contraseñas",
+      "c) Usar la misma contraseña para todo",
+      "d) Compartir la base de datos en abierto"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 32.1.a RGPD.",
+    "source": "RGPD art. 32"
+  },
+  {
+    "id": "b1_t7_n73",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué significa que el consentimiento sea 'específico'?",
+    "options": [
+      "a) Que sea general para cualquier fin",
+      "b) Que se otorgue para fines determinados y explícitos",
+      "c) Que sea verbal",
+      "d) Que sea a perpetuidad"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 4.11 RGPD: consentimiento específico.",
+    "source": "RGPD art. 4"
+  },
+  {
+    "id": "b1_t8_n27",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué ley regula el procedimiento administrativo común de las Administraciones Públicas?",
+    "options": [
+      "a) Ley 39/2015",
+      "b) Ley 40/2015",
+      "c) Ley 19/2013",
+      "d) Ley 3/2018"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común.",
+    "source": "Ley 39/2015"
+  },
+  {
+    "id": "b1_t8_n28",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué ley regula el régimen jurídico del sector público?",
+    "options": [
+      "a) Ley 39/2015",
+      "b) Ley 40/2015",
+      "c) Real Decreto 4/2010",
+      "d) Ley 9/2017"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.",
+    "source": "Ley 40/2015"
+  },
+  {
+    "id": "b1_t8_n29",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué colectivo está obligado a relacionarse electrónicamente con las Administraciones Públicas?",
+    "options": [
+      "a) Las personas físicas en todo caso",
+      "b) Las personas jurídicas",
+      "c) Solo los menores de edad",
+      "d) Ningún colectivo"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 14 Ley 39/2015: las personas jurídicas están obligadas.",
+    "source": "Ley 39/2015 art. 14"
+  },
+  {
+    "id": "b1_t8_n30",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué relación electrónica es potestativa según la Ley 39/2015?",
+    "options": [
+      "a) La de las personas jurídicas",
+      "b) La de los empleados públicos",
+      "c) La de las personas físicas no obligadas",
+      "d) La de los representantes de personas jurídicas"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Art. 14.3: las personas físicas no incluidas en los obligados pueden elegir.",
+    "source": "Ley 39/2015 art. 14"
+  },
+  {
+    "id": "b1_t8_n31",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Cuántos días naturales sin acceder a una notificación electrónica se considera rechazada?",
+    "options": [
+      "a) 5",
+      "b) 10",
+      "c) 15",
+      "d) 30"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 43 Ley 39/2015: diez días naturales desde la puesta a disposición.",
+    "source": "Ley 39/2015 art. 43"
+  },
+  {
+    "id": "b1_t8_n32",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué es la dirección electrónica habilitada única (DEHú)?",
+    "options": [
+      "a) Un correo corporativo",
+      "b) Sistema que centraliza las notificaciones electrónicas de todas las Administraciones",
+      "c) Un registro de apoderamientos",
+      "d) Un certificado de firma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "DEHú centraliza las notificaciones electrónicas de las Administraciones.",
+    "source": "Ley 39/2015 art. 43"
+  },
+  {
+    "id": "b1_t8_n33",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué real decreto regula actualmente el Esquema Nacional de Seguridad?",
+    "options": [
+      "a) Real Decreto 3/2010",
+      "b) Real Decreto 311/2022",
+      "c) Real Decreto 4/2010",
+      "d) Real Decreto 1720/2007"
+    ],
+    "correctAnswer": 1,
+    "explanation": "RD 311/2022 deroga el RD 3/2010.",
+    "source": "RD 311/2022"
+  },
+  {
+    "id": "b1_t8_n34",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Cuáles son las categorías de seguridad del ENS?",
+    "options": [
+      "a) Baja, media y alta",
+      "b) Básica, media y alta",
+      "c) Mínima, básica y crítica",
+      "d) Leve, grave y muy grave"
+    ],
+    "correctAnswer": 1,
+    "explanation": "BÁSICA, MEDIA y ALTA según el impacto del incidente.",
+    "source": "RD 311/2022 art. 40"
+  },
+  {
+    "id": "b1_t8_n35",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Cuántas dimensiones de seguridad valora el ENS?",
+    "options": [
+      "a) Tres",
+      "b) Cuatro",
+      "c) Cinco",
+      "d) Seis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Disponibilidad, autenticidad, integridad, confidencialidad y trazabilidad.",
+    "source": "RD 311/2022 art. 1"
+  },
+  {
+    "id": "b1_t8_n36",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Cuál de estas NO es una dimensión de seguridad del ENS?",
+    "options": [
+      "a) Disponibilidad",
+      "b) Integridad",
+      "c) Rapidez",
+      "d) Trazabilidad"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La rapidez no es dimensión; las cinco son disponibilidad, autenticidad, integridad, confidencialidad y trazabilidad.",
+    "source": "RD 311/2022 art. 1"
+  },
+  {
+    "id": "b1_t8_n37",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Cada cuánto deben auditarse los sistemas de categoría media o alta del ENS?",
+    "options": [
+      "a) Cada año",
+      "b) Cada dos años",
+      "c) Cada cinco años",
+      "d) Nunca"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Auditoría de seguridad al menos cada dos años.",
+    "source": "RD 311/2022"
+  },
+  {
+    "id": "b1_t8_n38",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué organismo elabora las guías CCN-STIC?",
+    "options": [
+      "a) La AEPD",
+      "b) El Centro Criptológico Nacional",
+      "c) El Consejo de Transparencia",
+      "d) El Defensor del Pueblo"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Centro Criptológico Nacional (CCN) del CNI.",
+    "source": "CCN-STIC"
+  },
+  {
+    "id": "b1_t8_n39",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué marco del ENS agrupa la política de seguridad, la normativa y los roles?",
+    "options": [
+      "a) Marco organizativo",
+      "b) Marco operacional",
+      "c) Medidas de protección",
+      "d) Marco sancionador"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Marco organizativo: política, normativa, roles y responsabilidades.",
+    "source": "RD 311/2022 anexo II"
+  },
+  {
+    "id": "b1_t8_n40",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué principio del ENS exige la participación de toda la organización desde el diseño hasta la retirada del sistema?",
+    "options": [
+      "a) Seguridad como proceso integral",
+      "b) Mínimo privilegio",
+      "c) Seguridad por oscuridad",
+      "d) Responsabilidad proactiva"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Principio de seguridad como proceso integral.",
+    "source": "RD 311/2022 art. 6"
+  },
+  {
+    "id": "b1_t8_n41",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué finalidad tiene el ENI?",
+    "options": [
+      "a) Crear las condiciones para que las Administraciones intercambien información sin depender de una tecnología concreta",
+      "b) Prohibir el uso de Internet",
+      "c) Sustituir la Constitución",
+      "d) Regular el IRPF"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Objeto del ENI: interoperabilidad entre administraciones.",
+    "source": "RD 4/2010 art. 1"
+  },
+  {
+    "id": "b1_t8_n42",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué dimensión del ENS garantiza que la información no se altere sin autorización?",
+    "options": [
+      "a) Disponibilidad",
+      "b) Integridad",
+      "c) Autenticidad",
+      "d) Trazabilidad"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Integridad: no alteración sin autorización.",
+    "source": "RD 311/2022 art. 1"
+  },
+  {
+    "id": "b1_t8_n43",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué dimensión del ENS permite atribuir cada acción a un agente?",
+    "options": [
+      "a) Confidencialidad",
+      "b) Trazabilidad",
+      "c) Disponibilidad",
+      "d) Integridad"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Trazabilidad: atribuir acciones a un agente.",
+    "source": "RD 311/2022 art. 1"
+  },
+  {
+    "id": "b1_t8_n44",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué categoría del ENS corresponde a un incidente de impacto grave?",
+    "options": [
+      "a) BÁSICA",
+      "b) MEDIA",
+      "c) ALTA",
+      "d) Ninguna"
+    ],
+    "correctAnswer": 2,
+    "explanation": "ALTA corresponde a impacto grave.",
+    "source": "RD 311/2022 art. 40"
+  },
+  {
+    "id": "b1_t8_n45",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué marco del ENS incluye la planificación, el control de acceso y la explotación?",
+    "options": [
+      "a) Marco organizativo",
+      "b) Marco operacional",
+      "c) Marco sancionador",
+      "d) Ninguno"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Marco operacional: planificación, control de acceso, explotación.",
+    "source": "RD 311/2022 anexo II"
+  },
+  {
+    "id": "b1_t8_n46",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué sistema permite identificar a los interesados mediante usuario y contraseña u otros sistemas admitidos?",
+    "options": [
+      "a) Clave concertada",
+      "b) Certificado electrónico",
+      "c) DNI electrónico",
+      "d) Firma reconocida"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Clave concertada: identificación mediante usuario y contraseña u otros sistemas.",
+    "source": "Ley 39/2015 art. 9"
+  },
+  {
+    "id": "b1_t8_n47",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué registro permite verificar la representación de un interesado?",
+    "options": [
+      "a) El registro electrónico de apoderamientos",
+      "b) El registro mercantil",
+      "c) El registro civil",
+      "d) El registro de la propiedad"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Registro electrónico de apoderamientos.",
+    "source": "Ley 39/2015 art. 6"
+  },
+  {
+    "id": "b1_t8_n48",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿En qué consiste la asistencia en el uso de medios electrónicos?",
+    "options": [
+      "a) Ayuda a quien no dispone de medios o no puede utilizarlos",
+      "b) Cobro por tramitar",
+      "c) Obligación de usar solo papel",
+      "d) Prohibición de Internet"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 12 Ley 39/2015: asistencia a interesados sin medios.",
+    "source": "Ley 39/2015 art. 12"
+  },
+  {
+    "id": "b1_t8_n49",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué tipo de interoperabilidad se refiere a los formatos y protocolos de comunicación?",
+    "options": [
+      "a) Técnica",
+      "b) Semántica",
+      "c) Organizativa",
+      "d) Política"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Interoperabilidad técnica: formatos, protocolos y estándares.",
+    "source": "RD 4/2010"
+  },
+  {
+    "id": "b1_t8_n50",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué tipo de interoperabilidad garantiza el significado común de los datos intercambiados?",
+    "options": [
+      "a) Semántica",
+      "b) Técnica",
+      "c) Física",
+      "d) Contable"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Interoperabilidad semántica: significado común de los datos.",
+    "source": "RD 4/2010"
+  },
+  {
+    "id": "b1_t8_n51",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué tipo de interoperabilidad se refiere a los procesos y la coordinación entre organizaciones?",
+    "options": [
+      "a) Organizativa",
+      "b) Técnica",
+      "c) Semántica",
+      "d) Física"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Interoperabilidad organizativa: procesos y coordinación.",
+    "source": "RD 4/2010"
+  },
+  {
+    "id": "b1_t8_n52",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué norma técnica del ENI regula la política de firma electrónica?",
+    "options": [
+      "a) NTI de política de firma electrónica",
+      "b) NTI de accesibilidad",
+      "c) NTI de reutilización",
+      "d) NTI de cookies"
+    ],
+    "correctAnswer": 0,
+    "explanation": "NTI de política de firma electrónica y certificados.",
+    "source": "ENI NTI firma"
+  },
+  {
+    "id": "b1_t8_n53",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué tipo de copia tiene validez de original cuando se digitaliza un documento en papel?",
+    "options": [
+      "a) Copia auténtica electrónica",
+      "b) Copia simple sin valor",
+      "c) Fotocopia",
+      "d) Captura de pantalla"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Copias auténticas reguladas por la NTI de copiado auténtico y conversión.",
+    "source": "ENI NTI copiado"
+  },
+  {
+    "id": "b1_t8_n54",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué derecho reconoce el artículo 13 de la Ley 39/2015 respecto a documentos ya en poder de la Administración?",
+    "options": [
+      "a) No aportarlos de nuevo",
+      "b) Aportarlos siempre en papel",
+      "c) Pagar por cada copia",
+      "d) Enviarlos solo por correo postal"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 28 y 13 Ley 39/2015: no aportar documentos que ya obren en poder de la Administración.",
+    "source": "Ley 39/2015 art. 28"
+  },
+  {
+    "id": "b1_t8_n55",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Cuándo se considera presentada una solicitud enviada en día inhábil?",
+    "options": [
+      "a) El mismo día",
+      "b) El primer día hábil siguiente",
+      "c) Al mes siguiente",
+      "d) Nunca"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 31 Ley 39/2015: primer día hábil siguiente.",
+    "source": "Ley 39/2015 art. 31"
+  },
+  {
+    "id": "b1_t8_n56",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué derecho reconoce el artículo 15 de la Ley 39/2015 a los interesados?",
+    "options": [
+      "a) Usar las lenguas oficiales en el procedimiento",
+      "b) Pagar en moneda extranjera",
+      "c) No tener DNI",
+      "d) Caducidad automática"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 15 Ley 39/2015: uso de lenguas oficiales.",
+    "source": "Ley 39/2015 art. 15"
+  },
+  {
+    "id": "b1_t8_n57",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué entidad gestiona la sede electrónica tributaria estatal?",
+    "options": [
+      "a) La Agencia Estatal de Administración Tributaria",
+      "b) La AEPD",
+      "c) El Tribunal de Cuentas",
+      "d) El Congreso de los Diputados"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La AEAT gestiona la sede electrónica tributaria.",
+    "source": "Sede electrónica AEAT"
+  },
+  {
+    "id": "b1_t8_n58",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué sistema de comunicación permite el registro electrónico general?",
+    "options": [
+      "a) Presentación de escritos y documentos",
+      "b) Solo consultas telefónicas",
+      "c) Solo correo postal",
+      "d) Ninguno"
+    ],
+    "correctAnswer": 0,
+    "explanation": "El registro electrónico general recibe escritos, comunicaciones y documentos.",
+    "source": "Ley 39/2015 art. 16"
+  },
+  {
+    "id": "b1_t8_n59",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué funciona las 24 horas del día todos los días del año?",
+    "options": [
+      "a) El registro electrónico",
+      "b) La oficina presencial",
+      "c) El boletín oficial impreso",
+      "d) La ventanilla de correos"
+    ],
+    "correctAnswer": 0,
+    "explanation": "El registro electrónico funciona 24 horas, todos los días del año.",
+    "source": "Ley 39/2015 art. 16"
+  },
+  {
+    "id": "b1_t9_n14",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "Según el art. 38 de la Ley 40/2015, ¿qué es la sede electrónica?",
+    "options": [
+      "a) Un edificio de atención presencial",
+      "b) Dirección electrónica disponible a través de redes de telecomunicaciones cuya titularidad corresponde a una Administración",
+      "c) Un programa de contabilidad",
+      "d) Un certificado de firma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 38 Ley 40/2015: dirección electrónica de titularidad administrativa.",
+    "source": "Ley 40/2015 art. 38"
+  },
+  {
+    "id": "b1_t9_n15",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Quién tiene la titularidad de una sede electrónica?",
+    "options": [
+      "a) Un proveedor privado",
+      "b) La Administración Pública, órgano o entidad en el ejercicio de sus competencias",
+      "c) Los ciudadanos",
+      "d) Los notarios"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La titularidad corresponde a la Administración, órgano o entidad.",
+    "source": "Ley 40/2015 art. 38"
+  },
+  {
+    "id": "b1_t9_n16",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué garantiza una sede electrónica respecto a su contenido?",
+    "options": [
+      "a) Que sea gratuita",
+      "b) La integridad del contenido",
+      "c) Que sea anónima",
+      "d) Que no tenga fecha"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Garantiza identificación del titular, integridad del contenido y disponibilidad.",
+    "source": "Ley 40/2015 art. 38"
+  },
+  {
+    "id": "b1_t9_n17",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué es el punto de acceso general electrónico?",
+    "options": [
+      "a) Un portal de entrada a todos los servicios y trámites de las Administraciones",
+      "b) Un registro de apoderamientos",
+      "c) Un tipo de firma",
+      "d) Un archivo histórico"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Entrada única a servicios y trámites para el ciudadano.",
+    "source": "Ley 39/2015 art. 13"
+  },
+  {
+    "id": "b1_t9_n18",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué tipo de identificación admite la Ley 39/2015 para los interesados?",
+    "options": [
+      "a) Solo el DNI en papel",
+      "b) Sistemas de firma electrónica y sistemas de clave concertada",
+      "c) Solo huella dactilar",
+      "d) Solo el correo postal"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 9 Ley 39/2015: firma electrónica y clave concertada entre otros.",
+    "source": "Ley 39/2015 art. 9"
+  },
+  {
+    "id": "b1_t9_n19",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Por qué la clave concertada se admite solo en determinados trámites?",
+    "options": [
+      "a) Porque es más cara",
+      "b) Porque tiene menor nivel de garantía que la firma electrónica",
+      "c) Porque no tiene contraseña",
+      "d) Porque solo sirve para menores"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Menor garantía que la firma electrónica; se limita a determinados trámites.",
+    "source": "Ley 39/2015 art. 10"
+  },
+  {
+    "id": "b1_t9_n20",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué sistema de identificación se basa en certificados electrónicos?",
+    "options": [
+      "a) Clave concertada",
+      "b) Firma electrónica basada en certificados",
+      "c) Usuario sin contraseña",
+      "d) Captcha"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Firma electrónica basada en certificados, incluido el DNI electrónico.",
+    "source": "Ley 39/2015 art. 10"
+  },
+  {
+    "id": "b1_t9_n21",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué nivel de autenticación corresponde a usuario y contraseña?",
+    "options": [
+      "a) Nivel bajo",
+      "b) Nivel medio",
+      "c) Nivel alto",
+      "d) Nivel crítico"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Usuario y contraseña: nivel bajo.",
+    "source": "Guías de autenticación"
+  },
+  {
+    "id": "b1_t9_n22",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué nivel de autenticación añade un segundo factor a la contraseña?",
+    "options": [
+      "a) Nivel bajo",
+      "b) Nivel medio",
+      "c) Nivel alto",
+      "d) Ninguno"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Contraseña más segundo factor: nivel medio.",
+    "source": "Guías de autenticación"
+  },
+  {
+    "id": "b1_t9_n23",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué nivel de autenticación exige certificado digital o DNI electrónico con PIN?",
+    "options": [
+      "a) Nivel bajo",
+      "b) Nivel medio",
+      "c) Nivel alto",
+      "d) Nivel informativo"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Certificado o DNI electrónico con PIN: nivel alto.",
+    "source": "Guías de autenticación"
+  },
+  {
+    "id": "b1_t9_n24",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué es la firma electrónica simple?",
+    "options": [
+      "a) Datos en forma electrónica asociados a otros datos",
+      "b) Firma con certificado cualificado",
+      "c) Firma manuscrita escaneada",
+      "d) Un sello de tiempo"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 3 Reglamento eIDAS: datos electrónicos asociados a otros datos.",
+    "source": "Reglamento eIDAS art. 3"
+  },
+  {
+    "id": "b1_t9_n25",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué característica distingue a la firma electrónica avanzada?",
+    "options": [
+      "a) Está vinculada de manera única al firmante y permite identificarlo",
+      "b) Es anónima",
+      "c) No detecta cambios",
+      "d) Solo sirve para menores"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Firma avanzada: vinculación única, identifica al firmante y detecta cambios.",
+    "source": "Reglamento eIDAS art. 26"
+  },
+  {
+    "id": "b1_t9_n26",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué firma tiene el mismo valor que la firma manuscrita?",
+    "options": [
+      "a) La firma electrónica simple",
+      "b) La firma electrónica cualificada",
+      "c) La clave concertada",
+      "d) La firma de texto en un correo"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Firma cualificada: mismo valor jurídico que la manuscrita.",
+    "source": "Reglamento eIDAS art. 25"
+  },
+  {
+    "id": "b1_t9_n27",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué requisitos tiene la firma electrónica cualificada?",
+    "options": [
+      "a) Certificado cualificado y dispositivo cualificado de creación",
+      "b) Solo una contraseña",
+      "c) Un correo personal",
+      "d) Una huella escaneada"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Basada en certificado cualificado y creada con dispositivo cualificado.",
+    "source": "Reglamento eIDAS art. 3"
+  },
+  {
+    "id": "b1_t9_n28",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué canal de acceso a los servicios públicos es presencial?",
+    "options": [
+      "a) La sede electrónica",
+      "b) Las oficinas de asistencia en materia de registro",
+      "c) El punto de acceso general",
+      "d) Las aplicaciones móviles"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Canal presencial: oficinas de asistencia en materia de registro.",
+    "source": "Ley 39/2015 art. 12"
+  },
+  {
+    "id": "b1_t9_n29",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué canal de acceso utiliza la sede electrónica?",
+    "options": [
+      "a) Canal electrónico",
+      "b) Canal presencial",
+      "c) Canal postal",
+      "d) Canal radiofónico"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Canal electrónico: sede, punto de acceso y aplicaciones.",
+    "source": "Ley 39/2015 art. 12"
+  },
+  {
+    "id": "b1_t9_n30",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Quién debe recibir asistencia en el uso de medios electrónicos?",
+    "options": [
+      "a) Solo las empresas",
+      "b) Quien no disponga de ellos o no pueda utilizarlos",
+      "c) Solo los funcionarios",
+      "d) Nadie"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 12 Ley 39/2015.",
+    "source": "Ley 39/2015 art. 12"
+  },
+  {
+    "id": "b1_t9_n31",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿En qué registro se inscriben los apoderamientos para que la Administración verifique la representación?",
+    "options": [
+      "a) Registro electrónico de apoderamientos",
+      "b) Registro civil",
+      "c) Registro de la propiedad",
+      "d) Registro de vehículos"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 6 Ley 39/2015.",
+    "source": "Ley 39/2015 art. 6"
+  },
+  {
+    "id": "b1_t9_n32",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué se entiende por autenticar?",
+    "options": [
+      "a) Comprobar la identidad de quien accede a un sistema",
+      "b) Cifrar un fichero",
+      "c) Comprimir datos",
+      "d) Borrar registros"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Autenticación: comprobación de identidad.",
+    "source": "Tema 9"
+  },
+  {
+    "id": "b1_t9_n33",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué diferencia hay entre identificar y autenticar?",
+    "options": [
+      "a) Identificar es decir quién eres; autenticar es probar que eres quien dices",
+      "b) Son lo mismo",
+      "c) Autenticar es borrar la identidad",
+      "d) Identificar es cifrar"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Identificación: afirmar identidad. Autenticación: comprobarla.",
+    "source": "Tema 9"
+  },
+  {
+    "id": "b1_t9_n34",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué es un certificado electrónico?",
+    "options": [
+      "a) Documento que vincula una clave pública con una identidad",
+      "b) Un correo cifrado",
+      "c) Un formulario web",
+      "d) Un fichero comprimido"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Certificado digital: vincula clave pública con identidad, emitido por una CA.",
+    "source": "Tema 9"
+  },
+  {
+    "id": "b1_t9_n35",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué puede acreditar la firma electrónica?",
+    "options": [
+      "a) Identidad del firmante e integridad del documento",
+      "b) Solo la fecha de nacimiento",
+      "c) Solo el domicilio",
+      "d) Nada"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Identidad del firmante e integridad del documento.",
+    "source": "Tema 9"
+  },
+  {
+    "id": "b1_t9_n36",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué significa que un sistema de identificación sea de clave concertada?",
+    "options": [
+      "a) Identificación mediante usuario y contraseña u otro sistema acordado",
+      "b) Firma con certificado cualificado",
+      "c) Firma biométrica obligatoria",
+      "d) Firma en papel"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Clave concertada: sistema de identificación acordado (usuario y contraseña u otro).",
+    "source": "Ley 39/2015 art. 9"
+  },
+  {
+    "id": "b1_t9_n37",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué es el sello de tiempo electrónico?",
+    "options": [
+      "a) Prueba de que un dato existía en un instante determinado",
+      "b) Un tipo de contraseña",
+      "c) Un formato de imagen",
+      "d) Un tipo de disco"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sello de tiempo: prueba de existencia en un instante (eIDAS).",
+    "source": "Reglamento eIDAS"
+  },
+  {
+    "id": "b1_t9_n38",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué entidad emite certificados electrónicos cualificados?",
+    "options": [
+      "a) Prestador cualificado de servicios de confianza",
+      "b) Un usuario particular",
+      "c) Cualquier web",
+      "d) El tribunal de justicia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Prestadores cualificados de servicios electrónicos de confianza.",
+    "source": "Reglamento eIDAS"
+  },
+  {
+    "id": "b1_t9_n39",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué norma europea regula los servicios de confianza y la identificación electrónica?",
+    "options": [
+      "a) Reglamento eIDAS (UE) 910/2014",
+      "b) Directiva 95/46/CE",
+      "c) Reglamento 2024/1689",
+      "d) Directiva 2002/58/CE"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Reglamento (UE) 910/2014 eIDAS.",
+    "source": "Reglamento eIDAS"
+  },
+  {
+    "id": "b1_t9_n40",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué mide el nivel de garantía de un sistema de identificación?",
+    "options": [
+      "a) La robustez de la identificación frente a suplantaciones",
+      "b) El tamaño de la pantalla",
+      "c) La velocidad de internet",
+      "d) El precio del servicio"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nivel de garantía: robustez frente a suplantación.",
+    "source": "Reglamento eIDAS"
+  },
+  {
+    "id": "b1_t9_n41",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué sistema de doble factor combina algo que sabes con algo que tienes?",
+    "options": [
+      "a) Contraseña más código de un dispositivo",
+      "b) Dos contraseñas iguales",
+      "c) Solo correo",
+      "d) Solo nombre de usuario"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Doble factor: conocimiento más posesión.",
+    "source": "Tema 9"
+  },
+  {
+    "id": "b1_t9_n42",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué diferencia hay entre sede y punto de acceso general?",
+    "options": [
+      "a) La sede es de un órgano concreto; el punto de acceso agrupa servicios de todas las Administraciones",
+      "b) Son idénticos",
+      "c) La sede es privada",
+      "d) El punto de acceso es un certificado"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sede: dirección de un órgano. Punto de acceso: entrada común.",
+    "source": "Ley 39/2015 art. 13 y Ley 40/2015 art. 38"
+  },
+  {
+    "id": "b1_t9_n43",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué debe publicar una sede electrónica además de sus servicios?",
+    "options": [
+      "a) Información de accesibilidad y la política de seguridad",
+      "b) Solo fotos",
+      "c) Nada",
+      "d) Las contraseñas de los usuarios"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Información de accesibilidad y política de seguridad.",
+    "source": "Ley 40/2015 art. 38"
+  },
+  {
+    "id": "b1_t9_n44",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué caracteriza la identificación mediante DNI electrónico?",
+    "options": [
+      "a) Certificado digital en el chip del documento, usado con PIN",
+      "b) Solo una foto del DNI",
+      "c) Un código de barras",
+      "d) Un número de teléfono"
+    ],
+    "correctAnswer": 0,
+    "explanation": "DNI electrónico: certificado en el chip, usado con PIN.",
+    "source": "Tema 9"
+  },
+  {
+    "id": "b1_t9_n45",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Dónde debe estar la clave privada de un certificado cualificado para firmar?",
+    "options": [
+      "a) En un dispositivo cualificado de creación de firma",
+      "b) Publicada en una web",
+      "c) En una imagen",
+      "d) En un formulario en papel"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La clave privada debe estar en dispositivo cualificado.",
+    "source": "Reglamento eIDAS art. 29"
+  },
+  {
+    "id": "b1_t9_n46",
+    "topicId": "b1_t9",
+    "block": "Bloque I",
+    "question": "¿Qué tipo de firma se utiliza para trámites que requieren máxima garantía jurídica?",
+    "options": [
+      "a) Firma electrónica cualificada",
+      "b) Clave concertada",
+      "c) Usuario sin contraseña",
+      "d) Captcha"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Firma cualificada para máxima garantía.",
+    "source": "Reglamento eIDAS"
+  },
+  {
+    "id": "b1_t7_n74",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué plazo tiene la AEPD para resolver un procedimiento de reclamación, por defecto?",
+    "options": [
+      "a) Seis meses",
+      "b) Tres meses",
+      "c) Un año",
+      "d) Diez días"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 64.2 LOPDGDD: plazo de seis meses desde la admisión a trámite.",
+    "source": "LOPDGDD art. 64"
+  },
+  {
+    "id": "b1_t7_n75",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué es el procedimiento de tutela de derechos ante la AEPD?",
+    "options": [
+      "a) Reclamación del interesado cuando el responsable no atiende su derecho",
+      "b) Un proceso penal",
+      "c) Una auditoría anual",
+      "d) Un registro de empleados"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Procedimiento de tutela tras la falta de respuesta del responsable al ejercicio de derechos.",
+    "source": "LOPDGDD art. 65"
+  },
+  {
+    "id": "b1_t7_n76",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho permite al interesado conocer el plazo de conservación de sus datos?",
+    "options": [
+      "a) Derecho de información",
+      "b) Derecho de portabilidad",
+      "c) Derecho de oposición",
+      "d) Ninguno"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 13.2.a RGPD: el plazo de conservación forma parte de la información al interesado.",
+    "source": "RGPD art. 13"
+  },
+  {
+    "id": "b1_t7_n77",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Cómo trata el RGPD los datos relativos a condenas e infracciones penales?",
+    "options": [
+      "a) Solo bajo control de autoridad pública o autorizados por el Derecho (art. 10)",
+      "b) Son datos públicos sin restricción",
+      "c) Son datos ordinarios",
+      "d) Están siempre anonimizados"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 10 RGPD: tratamiento bajo control de autoridad pública o autorizado por el Derecho.",
+    "source": "RGPD art. 10"
+  },
+  {
+    "id": "b1_t7_n78",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué figura designa un responsable no establecido en la UE para cumplir el RGPD?",
+    "options": [
+      "a) Representante en la Unión (art. 27 RGPD)",
+      "b) Ninguna",
+      "c) El propio interesado",
+      "d) La AEPD"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 27 RGPD: representante en la Unión.",
+    "source": "RGPD art. 27"
+  },
+  {
+    "id": "b1_t7_n79",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué es una decisión de adecuación de la Comisión Europea?",
+    "options": [
+      "a) Resolución que declara que un tercer país ofrece un nivel adecuado de protección",
+      "b) Una multa",
+      "c) Un código de conducta",
+      "d) Un registro de actividades"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 45 RGPD: decisión de adecuación.",
+    "source": "RGPD art. 45"
+  },
+  {
+    "id": "b1_t7_n80",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué son las normas corporativas vinculantes?",
+    "options": [
+      "a) Garantías para transferencias internacionales dentro de un grupo empresarial",
+      "b) Contratos laborales",
+      "c) Convenios colectivos",
+      "d) Certificados de firma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 47 RGPD: normas corporativas vinculantes para transferencias en un grupo.",
+    "source": "RGPD art. 47"
+  },
+  {
+    "id": "b1_t7_n81",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué es un código de conducta en protección de datos?",
+    "options": [
+      "a) Instrumento que ayuda a aplicar el RGPD en un sector, aprobado por la autoridad",
+      "b) Un manual interno sin valor",
+      "c) Un contrato de trabajo",
+      "d) Una sentencia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 40 RGPD: códigos de conducta sectoriales.",
+    "source": "RGPD art. 40"
+  },
+  {
+    "id": "b1_t7_n82",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué es una certificación en materia de protección de datos?",
+    "options": [
+      "a) Mecanismo voluntario para demostrar cumplimiento del RGPD",
+      "b) Obligación de registrarse en el BOE",
+      "c) Un tipo de firma",
+      "d) Un seguro"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 42 RGPD: certificación voluntaria.",
+    "source": "RGPD art. 42"
+  },
+  {
+    "id": "b1_t7_n83",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué debe contener la notificación de una brecha a la autoridad de control?",
+    "options": [
+      "a) Naturaleza de la violación, categorías de datos y medidas adoptadas",
+      "b) Solo el nombre del responsable",
+      "c) Nada",
+      "d) La contraseña de los usuarios"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 33.3 RGPD: contenido mínimo de la notificación.",
+    "source": "RGPD art. 33"
+  },
+  {
+    "id": "b1_t7_n84",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué obligación tiene el encargado si detecta una brecha de seguridad?",
+    "options": [
+      "a) Notificarla al responsable sin dilación indebida",
+      "b) Ocultarla",
+      "c) Notificarla solo al interesado",
+      "d) No tiene obligación"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 33.2 RGPD: el encargado notifica al responsable.",
+    "source": "RGPD art. 33"
+  },
+  {
+    "id": "b1_t7_n85",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho tiene el interesado frente a decisiones automatizadas que le afectan significativamente?",
+    "options": [
+      "a) Obtener intervención humana y expresar su punto de vista",
+      "b) Ninguno",
+      "c) Pagar una tasa",
+      "d) Renunciar a sus datos"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 22.3 RGPD: intervención humana, punto de vista e impugnación.",
+    "source": "RGPD art. 22"
+  },
+  {
+    "id": "b1_t7_n86",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué incluye el derecho de acceso respecto a la copia de datos?",
+    "options": [
+      "a) Derecho a una copia de los datos objeto de tratamiento",
+      "b) Derecho a una copia del contrato del responsable",
+      "c) Derecho a una copia de la AEPD",
+      "d) Derecho a copias de terceros"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 15.3 RGPD: copia de los datos personales objeto de tratamiento.",
+    "source": "RGPD art. 15"
+  },
+  {
+    "id": "b1_t7_n87",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué sanción puede imponer la AEPD a responsables del sector público en lugar de una multa?",
+    "options": [
+      "a) Apercibimiento",
+      "b) Prisión",
+      "c) Cierre de la sede",
+      "d) Expulsión"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 77 LOPDGDD: apercibimiento para responsables del sector público.",
+    "source": "LOPDGDD art. 77"
+  },
+  {
+    "id": "b1_t7_n88",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿En qué título de la LOPDGDD se regulan los derechos digitales?",
+    "options": [
+      "a) Título X",
+      "b) Título I",
+      "c) Título IV",
+      "d) Título VI"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La LOPDGDD regula los derechos digitales en su título X.",
+    "source": "LOPDGDD título X"
+  },
+  {
+    "id": "b1_t7_n89",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho digital protege la intimidad frente al uso de dispositivos digitales en el trabajo?",
+    "options": [
+      "a) Derecho a la intimidad frente al uso de dispositivos digitales",
+      "b) Derecho a la portabilidad",
+      "c) Derecho de acceso universal",
+      "d) Derecho al testamento digital"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 87 LOPDGDD: intimidad en el uso de dispositivos digitales.",
+    "source": "LOPDGDD art. 87"
+  },
+  {
+    "id": "b1_t7_n90",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué puede hacer el empleador con los dispositivos digitales de la empresa según la LOPDGDD?",
+    "options": [
+      "a) Acceder para controlar la prestación laboral, respetando la dignidad y con garantías",
+      "b) Acceder libremente sin límites",
+      "c) Nada",
+      "d) Solo con orden judicial siempre"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 87 LOPDGDD: acceso para control, respetando la dignidad y con garantías.",
+    "source": "LOPDGDD art. 87"
+  },
+  {
+    "id": "b1_t7_n91",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho permite solicitar la corrección de información inexacta publicada en internet?",
+    "options": [
+      "a) Derecho de rectificación en internet",
+      "b) Derecho a cobrar por publicar",
+      "c) Derecho a borrar toda la web",
+      "d) Ninguno"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 85 LOPDGDD.",
+    "source": "LOPDGDD art. 85"
+  },
+  {
+    "id": "b1_t7_n92",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho permite a los trabajadores evitar la conexión fuera de su jornada?",
+    "options": [
+      "a) Derecho a la desconexión digital",
+      "b) Derecho de acceso a la información",
+      "c) Derecho de rectificación",
+      "d) Derecho a la neutralidad"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 88 LOPDGDD.",
+    "source": "LOPDGDD art. 88"
+  },
+  {
+    "id": "b1_t7_n93",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué exige la LOPDGDD antes de usar sistemas de geolocalización de los trabajadores?",
+    "options": [
+      "a) Información previa, expresa, clara e inequívoca",
+      "b) Ninguna",
+      "c) Solo consentimiento de sindicatos",
+      "d) Prohibición"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 90 LOPDGDD: información previa a trabajadores y representantes.",
+    "source": "LOPDGDD art. 90"
+  },
+  {
+    "id": "b1_t7_n94",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué puede ejercer la persona vinculada al fallecido sobre los datos de este?",
+    "options": [
+      "a) Derechos de acceso, rectificación o supresión en los términos del art. 3 LOPDGDD",
+      "b) Ninguno",
+      "c) Solo el Estado",
+      "d) Solo el banco"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 3 LOPDGDD: personas vinculadas al fallecido pueden ejercer derechos.",
+    "source": "LOPDGDD art. 3"
+  },
+  {
+    "id": "b1_t7_n95",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué establece el art. 5 LOPDGDD sobre el deber de confidencialidad?",
+    "options": [
+      "a) Obligación de secreto para quienes tratan datos, subsistente tras finalizar su relación",
+      "b) Solo para médicos",
+      "c) Solo durante la relación laboral",
+      "d) No existe"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 5 LOPDGDD: deber de confidencialidad.",
+    "source": "LOPDGDD art. 5"
+  },
+  {
+    "id": "b1_t7_n96",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Cuándo debe consultarse previamente a la autoridad de control?",
+    "options": [
+      "a) Cuando la EIPD muestra un riesgo residual alto",
+      "b) Siempre que se publique en el BOE",
+      "c) Por decisión de un juez",
+      "d) Nunca"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 36 RGPD: consulta previa cuando el riesgo residual sigue siendo alto.",
+    "source": "RGPD art. 36"
+  },
+  {
+    "id": "b1_t7_n97",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué derecho tiene el interesado respecto a los destinatarios de sus datos?",
+    "options": [
+      "a) Ser informado de los destinatarios o categorías de destinatarios",
+      "b) No ser informado nunca",
+      "c) Vender sus datos",
+      "d) Ninguno"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Arts. 13.1.e y 15.1.c RGPD: destinatarios de los datos.",
+    "source": "RGPD arts. 13 y 15"
+  },
+  {
+    "id": "b1_t7_n98",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Cuál de estos tratamientos suele requerir EIPD por tratarse de vigilancia sistemática a gran escala?",
+    "options": [
+      "a) Videovigilancia sistemática de espacios públicos a gran escala",
+      "b) Una agenda personal",
+      "c) Un listín telefónico privado",
+      "d) Una lista de la compra"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 35.3.c RGPD: observación sistemática a gran escala de zona de acceso público.",
+    "source": "RGPD art. 35"
+  },
+  {
+    "id": "b1_t7_n99",
+    "topicId": "b1_t7",
+    "block": "Bloque I",
+    "question": "¿Qué clasificación de infracciones establece la LOPDGDD para los responsables?",
+    "options": [
+      "a) Muy graves, graves y leves con plazos de prescripción distintos",
+      "b) No tiene infracciones",
+      "c) Solo infracciones penales",
+      "d) Solo amonestación verbal"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Arts. 72 a 74 LOPDGDD: clasificación de infracciones con plazos de prescripción.",
+    "source": "LOPDGDD arts. 72-74"
+  },
+  {
+    "id": "b1_t8_n60",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué plazo tiene el ciudadano para acceder a una notificación electrónica antes de que se entienda rechazada?",
+    "options": [
+      "a) 24 horas",
+      "b) Diez días naturales",
+      "c) Dos meses",
+      "d) Un año"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 43.2 Ley 39/2015: diez días naturales desde la puesta a disposición.",
+    "source": "Ley 39/2015 art. 43"
+  },
+  {
+    "id": "b1_t8_n61",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué sucede cuando una notificación electrónica se entiende rechazada?",
+    "options": [
+      "a) Se anula el procedimiento",
+      "b) El procedimiento sigue su curso",
+      "c) Se abre un expediente sancionador",
+      "d) Se suspende la Administración"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Art. 43.2: rechazada, el procedimiento sigue su curso.",
+    "source": "Ley 39/2015 art. 43"
+  },
+  {
+    "id": "b1_t8_n62",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué colectivo está obligado a relacionarse electrónicamente con la Administración según el art. 14 Ley 39/2015?",
+    "options": [
+      "a) Empleados de las Administraciones Públicas",
+      "b) Los menores",
+      "c) Los jubilados",
+      "d) Los estudiantes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 14.2: los empleados de las Administraciones están obligados.",
+    "source": "Ley 39/2015 art. 14"
+  },
+  {
+    "id": "b1_t8_n63",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué principio del ENS consiste en separar las funciones del responsable de la información, del servicio y de la seguridad?",
+    "options": [
+      "a) Diferenciación de responsabilidades",
+      "b) Prevención",
+      "c) Mínimo privilegio",
+      "d) Vigilancia continua"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Diferenciación de responsabilidades.",
+    "source": "RD 311/2022 art. 11"
+  },
+  {
+    "id": "b1_t8_n64",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué principio del ENS establece que las medidas son proporcionales a los riesgos?",
+    "options": [
+      "a) Gestión de la seguridad basada en riesgos",
+      "b) Seguridad como proceso integral",
+      "c) Líneas de defensa",
+      "d) Reevaluación periódica"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Gestión basada en riesgos.",
+    "source": "RD 311/2022 art. 6"
+  },
+  {
+    "id": "b1_t8_n65",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué principio del ENS consiste en usar varias capas de protección?",
+    "options": [
+      "a) Existencia de líneas de defensa",
+      "b) Confidencialidad",
+      "c) Trazabilidad",
+      "d) Disponibilidad"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Líneas de defensa: varias capas.",
+    "source": "RD 311/2022 art. 8"
+  },
+  {
+    "id": "b1_t8_n66",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué norma técnica del ENI regula la digitalización de documentos?",
+    "options": [
+      "a) NTI de digitalización de documentos",
+      "b) NTI de firma",
+      "c) NTI de catálogo de estándares",
+      "d) NTI de reutilización"
+    ],
+    "correctAnswer": 0,
+    "explanation": "NTI de digitalización de documentos.",
+    "source": "ENI NTI digitalización"
+  },
+  {
+    "id": "b1_t8_n67",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué es un expediente electrónico según el ENI?",
+    "options": [
+      "a) Conjunto de documentos electrónicos y su índice que garantiza la integridad",
+      "b) Una carpeta de papel",
+      "c) Un registro mercantil",
+      "d) Un certificado de empresa"
+    ],
+    "correctAnswer": 0,
+    "explanation": "NTI de expediente electrónico.",
+    "source": "ENI NTI expediente"
+  },
+  {
+    "id": "b1_t8_n68",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué función cumple el índice del expediente electrónico?",
+    "options": [
+      "a) Garantizar la integridad del expediente",
+      "b) Buscar en Internet",
+      "c) Listar contactos",
+      "d) Ordenar libros"
+    ],
+    "correctAnswer": 0,
+    "explanation": "El índice garantiza la integridad del expediente.",
+    "source": "ENI NTI expediente"
+  },
+  {
+    "id": "b1_t8_n69",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Cuántos registros electrónicos generales debe tener cada Administración?",
+    "options": [
+      "a) Uno",
+      "b) Ninguno",
+      "c) Cinco",
+      "d) Tantos como ciudadanos"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 16 Ley 39/2015: registro electrónico general en cada Administración.",
+    "source": "Ley 39/2015 art. 16"
+  },
+  {
+    "id": "b1_t8_n70",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué justificante debe emitir el registro electrónico al recibir un escrito?",
+    "options": [
+      "a) Justificante con fecha, hora y número de entrada",
+      "b) Ningún justificante",
+      "c) Una factura",
+      "d) Un certificado de defunción"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 16.3: justificante de presentación.",
+    "source": "Ley 39/2015 art. 16"
+  },
+  {
+    "id": "b1_t8_n71",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Desde cuándo se computan los plazos administrativos en la presentación electrónica?",
+    "options": [
+      "a) Desde que la solicitud entra en el registro del órgano competente",
+      "b) Desde que el ciudadano pulsa enviar en su casa",
+      "c) Desde el día siguiente al año",
+      "d) Nunca"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cómputo desde la entrada en el registro del órgano competente.",
+    "source": "Ley 39/2015 art. 31"
+  },
+  {
+    "id": "b1_t8_n72",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué derecho tiene el interesado a comunicarse con la Administración por medios electrónicos?",
+    "options": [
+      "a) Derecho a comunicarse a través de un punto de acceso electrónico general",
+      "b) Derecho a no comunicarse",
+      "c) Derecho a comunicarse solo en papel",
+      "d) Ninguno"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 13.a Ley 39/2015.",
+    "source": "Ley 39/2015 art. 13"
+  },
+  {
+    "id": "b1_t8_n73",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Quién puede presentar una solicitud en nombre de un interesado obligado a relacionarse electrónicamente?",
+    "options": [
+      "a) Su representante, que también debe relacionarse electrónicamente",
+      "b) Cualquier persona sin representación",
+      "c) Solo el notario",
+      "d) Nadie"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 14.2.d: quien representa a un obligado también debe relacionarse electrónicamente.",
+    "source": "Ley 39/2015 art. 14"
+  },
+  {
+    "id": "b1_t8_n74",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué derecho tiene el ciudadano respecto a los datos que ya obran en poder de la Administración?",
+    "options": [
+      "a) No aportarlos de nuevo",
+      "b) Pagarlos",
+      "c) Anonimizarlos a su costa",
+      "d) Ninguno"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 28 Ley 39/2015.",
+    "source": "Ley 39/2015 art. 28"
+  },
+  {
+    "id": "b1_t8_n75",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué protege el principio de integridad en el registro electrónico?",
+    "options": [
+      "a) Que los documentos registrados no se alteren",
+      "b) El anonimato del ciudadano",
+      "c) La destrucción automática",
+      "d) Ninguna protección"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Integridad y trazabilidad de los documentos registrados.",
+    "source": "Ley 39/2015 art. 16"
+  },
+  {
+    "id": "b1_t8_n76",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué función tiene el sello de tiempo en un documento electrónico?",
+    "options": [
+      "a) Acreditar la fecha y hora de existencia del documento",
+      "b) Ocultar el contenido",
+      "c) Eliminar la firma",
+      "d) Cambiar el formato"
+    ],
+    "correctAnswer": 0,
+    "explanation": "El sello de tiempo acredita el instante de existencia.",
+    "source": "Reglamento eIDAS"
+  },
+  {
+    "id": "b1_t8_n77",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué es un documento administrativo electrónico?",
+    "options": [
+      "a) Documento producido o recibido por medios electrónicos con validez administrativa",
+      "b) Un libro de texto",
+      "c) Una fotografía privada",
+      "d) Un email personal"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Documento electrónico administrativo, art. 26 Ley 39/2015.",
+    "source": "Ley 39/2015 art. 26"
+  },
+  {
+    "id": "b1_t8_n78",
+    "topicId": "b1_t8",
+    "block": "Bloque I",
+    "question": "¿Qué tipo de notificación se practica con comparecencia en la sede electrónica?",
+    "options": [
+      "a) Notificación electrónica con acceso al contenido en la sede",
+      "b) Llamada telefónica",
+      "c) Carta certificada",
+      "d) Fax"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Art. 43 Ley 39/2015: comparecencia electrónica en sede.",
+    "source": "Ley 39/2015 art. 43"
   }
 ]
