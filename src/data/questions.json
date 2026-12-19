@@ -473,7 +473,7 @@
       "a) Es dictado por las Cortes Generales en casos de urgente necesidad.",
       "b) Es dictado por el Gobierno por encargo de las Cortes Generales.",
       "c) No puede afectar al ordenamiento de las instituciones básicas del Estado.",
-      "d) Es dictado por el Presidente del Gobierno en casos de extraordinaria y urgente necesidad."
+      "d) Es dictado por el Gobierno en casos de extraordinaria y urgente necesidad."
     ],
     "correctAnswer": 3,
     "explanation": "Dictado por el Gobierno en extrema necesidad (Art. 86).",
@@ -1803,7 +1803,7 @@
     "id": "b1_1_q121",
     "topicId": "b1_t1",
     "block": "Bloque I",
-    "question": "Según el artículo 17.3 de la Constitución, la detención preventiva no podrá durar más del tiempo estrictamente necesario para:",
+    "question": "Según el artículo 17.2 de la Constitución, la detención preventiva no podrá durar más del tiempo estrictamente necesario para:",
     "options": [
       "a) La realización de las averiguaciones tendentes al esclarecimiento de los hechos.",
       "b) La identificación del detenido.",
@@ -1870,7 +1870,7 @@
       "c) Designarlo provisionalmente.",
       "d) Ratificarlo tras el voto del Senado."
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 1,
     "explanation": "Nombrarlo (Art. 62.d).",
     "source": "Examen Test B1_1"
   },
@@ -2365,7 +2365,7 @@
       "c) Quedarán en suspenso cautelar.",
       "d) No perderán el valor de cosa juzgada."
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 3,
     "explanation": "No perderán el valor de cosa juzgada (Art. 161.1.a).",
     "source": "Examen Test B1_1"
   },
@@ -4323,7 +4323,7 @@
     "id": "b1_4_q89",
     "topicId": "b1_t4",
     "block": "Bloque I",
-    "question": "El artículo 14 de la Ley 19/2013 establece que, cuando la aplicación de un límite al derecho de acceso no afecte a la totalidad de la información:",
+    "question": "El artículo 16 de la Ley 19/2013 establece que, cuando la aplicación de un límite al derecho de acceso no afecte a la totalidad de la información:",
     "options": [
       "a) Se solicitará autorización judicial para liberar la información parcial.",
       "b) Se suspenderá el procedimiento hasta que desaparezca la causa del límite.",
@@ -9026,7 +9026,7 @@
       "d) No podrá ser superior a tres años."
     ],
     "correctAnswer": 0,
-    "explanation": "La vigencia de los certificados reconocidos del DNI no podrá ser superior a 5 años (Fuente: `b1_6.md`, Anexo II, Solución 1).",
+    "explanation": "La vigencia de los certificados reconocidos del DNI no podrá ser superior a 5 años.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9041,7 +9041,7 @@
       "d) No trata en ningún artículo sobre la factura electrónica."
     ],
     "correctAnswer": 0,
-    "explanation": "La Ley 56/2007 busca garantizar los derechos lingüísticos en la factura electrónica (Fuente: `b1_6.md`, Anexo II, Solución 2).",
+    "explanation": "La Ley 56/2007 busca garantizar los derechos lingüísticos en la factura electrónica.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9056,7 +9056,7 @@
       "d) La renovación de los certificados incluidos en la tarjeta del DNI electrónico puede realizarse en los Puntos de Actualización del DNIe y a través de Internet."
     ],
     "correctAnswer": 3,
-    "explanation": "La renovación se realiza en Puntos de Actualización del DNIe (Fuente: `b1_6.md`, contexto DNIe).",
+    "explanation": "La renovación se realiza en Puntos de Actualización del DNIe.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9071,7 +9071,7 @@
       "d) 10"
     ],
     "correctAnswer": 3,
-    "explanation": "La Agenda España Digital 2025 se articula en 10 ejes estratégicos (Fuente: `b1_6.md`, Anexo II, Solución 4).",
+    "explanation": "La Agenda España Digital 2025 se articula en 10 ejes estratégicos.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9086,7 +9086,7 @@
       "d) ElGamal, algoritmo de hash MD5 y cifrado simétrico Triple DES."
     ],
     "correctAnswer": 2,
-    "explanation": "El DNIe soporta RSA, SHA-256 y cifrado simétrico (AES/3DES) (Fuente: `b1_6.md`, Anexo II, Solución 5).",
+    "explanation": "El DNIe soporta RSA, SHA-256 y cifrado simétrico (AES/3DES).",
     "source": "Examen Test B1_6"
   },
   {
@@ -9101,7 +9101,7 @@
       "d) No será superior a 6 años."
     ],
     "correctAnswer": 0,
-    "explanation": "La Ley 6/2020 establece un máximo de 5 años para certificados cualificados (Fuente: `b1_6.md`, Anexo II, Solución 6).",
+    "explanation": "La Ley 6/2020 establece un máximo de 5 años para certificados cualificados.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9116,7 +9116,7 @@
       "d) Utiliza un sistema de intercambio de mensajes conforme al estándar SAML 2.0."
     ],
     "correctAnswer": 2,
-    "explanation": "La integración de las AA.PP. con el nodo eIDAS es a través de @Firma (Fuente: `b1_6.md`, Anexo II, Solución 7).",
+    "explanation": "La integración de las AA.PP. con el nodo eIDAS es a través de @Firma.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9131,7 +9131,7 @@
       "d) Generado electrónicamente por un prestador de servicios de certificación que no vincula los datos de verificación de firma a un firmante y confirma su identidad."
     ],
     "correctAnswer": 2,
-    "explanation": "El certificado vincula datos de verificación a una identidad confirmada (Fuente: `b1_6.md`, Anexo II, Solución 8).",
+    "explanation": "El certificado vincula datos de verificación a una identidad confirmada.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9146,7 +9146,7 @@
       "d) Los prestadores de servicios de intermediación que presten colaboración con la entidad."
     ],
     "correctAnswer": 3,
-    "explanation": "La LSSI no obliga a mostrar colaboradores, sí NIF y Registro (Fuente: `b1_6.md`, Anexo II, Solución 9).",
+    "explanation": "La LSSI no obliga a mostrar colaboradores, sí NIF y Registro.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9161,7 +9161,7 @@
       "d) Siempre deben incluir una identificación de persona física."
     ],
     "correctAnswer": 1,
-    "explanation": "Los certificados de persona jurídica pueden afectar a la representación (Fuente: `b1_6.md`, Anexo II, Solución 10).",
+    "explanation": "Los certificados de persona jurídica pueden afectar a la representación.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9176,7 +9176,7 @@
       "d) AutoFirma"
     ],
     "correctAnswer": 0,
-    "explanation": "FIRe (Firma Inteligente en Red) es la solución integral del CTT (Fuente: `b1_6.md`, Anexo II, Solución 11).",
+    "explanation": "FIRe (Firma Inteligente en Red) es la solución integral del CTT.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9191,7 +9191,7 @@
       "d) 2 tipos: sello electrónico avanzado y el sello electrónico cualificado."
     ],
     "correctAnswer": 2,
-    "explanation": "eIDAS reconoce: sello, sello avanzado y sello cualificado (Fuente: `b1_6.md`, Anexo II, Solución 12).",
+    "explanation": "eIDAS reconoce: sello, sello avanzado y sello cualificado.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9206,7 +9206,7 @@
       "d) Certificado X.509 de componente."
     ],
     "correctAnswer": 2,
-    "explanation": "Contiene el certificado de la CA intermedia emisora (Fuente: `b1_6.md`, Anexo II, Solución 13).",
+    "explanation": "Contiene el certificado de la CA intermedia emisora.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9221,7 +9221,7 @@
       "d) Accesible en la zona privada del DNI 3.0 mediante la utilización del PIN."
     ],
     "correctAnswer": 1,
-    "explanation": "El CAN es un código numérico de 6 dígitos en el anverso (Fuente: `b1_6.md`, Anexo II, Solución 14).",
+    "explanation": "El CAN es un código numérico de 6 dígitos en el anverso.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9236,7 +9236,7 @@
       "d) Firma electrónica reconocida."
     ],
     "correctAnswer": 3,
-    "explanation": "La firma reconocida (cualificada) equivale a la manuscrita (Fuente: `b1_6.md`, Anexo II, Solución 15).",
+    "explanation": "La firma reconocida (cualificada) equivale a la manuscrita.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9251,7 +9251,7 @@
       "d) XAdES"
     ],
     "correctAnswer": 3,
-    "explanation": "eCoFirma trabaja con formato XAdES (Fuente: `b1_6.md`, Anexo II, Solución 16).",
+    "explanation": "eCoFirma trabaja con formato XAdES.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9266,7 +9266,7 @@
       "d) PKCS#11"
     ],
     "correctAnswer": 3,
-    "explanation": "Se utiliza a través del módulo PKCS#11 (Fuente: `b1_6.md`, Anexo II, Solución 17).",
+    "explanation": "Se utiliza a través del módulo PKCS#11.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9281,7 +9281,7 @@
       "d) Es apropiado para firmar ficheros grandes, especialmente si la firma contiene el documento original porque optimiza el espacio."
     ],
     "correctAnswer": 3,
-    "explanation": "CAdES optimiza espacio para ficheros grandes/binarios (Fuente: `b1_6.md`, Anexo II, Solución 18).",
+    "explanation": "CAdES optimiza espacio para ficheros grandes/binarios.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9296,7 +9296,7 @@
       "d) iFirewire"
     ],
     "correctAnswer": 0,
-    "explanation": "Lightning es el conector propietario de Apple (Fuente: `b1_6.md`, Anexo II, Solución 19).",
+    "explanation": "Lightning es el conector propietario de Apple.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9311,7 +9311,7 @@
       "d) La creación, verificación y validación de certificados para la autenticación de dispositivos optoelectrónicos."
     ],
     "correctAnswer": 3,
-    "explanation": "La autenticación de dispositivos optoelectrónicos no es un servicio de confianza eIDAS (Fuente: `b1_6.md`, Anexo II, Solución 20).",
+    "explanation": "La autenticación de dispositivos optoelectrónicos no es un servicio de confianza eIDAS.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9321,12 +9321,12 @@
     "question": "Para el año 2025, el Plan España Digital 2025 establece entre sus metas de conectividad digital:",
     "options": [
       "a) Un 57% de las personas con competencias digitales básicas.",
-      "b) Una cobertura del 100% de la población con más de 200 Mbps.",
+      "b) Una cobertura del 100% de la población con más de 100 Mbps.",
       "c) El 100% del espectro radioeléctrico preparado para la tecnología 5G.",
       "d) El 80% de los servicios públicos disponibles en app móvil."
     ],
     "correctAnswer": 1,
-    "explanation": "Meta 2025: 100% de la población con cobertura de 100 Mbps (Fuente: `b1_6.md`).",
+    "explanation": "Meta 2025: 100% de la población con cobertura de 100 Mbps.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9341,7 +9341,7 @@
       "d) Firma electrónica avanzada basada en certificado electrónico de empleado público."
     ],
     "correctAnswer": 2,
-    "explanation": "Para actuación automatizada se usa Sello de Órgano/Entidad (Fuente: `b1_6.md`, Anexo II, Solución 22).",
+    "explanation": "Para actuación automatizada se usa Sello de Órgano/Entidad.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9356,7 +9356,7 @@
       "d) Es un componente para incorporar la firma electrónica en los flujos de trabajo de una organización."
     ],
     "correctAnswer": 3,
-    "explanation": "Port@firmas integra la firma en flujos de trabajo (Fuente: `b1_6.md`, Anexo II, Solución 23).",
+    "explanation": "Port@firmas integra la firma en flujos de trabajo.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9371,7 +9371,7 @@
       "d) Las muy graves prescribirán a los cinco años, las graves a los tres años y las leves al año."
     ],
     "correctAnswer": 2,
-    "explanation": "Prescripción LSSI: Muy graves 3 años, Graves 2 años, Leves 6 meses (Fuente: `b1_6.md`, Anexo II, Solución 24).",
+    "explanation": "Prescripción LSSI: Muy graves 3 años, Graves 2 años, Leves 6 meses.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9386,7 +9386,7 @@
       "d) Pueden ser renovados por declaración de que el ciudadano es pródigo."
     ],
     "correctAnswer": 3,
-    "explanation": "La condición de pródigo no es causa técnica de renovación (Fuente: `b1_6.md`, Anexo II, Solución 25).",
+    "explanation": "La condición de pródigo no es causa técnica de renovación.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9401,7 +9401,7 @@
       "d) Dos años cuando el solicitante no haya cumplido los cinco años de edad."
     ],
     "correctAnswer": 2,
-    "explanation": "Validez de 10 años para titulares entre 30 y 70 años (Fuente: `b1_6.md`, Anexo II, Solución 26).",
+    "explanation": "Validez de 10 años para titulares entre 30 y 70 años.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9416,7 +9416,7 @@
       "d) Clave RSA privada de autenticación."
     ],
     "correctAnswer": 2,
-    "explanation": "La clave de \"no repudio\" corresponde técnicamente a la de firma (Fuente: `b1_6.md`, Anexo II, Solución 27).",
+    "explanation": "La clave de \"no repudio\" corresponde técnicamente a la de firma.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9431,7 +9431,7 @@
       "d) Es de 2 años."
     ],
     "correctAnswer": 2,
-    "explanation": "Vigencia máxima de 5 años para certificados del DNI (Fuente: `b1_6.md`, Anexo II, Solución 28).",
+    "explanation": "Vigencia máxima de 5 años para certificados del DNI.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9446,7 +9446,7 @@
       "d) El mismo valor que la firma manuscrita."
     ],
     "correctAnswer": 3,
-    "explanation": "Valor probatorio equivalente a la firma manuscrita (Fuente: `b1_6.md`, Anexo II, Solución 29).",
+    "explanation": "Valor probatorio equivalente a la firma manuscrita.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9461,7 +9461,7 @@
       "d) Proyecto FNMT-Digital."
     ],
     "correctAnswer": 2,
-    "explanation": "El proyecto de certificación de la FNMT es CERES (Fuente: `b1_6.md`, Anexo II, Solución 30).",
+    "explanation": "El proyecto de certificación de la FNMT es CERES.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9476,7 +9476,7 @@
       "d) La validación de direcciones IP."
     ],
     "correctAnswer": 1,
-    "explanation": "eIDAS 2 introduce los Libros Mayores Electrónicos (Ledgers) (Fuente: `b1_6.md`, referencia a eIDAS 2).",
+    "explanation": "eIDAS 2 introduce los Libros Mayores Electrónicos (Ledgers).",
     "source": "Examen Test B1_6"
   },
   {
@@ -9491,7 +9491,7 @@
       "d) Por debajo del 5%."
     ],
     "correctAnswer": 0,
-    "explanation": "El objetivo es reducir la temporalidad por debajo del 8% (Fuente: `b1_6.md`).",
+    "explanation": "El objetivo es reducir la temporalidad por debajo del 8%.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9506,7 +9506,7 @@
       "d) Tres años."
     ],
     "correctAnswer": 2,
-    "explanation": "El DNI Europeo establece validez de 5 años para certificados (Fuente: `b1_6.md`, Anexo II).",
+    "explanation": "El DNI Europeo establece validez de 5 años para certificados.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9521,7 +9521,7 @@
       "d) XAdES-BES"
     ],
     "correctAnswer": 0,
-    "explanation": "PAdES-LTV (Long Term Validation) asegura longevidad (Fuente: `b1_6.md`).",
+    "explanation": "PAdES-LTV (Long Term Validation) asegura longevidad.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9536,7 +9536,7 @@
       "d) 3,5 GHz."
     ],
     "correctAnswer": 0,
-    "explanation": "La banda de 700 MHz es clave para cobertura extensa/rural (Fuente: `b1_6.md`).",
+    "explanation": "La banda de 700 MHz es clave para cobertura extensa/rural.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9551,7 +9551,7 @@
       "d) 1.000.000 euros."
     ],
     "correctAnswer": 1,
-    "explanation": "Seguro de responsabilidad civil mínimo de 3 millones (o 1,5 según caso, Ley 6/2020) (Fuente: `b1_6.md`, Anexo II, Solución 36).",
+    "explanation": "Seguro de responsabilidad civil mínimo de 3 millones (o 1,5 según caso, Ley 6/2020).",
     "source": "Examen Test B1_6"
   },
   {
@@ -9566,7 +9566,7 @@
       "d) PACE (Password Authenticated Connection Establishment)."
     ],
     "correctAnswer": 3,
-    "explanation": "PACE protege contra ataques de escucha en DNI 3.0/4.0 (Fuente: `b1_6.md`, Snippet).",
+    "explanation": "PACE protege contra ataques de escucha en DNI 3.0/4.0.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9581,7 +9581,7 @@
       "d) Redes sociales."
     ],
     "correctAnswer": 0,
-    "explanation": "Ciberseguridad es un eje estratégico (Fuente: `b1_6.md`).",
+    "explanation": "Ciberseguridad es un eje estratégico.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9596,7 +9596,7 @@
       "d) Que la firma realizada con esa clave privada tiene efectos de no repudio legal."
     ],
     "correctAnswer": 3,
-    "explanation": "ContentCommitment implica no repudio legal (Fuente: `b1_6.md`, Anexo II, Solución 40).",
+    "explanation": "ContentCommitment implica no repudio legal.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9611,7 +9611,7 @@
       "d) Desbloquear el PIN si se ha olvidado."
     ],
     "correctAnswer": 1,
-    "explanation": "El CAN negocia el canal seguro con el lector NFC (Fuente: `b1_6.md`, Snippet).",
+    "explanation": "El CAN negocia el canal seguro con el lector NFC.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9626,7 +9626,7 @@
       "d) 600.000 euros."
     ],
     "correctAnswer": 3,
-    "explanation": "Multa máxima de 600.000 euros para infracciones muy graves (Fuente: `b1_6.md`, Anexo II, Solución 36).",
+    "explanation": "Multa máxima de 600.000 euros para infracciones muy graves.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9641,7 +9641,7 @@
       "d) AdES-EPES"
     ],
     "correctAnswer": 3,
-    "explanation": "EPES: Explicit Policy Electronic Signature (Fuente: `b1_6.md`).",
+    "explanation": "EPES: Explicit Policy Electronic Signature.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9656,7 +9656,7 @@
       "d) Componente 20."
     ],
     "correctAnswer": 1,
-    "explanation": "El Componente 11 es Modernización de las AA.PP. (Fuente: `b1_6.md`).",
+    "explanation": "El Componente 11 es Modernización de las AA.PP..",
     "source": "Examen Test B1_6"
   },
   {
@@ -9671,7 +9671,7 @@
       "d) Alto."
     ],
     "correctAnswer": 3,
-    "explanation": "La Cartera Digital (Wallet) requiere nivel de seguridad Alto (Fuente: `b1_6.md`, eIDAS 2).",
+    "explanation": "La Cartera Digital (Wallet) requiere nivel de seguridad Alto.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9686,7 +9686,7 @@
       "d) 20 años."
     ],
     "correctAnswer": 1,
-    "explanation": "Conservación de 15 años tras la extinción del certificado (Fuente: `b1_6.md`, Snippet).",
+    "explanation": "Conservación de 15 años tras la extinción del certificado.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9701,7 +9701,7 @@
       "d) Un servicio de entrega electrónica certificada."
     ],
     "correctAnswer": 2,
-    "explanation": "QWAC: Qualified Web Authentication Certificate (Fuente: `b1_6.md`).",
+    "explanation": "QWAC: Qualified Web Authentication Certificate.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9716,7 +9716,7 @@
       "d) Programa AVANZA."
     ],
     "correctAnswer": 0,
-    "explanation": "Programa UNICO sustituye a PEBA-NGA (Fuente: `b1_6.md`).",
+    "explanation": "Programa UNICO sustituye a PEBA-NGA.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9746,7 +9746,7 @@
       "d) 12 horas."
     ],
     "correctAnswer": 0,
-    "explanation": "Plazo de 24 horas para confirmar recepción (Fuente: `b1_6.md`, Anexo II, Solución 41).",
+    "explanation": "Plazo de 24 horas para confirmar recepción.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9761,7 +9761,7 @@
       "d) EAL7"
     ],
     "correctAnswer": 0,
-    "explanation": "Certificación mínima EAL4+ para cualificados (Fuente: `b1_6.md`, Anexo II, Solución 50 es C, pero chip es hardware).",
+    "explanation": "Certificación mínima EAL4+ para cualificados.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9776,7 +9776,7 @@
       "d) Cl@ve Justa."
     ],
     "correctAnswer": 1,
-    "explanation": "Cl@ve PIN es para usuarios esporádicos (Fuente: `b1_6.md`, Anexo II, Solución 45).",
+    "explanation": "Cl@ve PIN es para usuarios esporádicos.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9791,7 +9791,7 @@
       "d) El Centro Criptológico Nacional (CCN)."
     ],
     "correctAnswer": 0,
-    "explanation": "Ministerio de Asuntos Económicos (Transformación Digital) (Fuente: `b1_6.md`, Anexo II, Solución 48).",
+    "explanation": "Ministerio de Asuntos Económicos (Transformación Digital).",
     "source": "Examen Test B1_6"
   },
   {
@@ -9821,7 +9821,7 @@
       "d) Solo Administraciones Públicas."
     ],
     "correctAnswer": 0,
-    "explanation": "Sello electrónico es exclusivo de personas jurídicas (Fuente: `b1_6.md`, Anexo II, Solución 46).",
+    "explanation": "Sello electrónico es exclusivo de personas jurídicas.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9851,7 +9851,7 @@
       "d) 1 Gbps."
     ],
     "correctAnswer": 1,
-    "explanation": "100 Mbps para el 100% de la población en 2025 (Fuente: `b1_6.md`).",
+    "explanation": "100 Mbps para el 100% de la población en 2025.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9866,7 +9866,7 @@
       "d) Firma electrónica avanzada basada en certificado cualificado."
     ],
     "correctAnswer": 3,
-    "explanation": "Firma cualificada requiere dispositivo cualificado (QSCD) (Fuente: `b1_6.md`, Anexo II, Solución 47).",
+    "explanation": "Firma cualificada requiere dispositivo cualificado (QSCD).",
     "source": "Examen Test B1_6"
   },
   {
@@ -9896,7 +9896,7 @@
       "d) La lista de servidores de tiempo seguros."
     ],
     "correctAnswer": 0,
-    "explanation": "TSL es la Lista de Confianza de prestadores (Fuente: `b1_6.md`, Snippet).",
+    "explanation": "TSL es la Lista de Confianza de prestadores.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9926,7 +9926,7 @@
       "d) JMulticard."
     ],
     "correctAnswer": 3,
-    "explanation": "JMulticard es el driver/middleware Java (Fuente: `b1_6.md`).",
+    "explanation": "JMulticard es el driver/middleware Java.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9941,7 +9941,7 @@
       "d) STORK / eIDAS Node."
     ],
     "correctAnswer": 3,
-    "explanation": "STORK fue el piloto de interoperabilidad eID (Fuente: `b1_6.md`).",
+    "explanation": "STORK fue el piloto de interoperabilidad eID.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9971,7 +9971,7 @@
       "d) Policy Advanced Electronic Signature."
     ],
     "correctAnswer": 0,
-    "explanation": "PAdES es PDF Advanced Electronic Signature (Fuente: `b1_6.md`).",
+    "explanation": "PAdES es PDF Advanced Electronic Signature.",
     "source": "Examen Test B1_6"
   },
   {
@@ -9986,7 +9986,7 @@
       "d) La Dirección General de la Policía."
     ],
     "correctAnswer": 3,
-    "explanation": "DGP es proveedor de identidad para Cl@ve Permanente (basada en DNI/NIE) (Fuente: `b1_6.md`).",
+    "explanation": "DGP es proveedor de identidad para Cl@ve Permanente (basada en DNI/NIE).",
     "source": "Examen Test B1_6"
   },
   {
@@ -10001,7 +10001,7 @@
       "d) De 150.001 a 600.000 euros."
     ],
     "correctAnswer": 1,
-    "explanation": "Infracción grave LSSI (30.001 - 150.000 €) (Fuente: `b1_6.md`).",
+    "explanation": "Infracción grave LSSI (30.001 - 150.000 €).",
     "source": "Examen Test B1_6"
   },
   {
@@ -10016,7 +10016,7 @@
       "d) RFID UHF."
     ],
     "correctAnswer": 2,
-    "explanation": "NFC cumple estándar ISO 14443 (Fuente: `b1_6.md`).",
+    "explanation": "NFC cumple estándar ISO 14443.",
     "source": "Examen Test B1_6"
   },
   {
@@ -10031,7 +10031,7 @@
       "d) El de prueba documental privada."
     ],
     "correctAnswer": 1,
-    "explanation": "Equivalencia funcional a la firma manuscrita (Fuente: `b1_6.md`, Snippet).",
+    "explanation": "Equivalencia funcional a la firma manuscrita.",
     "source": "Examen Test B1_6"
   },
   {
@@ -10061,7 +10061,7 @@
       "d) 95%."
     ],
     "correctAnswer": 2,
-    "explanation": "Objetivo del 80% con competencias básicas (Fuente: `b1_6.md`).",
+    "explanation": "Objetivo del 80% con competencias básicas.",
     "source": "Examen Test B1_6"
   },
   {
@@ -10076,7 +10076,7 @@
       "d) SHA-256."
     ],
     "correctAnswer": 3,
-    "explanation": "DNIe 3.0 usa SHA-256 (Fuente: `b1_6.md`, Anexo II, Solución 5).",
+    "explanation": "DNIe 3.0 usa SHA-256.",
     "source": "Examen Test B1_6"
   },
   {
@@ -10106,7 +10106,7 @@
       "d) Una secuencia de registros de datos electrónicos inalterables que garantiza su integridad y exactitud cronológica (Blockchain)."
     ],
     "correctAnswer": 3,
-    "explanation": "Ledger asegura integridad cronológica e inmutabilidad (Fuente: `b1_6.md`).",
+    "explanation": "Ledger asegura integridad cronológica e inmutabilidad.",
     "source": "Examen Test B1_6"
   },
   {
@@ -10181,7 +10181,7 @@
       "d) En la base de datos de la Policía."
     ],
     "correctAnswer": 2,
-    "explanation": "Clave privada reside en el chip y es no exportable (Fuente: `b1_6.md`).",
+    "explanation": "Clave privada reside en el chip y es no exportable.",
     "source": "Examen Test B1_6"
   },
   {
@@ -10285,8 +10285,8 @@
       "c) Detached (Separada).",
       "d) Enveloped (Envuelta)."
     ],
-    "correctAnswer": 3,
-    "explanation": "Enveloped incrusta el objeto (XML-DSig).",
+    "correctAnswer": 1,
+    "explanation": "Enveloping: el objeto firmado va dentro de la estructura de firma (XML-DSig).",
     "source": "Examen Test B1_6"
   },
   {
@@ -10316,7 +10316,7 @@
       "d) 512 bits."
     ],
     "correctAnswer": 0,
-    "explanation": "Longitud 2048 bits para RSA en DNIe (Fuente: `b1_6.md`, Anexo II, Solución 35).",
+    "explanation": "Longitud 2048 bits para RSA en DNIe.",
     "source": "Examen Test B1_6"
   },
   {
@@ -10331,7 +10331,7 @@
       "d) La hora de creación de un fichero."
     ],
     "correctAnswer": 1,
-    "explanation": "Sello de tiempo prueba existencia en momento dado (Fuente: `b1_6.md`).",
+    "explanation": "Sello de tiempo prueba existencia en momento dado.",
     "source": "Examen Test B1_6"
   },
   {
@@ -10376,7 +10376,7 @@
       "d) El CCN-CERT."
     ],
     "correctAnswer": 2,
-    "explanation": "DGP (Dirección General de la Policía) es la Autoridad Raíz del DNI (Fuente: `b1_6.md`).",
+    "explanation": "DGP (Dirección General de la Policía) es la Autoridad Raíz del DNI.",
     "source": "Examen Test B1_6"
   },
   {
@@ -10451,7 +10451,7 @@
       "d) Leve."
     ],
     "correctAnswer": 2,
-    "explanation": "Infracción muy grave según Ley 6/2020 (Fuente: `b1_6.md`).",
+    "explanation": "Infracción muy grave según Ley 6/2020.",
     "source": "Examen Test B1_6"
   },
   {
@@ -10466,7 +10466,7 @@
       "d) Un sistema de clave concertada con validez limitada en el tiempo, orientado a usuarios esporádicos."
     ],
     "correctAnswer": 3,
-    "explanation": "Cl@ve PIN es temporal/esporádica (Fuente: `b1_6.md`, Anexo II, Solución 45).",
+    "explanation": "Cl@ve PIN es temporal/esporádica.",
     "source": "Examen Test B1_6"
   },
   {
@@ -10646,7 +10646,7 @@
       "d) Una función de Outlook."
     ],
     "correctAnswer": 0,
-    "explanation": "AutoFirma es cliente de escritorio (Fuente: `b1_6.md`).",
+    "explanation": "AutoFirma es cliente de escritorio.",
     "source": "Examen Test B1_6"
   },
   {
@@ -10691,7 +10691,7 @@
       "d) Un certificado personal de funcionario."
     ],
     "correctAnswer": 2,
-    "explanation": "Sello electrónico permite actuación automatizada (Fuente: `b1_6.md`).",
+    "explanation": "Sello electrónico permite actuación automatizada.",
     "source": "Examen Test B1_6"
   },
   {
@@ -10720,8 +10720,8 @@
       "c) Un sistema de gestión de incendios.",
       "d) Un componente de la suite de cliente de firma para integrar firma local y en la nube."
     ],
-    "correctAnswer": 2,
-    "explanation": "FIRe integra firma nube/local (Fuente: `b1_6.md`, Anexo II, Solución 11).",
+    "correctAnswer": 3,
+    "explanation": "FIRe integra firma nube/local.",
     "source": "Examen Test B1_6"
   },
   {
@@ -10841,7 +10841,7 @@
       "d) Que el firmante no pueda negar haber firmado el documento."
     ],
     "correctAnswer": 3,
-    "explanation": "No repudio impide negar autoría (Fuente: `b1_6.md`, Anexo II, Solución 44).",
+    "explanation": "No repudio impide negar autoría.",
     "source": "Examen Test B1_6"
   },
   {
@@ -10856,7 +10856,7 @@
       "d) Un archivo basura."
     ],
     "correctAnswer": 1,
-    "explanation": "Dato como activo estratégico (Fuente: `b1_6.md`, Snippet).",
+    "explanation": "Dato como activo estratégico.",
     "source": "Examen Test B1_6"
   },
   {
@@ -10916,7 +10916,7 @@
       "d) 1 GB."
     ],
     "correctAnswer": 0,
-    "explanation": "Capacidad DNIe 3.0 aprox 350KB (Fuente: `b1_6.md`).",
+    "explanation": "Capacidad DNIe 3.0 aprox 350KB.",
     "source": "Examen Test B1_6"
   },
   {
@@ -11276,7 +11276,7 @@
       "d) Una cadena de bloques que actúa como libro mayor distribuido e inmutable."
     ],
     "correctAnswer": 3,
-    "explanation": "Blockchain: libro mayor distribuido (Fuente: `b1_6.md`).",
+    "explanation": "Blockchain: libro mayor distribuido.",
     "source": "Examen Test B1_6"
   },
   {
@@ -11381,7 +11381,7 @@
       "d) Otros DNIe."
     ],
     "correctAnswer": 1,
-    "explanation": "NFC conecta con móviles/tablets (Fuente: `b1_6.md`).",
+    "explanation": "NFC conecta con móviles/tablets.",
     "source": "Examen Test B1_6"
   },
   {
@@ -11395,7 +11395,7 @@
       "c) Una iniciativa para ayudar a mejorar el grado de cumplimiento en materia de accesibilidad de los portales públicos.",
       "d) Un navegador web."
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 2,
     "explanation": "OAW: Observatorio Accesibilidad.",
     "source": "Examen Test B1_6"
   },
@@ -11470,7 +11470,7 @@
       "c) De pago.",
       "d) Accesibles según la norma EN 301 549."
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 3,
     "explanation": "Apps accesibles norma EN 301 549.",
     "source": "Examen Test B1_6"
   },
@@ -11501,7 +11501,7 @@
       "d) El certificado de nacimiento."
     ],
     "correctAnswer": 0,
-    "explanation": "Certificado Autenticación: identidad en transacción (Fuente: `b1_6.md`, Anexo II, Solución 32).",
+    "explanation": "Certificado Autenticación: identidad en transacción.",
     "source": "Examen Test B1_6"
   },
   {
@@ -11561,7 +11561,7 @@
       "d) 10 Mbps."
     ],
     "correctAnswer": 0,
-    "explanation": "100 Mbps / 100% población (Fuente: `b1_6.md`, Sol 21 ref).",
+    "explanation": "100 Mbps / 100% población.",
     "source": "Examen Test B1_6"
   },
   {
@@ -11681,7 +11681,7 @@
       "d) Un sistema de gestión de residuos."
     ],
     "correctAnswer": 1,
-    "explanation": "CERES: Certificación FNMT (Fuente: `b1_6.md`, Anexo II, Solución 30).",
+    "explanation": "CERES: Certificación FNMT.",
     "source": "Examen Test B1_6"
   },
   {
@@ -11936,7 +11936,7 @@
       "d) Un banco."
     ],
     "correctAnswer": 2,
-    "explanation": "ICAO/OACI define estándares MRTD (Fuente: `b1_6_test.md`).",
+    "explanation": "ICAO/OACI define estándares MRTD.",
     "source": "Examen Test B1_6"
   },
   {
@@ -11951,7 +11951,7 @@
       "d) Un sello de correos."
     ],
     "correctAnswer": 1,
-    "explanation": "Sello Cualificado: presunción exactitud (Fuente: `b1_6_test.md`).",
+    "explanation": "Sello Cualificado: presunción exactitud.",
     "source": "Examen Test B1_6"
   },
   {
@@ -11966,7 +11966,7 @@
       "d) La Policía."
     ],
     "correctAnswer": 1,
-    "explanation": "Sanciona Ministerio Asuntos Económicos (Fuente: `b1_6_test.md`).",
+    "explanation": "Sanciona Ministerio Asuntos Económicos.",
     "source": "Examen Test B1_6"
   },
   {
@@ -11981,7 +11981,7 @@
       "d) Una versión de Windows."
     ],
     "correctAnswer": 0,
-    "explanation": "X.509 estándar certificados (Fuente: `b1_6_test.md`).",
+    "explanation": "X.509 estándar certificados.",
     "source": "Examen Test B1_6"
   },
   {
@@ -11996,7 +11996,7 @@
       "d) Traducir libros."
     ],
     "correctAnswer": 0,
-    "explanation": "PERTE Lengua: IA en español (Fuente: `b1_6_test.md`).",
+    "explanation": "PERTE Lengua: IA en español.",
     "source": "Examen Test B1_6"
   },
   {
@@ -12160,7 +12160,7 @@
       "c) Petabyte, Exabyte, Zettabyte, Yottabyte",
       "d) Exabyte, Petabyte, Zettabyte, Yottabyte"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "explanation": "Orden creciente correcto.",
     "source": "Examen Test B2_1"
   },
@@ -12865,7 +12865,7 @@
       "c) Transistor en ambas",
       "d) Condensador en ambas"
     ],
-    "correctAnswer": 0,
+    "correctAnswer": 1,
     "explanation": "SRAM flip-flop, DRAM condensador.",
     "source": "Examen Test B2_1"
   },
@@ -14260,7 +14260,7 @@
       "c) Borra archivos temporales del disco",
       "d) Limpia el registro del sistema"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 1,
     "explanation": "Gestión memoria automática.",
     "source": "Examen Test B2_1"
   },
@@ -16240,7 +16240,7 @@
       "c) PNG.",
       "d) BMP."
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 2,
     "explanation": "Compresión sin pérdida, alfa.",
     "source": "Examen Test B2_2"
   },
@@ -16735,7 +16735,7 @@
       "c) 8 pares (16 cables).",
       "d) 1 par (2 cables)."
     ],
-    "correctAnswer": 3,
+    "correctAnswer": 1,
     "explanation": "Un par TX, un par RX.",
     "source": "Examen Test B2_2"
   },
@@ -18805,8 +18805,8 @@
       "c) Slicing: selecciona una dimensión en particular de un cubo determinado, cuyo resultado es un nuevo \"sub-cubo\".",
       "d) Drilling across: permite cambiar la vista a otra jerarquía de diferente nivel."
     ],
-    "correctAnswer": 2,
-    "explanation": "Slicing: selecciona una dimensión en particular de un cubo determinado, cuyo resultado es un nuevo \"sub-cubo\".",
+    "correctAnswer": 3,
+    "explanation": "Drilling across consulta varios cubos (tablas de hechos) a la vez; no cambia de nivel jerárquico. Slicing y drilling down/up sí son correctos.",
     "source": "Examen Test B2_3"
   },
   {
@@ -18895,8 +18895,8 @@
       "c) Organización secuencial.",
       "d) Organización indexada."
     ],
-    "correctAnswer": 0,
-    "explanation": "Organización direccionada directa.",
+    "correctAnswer": 1,
+    "explanation": "Direccionamiento disperso (hash): dos claves pueden asignarse a la misma dirección, lo que provoca colisiones. El directo no tiene colisiones.",
     "source": "Examen Test B2_3"
   },
   {
@@ -19135,8 +19135,8 @@
       "c) Hash estático",
       "d) Ordenados"
     ],
-    "correctAnswer": 0,
-    "explanation": "Hash dinámico",
+    "correctAnswer": 1,
+    "explanation": "Montículo (heap file): los registros se insertan en cualquier hueco libre, sin orden. Hash asigna posición por clave.",
     "source": "Examen Test B2_3"
   },
   {
@@ -19270,8 +19270,8 @@
       "c) Las listas son TAD caracterizados por incluir elementos homogéneos relacionados linealmente, con un antecesor y un sucesor, a excepción del primer y último elemento, salvo en el caso de listas circulares.",
       "d) Los TAD describen datos simples abstractos en función de las operaciones que pueden efectuar, dejando a un lado su implementación."
     ],
-    "correctAnswer": 1,
-    "explanation": "Los árboles son TAD en los que cada nodo se caracteriza por su grado de entrada (número de arcos que llegan al nodo) y su grado de salida (número de arcos que salen del nodo). Existen árboles dirigidos y no dirigidos.",
+    "correctAnswer": 3,
+    "explanation": "Un TAD describe datos por sus operaciones, sin revelar su implementación. La opción de árboles con grados de entrada/salida es imprecisa y la del orden de un grafo es falsa (orden = nº de vértices).",
     "source": "Examen Test B2_3"
   },
   {
@@ -19480,8 +19480,8 @@
       "c) Que sea una potencia de 2.",
       "d) Que sea múltiplo de 10."
     ],
-    "correctAnswer": 1,
-    "explanation": "Que sea un número primo.",
+    "correctAnswer": 0,
+    "explanation": "Divisor primo: reparte mejor las claves y reduce colisiones.",
     "source": "Examen Test B2_3"
   },
   {
@@ -19945,8 +19945,8 @@
       "c) Niveles.",
       "d) Preorden."
     ],
-    "correctAnswer": 3,
-    "explanation": "Postorden.",
+    "correctAnswer": 1,
+    "explanation": "Postorden (izq, der, raíz) produce la notación postfija.",
     "source": "Examen Test B2_3"
   },
   {
@@ -21176,7 +21176,7 @@
       "d) Cada ocurrencia de un tipo de entidad debe poder distinguirse de las demás."
     ],
     "correctAnswer": 2,
-    "explanation": "Los atributos describen la entidad.",
+    "explanation": "Reglas de entidad: existencia propia, mismos atributos en todas las ocurrencias y ocurrencias distinguibles. Que los atributos sean disjuntos no es una regla.",
     "source": "Examen Test B3_1"
   },
   {
@@ -24850,8 +24850,8 @@
       "c) 2, 1, 3",
       "d) 1, 2, 3"
     ],
-    "correctAnswer": 2,
-    "explanation": "Raíz (1), Izq(2), Der(3).",
+    "correctAnswer": 3,
+    "explanation": "Preorden: raíz (1), izquierda (2), derecha (3).",
     "source": "Examen Test B3_2"
   },
   {
@@ -26898,7 +26898,7 @@
     "id": "b3_3_q1",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 08 PL-T) Entre las operaciones básicas del Lenguaje de Manipulación de Datos de SQL, se encuentran:",
+    "question": "Entre las operaciones básicas del Lenguaje de Manipulación de Datos de SQL, se encuentran:",
     "options": [
       "a) Insert y Delete.",
       "b) Create y Revoke.",
@@ -26913,7 +26913,7 @@
     "id": "b3_3_q2",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 08 PL - T) ¿Cuál es la función de la operación ALTER en SQL?",
+    "question": "¿Cuál es la función de la operación ALTER en SQL?",
     "options": [
       "a) Cambiar la estructura de un objeto.",
       "b) Cambiar los datos de un objeto.",
@@ -26928,7 +26928,7 @@
     "id": "b3_3_q3",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 08 PL - T) La cláusula HAVING de SQL, se utiliza para:",
+    "question": "La cláusula HAVING de SQL, se utiliza para:",
     "options": [
       "a) Obtener en una sentencia SELECT grupos de tuplas en lugar de tuplas individuales.",
       "b) Especificar una condición de búsqueda para un grupo o agregado.",
@@ -26943,22 +26943,22 @@
     "id": "b3_3_q4",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 08 PL - T) Partiendo de la siguiente consulta en Oracle: \"SELECT nombre_empresa, SUM (cantidad) FROM cuentas WHERE nombre_empresa!=’empresa1’ GROUP BY nombre_empresa HAVING SUM(cantidad)>100 ORDER BY nombre_empresa ASC\" ¿Cuál de las siguientes cláusulas se ejecutaría primero?",
+    "question": "Partiendo de la siguiente consulta en Oracle: \"SELECT nombre_empresa, SUM (cantidad) FROM cuentas WHERE nombre_empresa!=’empresa1’ GROUP BY nombre_empresa HAVING SUM(cantidad)>100 ORDER BY nombre_empresa ASC\" ¿Cuál de las siguientes cláusulas se ejecutaría primero?",
     "options": [
       "a) WHERE.",
       "b) GROUP BY.",
       "c) HAVING.",
       "d) ORDER BY."
     ],
-    "correctAnswer": 1,
-    "explanation": "WHERE.",
+    "correctAnswer": 0,
+    "explanation": "WHERE filtra filas antes de agrupar; se ejecuta primero.",
     "source": "Examen Test B3_3"
   },
   {
     "id": "b3_3_q5",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 08 PL - T) En un gestor de base de datos relacional, ¿Qué función realiza el comando COMMIT?",
+    "question": "En un gestor de base de datos relacional, ¿Qué función realiza el comando COMMIT?",
     "options": [
       "a) Deja pendientes los cambios realizados por una transacción para una posterior ejecución.",
       "b) Confirma los cambios realizados por una transacción.",
@@ -26973,7 +26973,7 @@
     "id": "b3_3_q6",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 07 PL-T) Si un administrador de BBDD decide crear una tabla y posteriormente introducir unos registros en la misma, utilizará como mínimo:",
+    "question": "Si un administrador de BBDD decide crear una tabla y posteriormente introducir unos registros en la misma, utilizará como mínimo:",
     "options": [
       "a) 2 sentencias DML (Lenguaje de Manipulación de Datos) y otra DCL (Lenguaje de Control de Datos).",
       "b) 2 sentencias DML (Lenguaje de Manipulación de Datos).",
@@ -26988,7 +26988,7 @@
     "id": "b3_3_q7",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 07 PL-T) El comando GRANT es:",
+    "question": "El comando GRANT es:",
     "options": [
       "a) Un comando DCL (Lenguaje de Control de Datos).",
       "b) Un comando TCL (Lenguaje de Control de Transacciones).",
@@ -27003,7 +27003,7 @@
     "id": "b3_3_q8",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 07 PL-T) El lenguaje de consulta SQL utiliza el comando “GRANT” para:",
+    "question": "El lenguaje de consulta SQL utiliza el comando “GRANT” para:",
     "options": [
       "a) Crear una vista.",
       "b) Comparar lógicamente la condición “mayor que” en dos variables.",
@@ -27018,7 +27018,7 @@
     "id": "b3_3_q9",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 07 PL-T) ¿Cuál de las siguientes afirmaciones es correcta en relación a una subconsulta en SQL?:",
+    "question": "¿Cuál de las siguientes afirmaciones es correcta en relación a una subconsulta en SQL?:",
     "options": [
       "a) Una subconsulta ya no puede contener otra subconsulta.",
       "b) Debe contener la orden ORDER BY.",
@@ -27033,7 +27033,7 @@
     "id": "b3_3_q10",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 06 PL-T) Al lenguaje que interactúa con el SGBD y permite recuperar, insertar, eliminar y modificar la información existente se le denomina:",
+    "question": "Al lenguaje que interactúa con el SGBD y permite recuperar, insertar, eliminar y modificar la información existente se le denomina:",
     "options": [
       "a) De definición de datos",
       "b) Carga de datos",
@@ -27048,7 +27048,7 @@
     "id": "b3_3_q11",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 06 PL -T) ¿Qué cláusula incluida en la sentencia SQL de creación de una tabla indica que todas sus filas deben tener un valor distinto para esa columna o columnas, que deben ser no nulas y no pueden ser clave principal?",
+    "question": "¿Qué cláusula incluida en la sentencia SQL de creación de una tabla indica que todas sus filas deben tener un valor distinto para esa columna o columnas, que deben ser no nulas y no pueden ser clave principal?",
     "options": [
       "a) Primary Key.",
       "b) Check.",
@@ -27063,7 +27063,7 @@
     "id": "b3_3_q12",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(CSIC 12) Las sentencias DDL sirven para:",
+    "question": "Las sentencias DDL sirven para:",
     "options": [
       "a) La introducción de los datos en una base de datos.",
       "b) Interrogar a la base de datos (consultar la información).",
@@ -27078,7 +27078,7 @@
     "id": "b3_3_q13",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(DPH 12) La sentencia SELECT forma parte de:",
+    "question": "La sentencia SELECT forma parte de:",
     "options": [
       "a) el DCL, lenguaje de control de datos.",
       "b) el DML, lenguaje de manipulación de datos.",
@@ -27093,7 +27093,7 @@
     "id": "b3_3_q14",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(UNIA 11) La sentencia DROP del lenguaje SQL pertenece a:",
+    "question": "La sentencia DROP del lenguaje SQL pertenece a:",
     "options": [
       "a) DML",
       "b) DLC",
@@ -27108,7 +27108,7 @@
     "id": "b3_3_q15",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(CSI UNED 10) El comando SQL (DDL) que permite al usuario BORRAR un objeto corresponde a:",
+    "question": "El comando SQL (DDL) que permite al usuario BORRAR un objeto corresponde a:",
     "options": [
       "a) REPLACE.",
       "b) TRUNCATE.",
@@ -27123,22 +27123,22 @@
     "id": "b3_3_q16",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(AMOI) ¿Qué función realiza la sentencia SQL “TRUNCATE”?",
+    "question": "¿Qué función realiza la sentencia SQL “TRUNCATE”?",
     "options": [
       "a) Elimina una fila de una tabla.",
       "b) Elimina todas las filas de una tabla.",
       "c) Elimina completamente una tabla, de manera que no puede ser referenciada por sentencias posteriores.",
       "d) Elimina completamente una tabla, de manera más rápida que DELETE."
     ],
-    "correctAnswer": 2,
-    "explanation": "Elimina completamente una tabla, de manera que no puede ser referenciada por sentencias posteriores.",
+    "correctAnswer": 1,
+    "explanation": "TRUNCATE borra todas las filas y conserva la estructura de la tabla.",
     "source": "Examen Test B3_3"
   },
   {
     "id": "b3_3_q17",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(JCM 10) La sentencia UPDATE de SQL se encuadra dentro de las sentencias de tipo:",
+    "question": "La sentencia UPDATE de SQL se encuadra dentro de las sentencias de tipo:",
     "options": [
       "a) DML (Lenguaje de Manipulación de Datos).",
       "b) DDL (Lenguaje de Definición de Datos).",
@@ -27153,7 +27153,7 @@
     "id": "b3_3_q18",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI PI 09) La sentencia REVOKE del lenguaje SQL pertenece al:",
+    "question": "La sentencia REVOKE del lenguaje SQL pertenece al:",
     "options": [
       "a) DML (Data Management Lenguage).",
       "b) DCU (Data Control User).",
@@ -27168,7 +27168,7 @@
     "id": "b3_3_q19",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI PI 09) Señale la respuesta incorrecta. En el lenguaje de consulta SQL, es una función de agregado:",
+    "question": "Señale la respuesta incorrecta. En el lenguaje de consulta SQL, es una función de agregado:",
     "options": [
       "a) AVG.",
       "b) BETWEEN.",
@@ -27183,7 +27183,7 @@
     "id": "b3_3_q20",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI PI 09) ¿Cuál de las siguientes sentencias SQL es correcta?",
+    "question": "¿Cuál de las siguientes sentencias SQL es correcta?",
     "options": [
       "a) TRUNCATE TABLE t WHERE a=1.",
       "b) DELETE FROM t.",
@@ -27198,7 +27198,7 @@
     "id": "b3_3_q21",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI PI 09) La sentencia SQL que permite borrar todos los registros de una tabla, sin borrar la tabla, es:",
+    "question": "La sentencia SQL que permite borrar todos los registros de una tabla, sin borrar la tabla, es:",
     "options": [
       "a) DROP.",
       "b) ERASE.",
@@ -27213,7 +27213,7 @@
     "id": "b3_3_q22",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI PI 08) ¿Cómo se llama el operador del álgebra relacional que aplicado sobre una relación permite obtener un subconjunto de sus atributos manteniendo el mismo número de tuplas?",
+    "question": "¿Cómo se llama el operador del álgebra relacional que aplicado sobre una relación permite obtener un subconjunto de sus atributos manteniendo el mismo número de tuplas?",
     "options": [
       "a) Proyección.",
       "b) Producto cartesiano.",
@@ -27228,7 +27228,7 @@
     "id": "b3_3_q23",
     "topicId": "b3_t8",
     "block": "Bloque III",
-    "question": "(TAI PI 08) ¿Qué es la Inyección SQL (SQL Injection)?",
+    "question": "¿Qué es la Inyección SQL (SQL Injection)?",
     "options": [
       "a) Consiste en insertar código SQL \"invasor\" dentro de otro código SQL para alterar su funcionamiento normal.",
       "b) Es el método nativo de acceso a bases de datos en PHP.",
@@ -27243,7 +27243,7 @@
     "id": "b3_3_q24",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI PI 08) Señale la afirmación verdadera en relación a la norma ISO/IEC 9075-14:",
+    "question": "Señale la afirmación verdadera en relación a la norma ISO/IEC 9075-14:",
     "options": [
       "a) Hace referencia a SQL Multimedia y paquetes de aplicación.",
       "b) Contiene especificaciones en relación a XML (SQL/XML).",
@@ -27258,7 +27258,7 @@
     "id": "b3_3_q25",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI PI 08) En SQL, un cursor es:",
+    "question": "En SQL, un cursor es:",
     "options": [
       "a) El interfaz para poder realizar consultas SQL interactivas",
       "b) Un apuntador que sirve para recorrer siempre todos los registros de la base de datos, ordenados en función de su clave primaria",
@@ -27273,7 +27273,7 @@
     "id": "b3_3_q26",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI PI 14) En SQL-92, para especificar una condición que debe cumplir un grupo de agregación, usamos:",
+    "question": "En SQL-92, para especificar una condición que debe cumplir un grupo de agregación, usamos:",
     "options": [
       "a) COUNT.",
       "b) SELECT.",
@@ -27288,7 +27288,7 @@
     "id": "b3_3_q27",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI PI 14) La sentencia SQL-92 que nos permite generar una vista de una tabla es:",
+    "question": "La sentencia SQL-92 que nos permite generar una vista de una tabla es:",
     "options": [
       "a) CREATE VIEW.",
       "b) DEFINE VIEW.",
@@ -27303,7 +27303,7 @@
     "id": "b3_3_q28",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI PI 14) Señale la opción INCORRECTA con respecto de las restricciones de integridad (CONSTRAINTS) en SQL2:",
+    "question": "Señale la opción INCORRECTA con respecto de las restricciones de integridad (CONSTRAINTS) en SQL2:",
     "options": [
       "a) Se definen mediante la sentencia CREATE RESTRICTION.",
       "b) Pueden definirse en la creación de la tabla.",
@@ -27318,7 +27318,7 @@
     "id": "b3_3_q29",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI PI 14) Según el estándar ANSI SQL 92, cuál es el tamaño por defecto de un tipo de datos VARCHAR:",
+    "question": "Según el estándar ANSI SQL 92, cuál es el tamaño por defecto de un tipo de datos VARCHAR:",
     "options": [
       "a) 1 carácter.",
       "b) 255 caracteres.",
@@ -27333,7 +27333,7 @@
     "id": "b3_3_q30",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI PI 14) ¿Cuál de las siguientes normas se relaciona con SQL?",
+    "question": "¿Cuál de las siguientes normas se relaciona con SQL?",
     "options": [
       "a) ISO 9100.",
       "b) ISO/IEC 9075.",
@@ -27348,7 +27348,7 @@
     "id": "b3_3_q31",
     "topicId": "b2_t5",
     "block": "Bloque II",
-    "question": "(GSI PI 13) Indique los cuatro niveles de aislamiento que define ANSI SQL 92:",
+    "question": "Indique los cuatro niveles de aislamiento que define ANSI SQL 92:",
     "options": [
       "a) Escrituras no confirmadas (write uncommited), escrituras confirmadas (write commited), escrituras repetibles (repeatable write), transacciones secuenciables (serializable).",
       "b) Lecturas no confirmadas (read uncommited), lecturas confirmadas (read commited), escrituras repetibles (repeatable write), transacciones secuenciables (serializable).",
@@ -27363,7 +27363,7 @@
     "id": "b3_3_q32",
     "topicId": "b2_t5",
     "block": "Bloque II",
-    "question": "(GSI PI 13) La instrucción que aborta la transacción en un SGBD y la hace terminar en forma no exitosa se denomina:",
+    "question": "La instrucción que aborta la transacción en un SGBD y la hace terminar en forma no exitosa se denomina:",
     "options": [
       "a) Rollback.",
       "b) Two Phase Commit.",
@@ -27378,7 +27378,7 @@
     "id": "b3_3_q33",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI L 05 –T) En el standard SQL, algunas funciones de agrupamiento permitidas son:",
+    "question": "En el standard SQL, algunas funciones de agrupamiento permitidas son:",
     "options": [
       "a) COUNT, MAX y GROUP BY.",
       "b) AVG y SUM.",
@@ -27393,7 +27393,7 @@
     "id": "b3_3_q34",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(CSIC 12) La operación ALTER TABLE nos permite:",
+    "question": "La operación ALTER TABLE nos permite:",
     "options": [
       "a) Modificar el tipo de atributo.",
       "b) Modificar el tipo de una tabla.",
@@ -27408,7 +27408,7 @@
     "id": "b3_3_q35",
     "topicId": "b2_t5",
     "block": "Bloque II",
-    "question": "(CSIC 12) ¿Cómo recuperar el normal funcionamiento de un SGBD ante un fallo de sentencia?",
+    "question": "¿Cómo recuperar el normal funcionamiento de un SGBD ante un fallo de sentencia?",
     "options": [
       "a) Parando y arrancando la instancia.",
       "b) Haciendo rollback de la transacción que contiene la sentencia fallida.",
@@ -27423,7 +27423,7 @@
     "id": "b3_3_q36",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(DPH 12) En una sentencia SQL, la condición WHERE nombre LIKE 'NOT%', selecciona:",
+    "question": "En una sentencia SQL, la condición WHERE nombre LIKE 'NOT%', selecciona:",
     "options": [
       "a) Los nombres que comienzan o terminan por “NOT”.",
       "b) Los nombres que terminan por “NOT”.",
@@ -27438,7 +27438,7 @@
     "id": "b3_3_q37",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(DPH 12) La cláusula GROUP BY:",
+    "question": "La cláusula GROUP BY:",
     "options": [
       "a) con valores nulos, no se procesan.",
       "b) puede tener una columna de agrupación de tipo memo.",
@@ -27453,7 +27453,7 @@
     "id": "b3_3_q38",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(DPH 12) ¿Qué tipos de constraints son validos en un campo de una base de datos?",
+    "question": "¿Qué tipos de constraints son validos en un campo de una base de datos?",
     "options": [
       "a) CHECK.",
       "b) NOT NULL.",
@@ -27468,7 +27468,7 @@
     "id": "b3_3_q39",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(CATGV 12) En la tabla PERSONAS del ejemplo, queremos cambiar de V a H el contenido del campo sexo, ¿cuál de las siguientes sentencias SQL utilizarías?",
+    "question": "En la tabla PERSONAS del ejemplo, queremos cambiar de V a H el contenido del campo sexo, ¿cuál de las siguientes sentencias SQL utilizarías?",
     "options": [
       "a) Update sexo with “H” From personas where SEXO = “V”.",
       "b) Update personas Transform sexo by “H” where SEXO = “V”.",
@@ -27483,7 +27483,7 @@
     "id": "b3_3_q40",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(CATGV 12) ¿Con cuál de las siguientes instrucciones SQL eliminarías completamente una tabla (estructura, índices y filas)?",
+    "question": "¿Con cuál de las siguientes instrucciones SQL eliminarías completamente una tabla (estructura, índices y filas)?",
     "options": [
       "a) Drop.",
       "b) Erase.",
@@ -27498,7 +27498,7 @@
     "id": "b3_3_q41",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(CATGV 12) Indica la acción que ejecutará la siguiente instrucción SQL: select * from personas where sexo = ?:",
+    "question": "Indica la acción que ejecutará la siguiente instrucción SQL: select * from personas where sexo = ?:",
     "options": [
       "a) Devolverá todos los registros de la tabla personas con valores nulos en el campo sexo.",
       "b) Presentará todos los registros de la tabla personas, incluidos aquellos con valor nulo en el campo sexo.",
@@ -27513,7 +27513,7 @@
     "id": "b3_3_q42",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(CATGV 12) ¿Qué es un trigger?",
+    "question": "¿Qué es un trigger?",
     "options": [
       "a) Un fichero con información de la estructura de datos en sistemas relacionales (tablas, campos, índices…).",
       "b) Un registro especial de los sistemas de datos relacionales en el que se almacenan los perfiles de acceso de los usuarios.",
@@ -27528,7 +27528,7 @@
     "id": "b3_3_q43",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(CATGV 12) ¿Cuál de las siguientes instrucciones se utiliza en SQL para ordenar los registros de una tabla?",
+    "question": "¿Cuál de las siguientes instrucciones se utiliza en SQL para ordenar los registros de una tabla?",
     "options": [
       "a) order for.",
       "b) order to.",
@@ -27543,7 +27543,7 @@
     "id": "b3_3_q44",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(CATGV 12) Supongamos que un usuario nos solicita una \"vista\" (tabla virtual) de varias tablas, ¿qué nos está pidiendo?",
+    "question": "Supongamos que un usuario nos solicita una \"vista\" (tabla virtual) de varias tablas, ¿qué nos está pidiendo?",
     "options": [
       "a) Los diagramas entidad-relación de dichas tablas.",
       "b) Acceso a los datos existentes en dichas tablas.",
@@ -27558,7 +27558,7 @@
     "id": "b3_3_q45",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TEISC 11) La sentencia SQL que en una tabla nos dará el número total de corredores participantes por cada equipo nacional, sería:",
+    "question": "La sentencia SQL que en una tabla nos dará el número total de corredores participantes por cada equipo nacional, sería:",
     "options": [
       "a) SELECT (nacionalidad), COUNT(*) AS total FROM participantes GROUP BY nacionalidad.",
       "b) SELECT (nacionalidad), MAX(*) AS total FROM participantes GROUP BY nacionalidad.",
@@ -27573,7 +27573,7 @@
     "id": "b3_3_q46",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TEISC 11) En SQL ¿Se puede crear una tabla tab1 directamente a partir de la tabla tab2?",
+    "question": "En SQL ¿Se puede crear una tabla tab1 directamente a partir de la tabla tab2?",
     "options": [
       "a) No, no se puede.",
       "b) Si, con la instrucción INSERT INTO tab1 (SELECT * FROM tab2).",
@@ -27588,22 +27588,22 @@
     "id": "b3_3_q47",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(UNIA 11) Indique el resultado de la consulta “SELECT alumnos_dni FROM alumnos WHERE edad > (SELECT AVG (edad) FROM alumnos)”",
+    "question": "Indique el resultado de la consulta “SELECT alumnos_dni FROM alumnos WHERE edad > (SELECT AVG (edad) FROM alumnos)”",
     "options": [
       "a) muestra la edad media de los alumnos.",
       "b) muestra un error.",
       "c) muestra el dni de los alumnos mayores que la edad media.",
       "d) muestra el dni de los alumnos menores que la edad media."
     ],
-    "correctAnswer": 0,
-    "explanation": "muestra el dni de los alumnos mayores que la edad media.",
+    "correctAnswer": 2,
+    "explanation": "Filtra alumnos con edad mayor que la media; devuelve sus DNI.",
     "source": "Examen Test B3_3"
   },
   {
     "id": "b3_3_q48",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(UAH 10) Indique cuál de las siguientes expresiones corresponde a una sentencia correcta de consulta en SQL:",
+    "question": "Indique cuál de las siguientes expresiones corresponde a una sentencia correcta de consulta en SQL:",
     "options": [
       "a) SELECT Nombre, Apellido FROM PERSONAS WHERE Edad > 25.",
       "b) SELECT Nombre, Apellido FROM PERSONAS IF Edad > 25.",
@@ -27618,7 +27618,7 @@
     "id": "b3_3_q49",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(AMOI 10) En SQL, el comando ALTER TABLE:",
+    "question": "En SQL, el comando ALTER TABLE:",
     "options": [
       "a) Permite hacer consultas sobre las últimas modificaciones de una tabla.",
       "b) Permite alterar el contenido de la tabla insertando y borrando registros.",
@@ -27633,7 +27633,7 @@
     "id": "b3_3_q50",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(AMOI 10) ¿Cuál de las siguientes instrucciones SQL coloca datos en una tabla?",
+    "question": "¿Cuál de las siguientes instrucciones SQL coloca datos en una tabla?",
     "options": [
       "a) PUT.",
       "b) INSERT.",
@@ -27648,7 +27648,7 @@
     "id": "b3_3_q51",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(JMC 10) En la definición de un bloque de código PL/SQL, ¿Cuál de las siguientes palabras reservadas NO existe?",
+    "question": "En la definición de un bloque de código PL/SQL, ¿Cuál de las siguientes palabras reservadas NO existe?",
     "options": [
       "a) BEGIN.",
       "b) EXCEPTION.",
@@ -27663,7 +27663,7 @@
     "id": "b3_3_q52",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(JMC 10) ¿Qué es el diccionario de datos de una base de datos Oracle?",
+    "question": "¿Qué es el diccionario de datos de una base de datos Oracle?",
     "options": [
       "a) Es un conjunto de tablas de solo lectura que proporcionan información de la base de datos.",
       "b) Es un archivo físico que contiene información asociada a la base de datos que es requerida para acceder a una instancia de la base de datos durante la operación de arranque de la misma.",
@@ -27678,7 +27678,7 @@
     "id": "b3_3_q53",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(JMC 10) ¿Cuál de las siguientes sentencias es sintácticamente correcta en ANSI SQL?",
+    "question": "¿Cuál de las siguientes sentencias es sintácticamente correcta en ANSI SQL?",
     "options": [
       "a) CREATE VIEW <nombre Vista> AS <sentencia SELECT>.",
       "b) INSERT IN <nombre Tabla> VALUES (<consulta>).",
@@ -27693,22 +27693,22 @@
     "id": "b3_3_q54",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(XUNTA PL 09) Seleccione la sentencia SQL para crear un índice de nombre idxcod con el campo código de la tabla tbl1.",
+    "question": "Seleccione la sentencia SQL para crear un índice de nombre idxcod con el campo código de la tabla tbl1.",
     "options": [
-      "a) CREATE INDEX idxcod(codigo) ON tbl1.",
+      "a) CREATE INDEX idxcod ON tbl1(codigo).",
       "b) CREATE INDEX to idxcod by codigo.",
       "c) CREATE INDEX idxcod on tbl(codigo).",
       "d) CREATE INDEX tbl1 on idxcod(codigo)."
     ],
     "correctAnswer": 0,
-    "explanation": "CREATE INDEX idxcod(codigo) ON tbl1.",
+    "explanation": "CREATE INDEX idxcod ON tbl1(codigo): sintaxis estándar.",
     "source": "Examen Test B3_3"
   },
   {
     "id": "b3_3_q55",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(XUNTA PL 09) En SQL, los operadores de agregación:",
+    "question": "En SQL, los operadores de agregación:",
     "options": [
       "a) Se aplican sobre una intersección fila/columna y devuelven un único valor.",
       "b) Se aplican sobre una columna y devuelven varios valores.",
@@ -27723,7 +27723,7 @@
     "id": "b3_3_q56",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI PI 2016) Referente a los comandos DML del lenguaje SQL, señale la respuesta correcta:",
+    "question": "Referente a los comandos DML del lenguaje SQL, señale la respuesta correcta:",
     "options": [
       "a) El comando TRUNCATE es un comando DML.",
       "b) DML es acrónimo de Data Manager Language.",
@@ -27738,7 +27738,7 @@
     "id": "b3_3_q57",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI PI 2016) Señale la respuesta INCORRECTA referente a los eventos en SQL:",
+    "question": "Señale la respuesta INCORRECTA referente a los eventos en SQL:",
     "options": [
       "a) Se definen como CREATE EVENT nombre_evento.",
       "b) Es una tarea que se ejecuta de forma automática en un momento temporal previamente programado.",
@@ -27753,7 +27753,7 @@
     "id": "b3_3_q58",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI PI 2016) Referente al comando DROP de SQL, es correcto decir:",
+    "question": "Referente al comando DROP de SQL, es correcto decir:",
     "options": [
       "a) Utiliza WHERE para condiciones de filtrado.",
       "b) Es un comando DCL.",
@@ -27768,7 +27768,7 @@
     "id": "b3_3_q59",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI PI 2016) Señale la respuesta INCORRECTA referente a los disparadores o triggers de una base de datos:",
+    "question": "Señale la respuesta INCORRECTA referente a los disparadores o triggers de una base de datos:",
     "options": [
       "a) Puede decidirse que se activen antes o después de un evento determinado.",
       "b) Los eventos que se pueden asociar a la ejecución de un trigger son: INSERT, UPDATE, DELETE.",
@@ -27783,7 +27783,7 @@
     "id": "b3_3_q60",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 2018) Teniendo una base de datos relacional, con una tabla \"Empleados\" con campos {Id, Nombre, Puesto, Salario,....}, indique cuál sería una forma válida de comenzar la creación de un Trigger en ANSI SQL, si lo que se quiere validar es un cambio de valor del campo \"Salario\":",
+    "question": "Teniendo una base de datos relacional, con una tabla \"Empleados\" con campos {Id, Nombre, Puesto, Salario,....}, indique cuál sería una forma válida de comenzar la creación de un Trigger en ANSI SQL, si lo que se quiere validar es un cambio de valor del campo \"Salario\":",
     "options": [
       "a) CREATE TRIGGER Validar_salario BEFORE UPDATE OF Salario OF TABLE Empleados",
       "b) CREATE NEW TRIGGER BEFORE UPDATE OF Salario ON Empleados",
@@ -27798,7 +27798,7 @@
     "id": "b3_3_q61",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 2018) En SQL, ¿cuál es la sentencia correcta para actualizar la columna 'City' de la tabla 'Customers' con el valor 'PARIS'?",
+    "question": "En SQL, ¿cuál es la sentencia correcta para actualizar la columna 'City' de la tabla 'Customers' con el valor 'PARIS'?",
     "options": [
       "a) UPDATE City='PARIS' WHERE TABLE='Customers'",
       "b) UPDATE Customers SET City='PARIS'",
@@ -27813,7 +27813,7 @@
     "id": "b3_3_q62",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 2018) ¿Con qué instrucción ANSI SQL incrementaría un diez por ciento el valor de la columna Duracion para todos los registros de la tabla Ejercicio?",
+    "question": "¿Con qué instrucción ANSI SQL incrementaría un diez por ciento el valor de la columna Duracion para todos los registros de la tabla Ejercicio?",
     "options": [
       "a) UPDATE Duracion = Duracion + (0.10 * Duracion) FROM Ejercicio",
       "b) UPDATE Ejercicio SET Duracion = Duracion * 1.1",
@@ -27828,7 +27828,7 @@
     "id": "b3_3_q63",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(GSI 2016) En relación con el estándar ANSI SQL, señale la respuesta correcta:",
+    "question": "En relación con el estándar ANSI SQL, señale la respuesta correcta:",
     "options": [
       "a) La palabra clave NOT DISTINCT es usada para que el sistema cuente el mismo registro más de una vez en los resultados si sale repetido.",
       "b) La cláusula ORDER BY permite presentar las filas resultado de una consulta de forma ordenada, pero no se ordenan en disco.",
@@ -27843,7 +27843,7 @@
     "id": "b3_3_q64",
     "topicId": "b2_t5",
     "block": "Bloque II",
-    "question": "(GSI 2016) Indique con qué nivel de aislamiento del estándar ANSI/ISO SQL-92 se evita el fenómeno de lectura fantasma:",
+    "question": "Indique con qué nivel de aislamiento del estándar ANSI/ISO SQL-92 se evita el fenómeno de lectura fantasma:",
     "options": [
       "a) Lecturas no comprometidas.",
       "b) Lectura repetible.",
@@ -27858,7 +27858,7 @@
     "id": "b3_3_q65",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 2015) En el estándar ANSI SQL, la cláusula HAVING:",
+    "question": "En el estándar ANSI SQL, la cláusula HAVING:",
     "options": [
       "a) Elimina los registros duplicados en los resultados de una consulta.",
       "b) Permite emparejar filas de distintas tablas de forma más eficiente.",
@@ -27873,7 +27873,7 @@
     "id": "b3_3_q66",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 2015) En ANSI SQL. De entre los siguientes, ¿qué privilegio NO es posible asignar utilizando el comando GRANT?",
+    "question": "En ANSI SQL. De entre los siguientes, ¿qué privilegio NO es posible asignar utilizando el comando GRANT?",
     "options": [
       "a) RESOURCES",
       "b) REFERENCES",
@@ -27888,7 +27888,7 @@
     "id": "b3_3_q67",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 2015) Indique qué sentencia ANSI SQL utilizaría para deshacer una transacción:",
+    "question": "Indique qué sentencia ANSI SQL utilizaría para deshacer una transacción:",
     "options": [
       "a) REVOKE",
       "b) BACKSTEP",
@@ -27903,7 +27903,7 @@
     "id": "b3_3_q68",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 2015) La sintaxis estándar de ANSI SQL que nos permite borrar una vista es:",
+    "question": "La sintaxis estándar de ANSI SQL que nos permite borrar una vista es:",
     "options": [
       "a) ERASE VIEW",
       "b) CLEAR VIEW",
@@ -27918,7 +27918,7 @@
     "id": "b3_3_q69",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(GSI 2015) ¿Cuál de las siguientes afirmaciones sobre el empleo de disparadores o triggers en bases de datos relacionales es correcto?",
+    "question": "¿Cuál de las siguientes afirmaciones sobre el empleo de disparadores o triggers en bases de datos relacionales es correcto?",
     "options": [
       "a) Un disparador es una orden que el sistema ejecuta incondicionalmente ante una entrada vía editor de comandos.",
       "b) Un disparador es una orden que el sistema ejecuta subordinadamente ante la ocurrencia de una modificación en la base de datos.",
@@ -27933,7 +27933,7 @@
     "id": "b3_3_q70",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(GSI 2015) En cuál de las siguientes opciones todos los elementos pertenecen al Lenguaje de Definición de Datos (o DDL) de SQL:",
+    "question": "En cuál de las siguientes opciones todos los elementos pertenecen al Lenguaje de Definición de Datos (o DDL) de SQL:",
     "options": [
       "a) CREATE, INSERT, ALTER",
       "b) UPDATE, DROP, ALTER",
@@ -27948,7 +27948,7 @@
     "id": "b3_3_q71",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(GSI 2016) La instrucción en lenguaje SQL que se emplearía para eliminar todos los registros de una tabla, pero NO su estructura, sería:",
+    "question": "La instrucción en lenguaje SQL que se emplearía para eliminar todos los registros de una tabla, pero NO su estructura, sería:",
     "options": [
       "a) DROP TABLE",
       "b) DELETE TABLE",
@@ -27963,7 +27963,7 @@
     "id": "b3_3_q72",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 2017) ¿Cuál de las siguientes operaciones NO es una operación de agregación en SQL?",
+    "question": "¿Cuál de las siguientes operaciones NO es una operación de agregación en SQL?",
     "options": [
       "a) DISTINCT",
       "b) COUNT",
@@ -27978,7 +27978,7 @@
     "id": "b3_3_q73",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 2017) En una base de datos en la que se almacena información de clientes a través de la tabla Clientes, existen, entre otras, las siguientes columnas: \"id\", \"Nombre\", \"Apellido1\", etc. ¿Cuál de las siguientes sentencias SQL devuelve el número de nombres (sólo Nombre, sin incluir apellidos) diferentes que hay en la tabla?",
+    "question": "En una base de datos en la que se almacena información de clientes a través de la tabla Clientes, existen, entre otras, las siguientes columnas: \"id\", \"Nombre\", \"Apellido1\", etc. ¿Cuál de las siguientes sentencias SQL devuelve el número de nombres (sólo Nombre, sin incluir apellidos) diferentes que hay en la tabla?",
     "options": [
       "a) SELECT COUNT(DISTINCT(Nombre)) FROM Clientes",
       "b) SELECT SUM(DISTINCT(Nombre)) FROM Clientes",
@@ -27993,7 +27993,7 @@
     "id": "b3_3_q74",
     "topicId": "b2_t5",
     "block": "Bloque II",
-    "question": "(GSI 2015) Cuando en la transacción se tiene un nivel de aislamiento de lectura repetible, puede producirse el siguiente tipo de violación:",
+    "question": "Cuando en la transacción se tiene un nivel de aislamiento de lectura repetible, puede producirse el siguiente tipo de violación:",
     "options": [
       "a) Con el aislamiento de lectura repetible no se pueden producir violaciones.",
       "b) Lectura sucia y lectura fantasma.",
@@ -28008,7 +28008,7 @@
     "id": "b3_3_q75",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 2015 PI) En SQL-92, ¿cuál de las siguientes opciones representa la secuencia de parámetros en el orden correcto en que deberían aparecer en una sentencia?",
+    "question": "En SQL-92, ¿cuál de las siguientes opciones representa la secuencia de parámetros en el orden correcto en que deberían aparecer en una sentencia?",
     "options": [
       "a) SELECT - FROM - WHERE - GROUP BY - HAVING - ORDER BY",
       "b) SELECT - FROM - WHERE - ORDER BY - GROUP BY - HAVING",
@@ -28023,7 +28023,7 @@
     "id": "b3_3_q76",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 2010 PI) La sentencia TRUNCATE del lenguaje SQL pertenece al:",
+    "question": "La sentencia TRUNCATE del lenguaje SQL pertenece al:",
     "options": [
       "a) DML (Data Management Language).",
       "b) DCL (Data Control Language).",
@@ -28038,7 +28038,7 @@
     "id": "b3_3_q77",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 2010) En el lenguaje SQL, las cláusulas para, respectivamente, consultar datos, introducirlos, modificarlos y borrarlos, son:",
+    "question": "En el lenguaje SQL, las cláusulas para, respectivamente, consultar datos, introducirlos, modificarlos y borrarlos, son:",
     "options": [
       "a) SELECT, INSERT, UPDATE, ERASE.",
       "b) SELECT, INSERT, UPDATE, DELETE.",
@@ -29898,7 +29898,7 @@
     "id": "b3_4_q1",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI PI 14) Indique cuál de los siguientes es un lenguaje orientado a objetos puro:",
+    "question": "Indique cuál de los siguientes es un lenguaje orientado a objetos puro:",
     "options": [
       "a) Smalltalk.",
       "b) C.",
@@ -29913,7 +29913,7 @@
     "id": "b3_4_q2",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI PI 14) Cuando se habla de cohesión en los módulos de un determinado programa, señale su definición y cuál es el valor deseado:",
+    "question": "Cuando se habla de cohesión en los módulos de un determinado programa, señale su definición y cuál es el valor deseado:",
     "options": [
       "a) Grado de interdependencia entre los distintos módulos de un programa. Debe ser bajo.",
       "b) Relación funcional entre los distintos elementos que componen un módulo. Debe ser alto.",
@@ -29928,7 +29928,7 @@
     "id": "b3_4_q3",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI PI 14) En el contexto de la notación UML 2.4.1, indique cuál de los siguientes diagramas NO se incluye en este lenguaje de modelado:",
+    "question": "En el contexto de la notación UML 2.4.1, indique cuál de los siguientes diagramas NO se incluye en este lenguaje de modelado:",
     "options": [
       "a) Diagrama de actuación.",
       "b) Diagrama de colaboración.",
@@ -29943,7 +29943,7 @@
     "id": "b3_4_q4",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI PI 14) ¿Qué patrón de diseño permite que clases con interfaces incompatibles se comuniquen?",
+    "question": "¿Qué patrón de diseño permite que clases con interfaces incompatibles se comuniquen?",
     "options": [
       "a) Facade.",
       "b) Interface.",
@@ -29958,7 +29958,7 @@
     "id": "b3_4_q5",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI PI 14) Cuál de los siguientes es un patrón de diseño que representa y externaliza el estado interno de un objeto sin violar la encapsulación, de forma que éste puede volver a dicho estado más tarde:",
+    "question": "Cuál de los siguientes es un patrón de diseño que representa y externaliza el estado interno de un objeto sin violar la encapsulación, de forma que éste puede volver a dicho estado más tarde:",
     "options": [
       "a) Observer.",
       "b) State.",
@@ -29973,7 +29973,7 @@
     "id": "b3_4_q6",
     "topicId": "b3_t2",
     "block": "Bloque III",
-    "question": "(TAI PI 14) Indique en cuál de los siguientes lenguajes de programación es posible hacer que una clase herede de varias superclases:",
+    "question": "Indique en cuál de los siguientes lenguajes de programación es posible hacer que una clase herede de varias superclases:",
     "options": [
       "a) Java.",
       "b) Visual Basic .NET.",
@@ -29988,7 +29988,7 @@
     "id": "b3_4_q7",
     "topicId": "b3_t2",
     "block": "Bloque III",
-    "question": "(TAI PI 14) Indique la afirmación correcta respecto al modificador native de Java:",
+    "question": "Indique la afirmación correcta respecto al modificador native de Java:",
     "options": [
       "a) Se emplea en clases y métodos.",
       "b) Se puede aplicar a clases, métodos y variables.",
@@ -30003,7 +30003,7 @@
     "id": "b3_4_q8",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI PI 09) En programación orientada a objetos, la capacidad que tienen los objetos de una clase de responder al mismo mensaje de distinta manera en función de los parámetros durante su invocación, se denomina:",
+    "question": "En programación orientada a objetos, la capacidad que tienen los objetos de una clase de responder al mismo mensaje de distinta manera en función de los parámetros durante su invocación, se denomina:",
     "options": [
       "a) Polimorfismo.",
       "b) Encapsulación.",
@@ -30018,7 +30018,7 @@
     "id": "b3_4_q9",
     "topicId": "b3_t5",
     "block": "Bloque III",
-    "question": "(TAI PI 09) El ensamblado es la unidad de Implementación en .NET. ¿Cuál de los siguientes elementos no forma parte de un ensamblado?",
+    "question": "El ensamblado es la unidad de Implementación en .NET. ¿Cuál de los siguientes elementos no forma parte de un ensamblado?",
     "options": [
       "a) Los metadatos.",
       "b) CLS (Common Language Specification).",
@@ -30033,7 +30033,7 @@
     "id": "b3_4_q10",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI PI 09) ¿Cuál de los siguientes no es un diagrama UML (Lenguaje Unificado de Modelado)?",
+    "question": "¿Cuál de los siguientes no es un diagrama UML (Lenguaje Unificado de Modelado)?",
     "options": [
       "a) Diagrama de despliegue.",
       "b) Diagrama de casos de uso.",
@@ -30048,7 +30048,7 @@
     "id": "b3_4_q11",
     "topicId": "b3_t2",
     "block": "Bloque III",
-    "question": "(TAI PI 09) Un inconveniente del paradigma de orientación a objetos es:",
+    "question": "Un inconveniente del paradigma de orientación a objetos es:",
     "options": [
       "a) Facilitar la extensibilidad de las aplicaciones.",
       "b) Encapsulación y modularidad.",
@@ -30063,7 +30063,7 @@
     "id": "b3_4_q12",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI PI 08) ¿Cuál de los siguientes módulos tiene un grado más alto de cohesión?",
+    "question": "¿Cuál de los siguientes módulos tiene un grado más alto de cohesión?",
     "options": [
       "a) Un módulo que sólo hace una cosa.",
       "b) Un módulo que hace cosas que ocurren una detrás de otra.",
@@ -30078,7 +30078,7 @@
     "id": "b3_4_q13",
     "topicId": "b3_t2",
     "block": "Bloque III",
-    "question": "(TAI PI 08) Hablando de lenguajes de programación, una de las más interesantes capacidades de ciertos lenguajes es poder realizar llamadas recursivas. Esto consiste en que:",
+    "question": "Hablando de lenguajes de programación, una de las más interesantes capacidades de ciertos lenguajes es poder realizar llamadas recursivas. Esto consiste en que:",
     "options": [
       "a) Si una entidad es lo bastante importante en el mundo real modelado como para requerir una representación explícita en una base de datos, tal entidad deberá ser definitivamente susceptible de identificación definida y sin ambigüedad.",
       "b) Un programa puede utilizar recursivamente distintos tipos de variables, es decir, siempre que sea necesario.",
@@ -30093,7 +30093,7 @@
     "id": "b3_4_q14",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI PI 08) ¿Cuál de los siguientes lenguajes admite directamente herencia múltiple?",
+    "question": "¿Cuál de los siguientes lenguajes admite directamente herencia múltiple?",
     "options": [
       "a) Java.",
       "b) C++.",
@@ -30108,7 +30108,7 @@
     "id": "b3_4_q15",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI PI 08) En la programación orientada a objetos, se utiliza el concepto del polimorfismo, que consiste en:",
+    "question": "En la programación orientada a objetos, se utiliza el concepto del polimorfismo, que consiste en:",
     "options": [
       "a) Una misma llamada puede suponer la ejecución de dos funciones distintas en tiempo de ejecución, según la clase del objeto.",
       "b) Pasar mensajes a un objeto a través de sus atributos públicos.",
@@ -30123,7 +30123,7 @@
     "id": "b3_4_q16",
     "topicId": "b3_t2",
     "block": "Bloque III",
-    "question": "(TAI PI 08) ¿Cuál de las siguientes declaraciones en Java de la clase miClase es correcta, siendo miInterfaz una interfaz?",
+    "question": "¿Cuál de las siguientes declaraciones en Java de la clase miClase es correcta, siendo miInterfaz una interfaz?",
     "options": [
       "a) public interface miInterfaz implements miClase.",
       "b) public class miClase implements miInterfaz.",
@@ -30138,7 +30138,7 @@
     "id": "b3_4_q17",
     "topicId": "b3_t5",
     "block": "Bloque III",
-    "question": "(TAI PI 08) Los lenguajes del .NET Framework compilan a:",
+    "question": "Los lenguajes del .NET Framework compilan a:",
     "options": [
       "a) MCIL.",
       "b) ByteCode.",
@@ -30153,7 +30153,7 @@
     "id": "b3_4_q18",
     "topicId": "b3_t2",
     "block": "Bloque III",
-    "question": "(TAI PI 08) ¿Cuál de los siguientes operadores no se puede sobrecargar en C++?",
+    "question": "¿Cuál de los siguientes operadores no se puede sobrecargar en C++?",
     "options": [
       "a) *.",
       "b) Sizeof.",
@@ -30168,7 +30168,7 @@
     "id": "b3_4_q19",
     "topicId": "b3_t2",
     "block": "Bloque III",
-    "question": "(TAI PI 08) Dentro de la arquitectura Java, una especificación en la que se describe una tecnología, sus partes, las relaciones entre las mismas y los roles de las personas que usarán dicha tecnología es:",
+    "question": "Dentro de la arquitectura Java, una especificación en la que se describe una tecnología, sus partes, las relaciones entre las mismas y los roles de las personas que usarán dicha tecnología es:",
     "options": [
       "a) JSR o Java Specification Request.",
       "b) Un JavaBean.",
@@ -30183,7 +30183,7 @@
     "id": "b3_4_q20",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI L 08) ¿Cuál es el significado el término acoplamiento cuando se habla de los módulos de un determinado programa? ¿Cuál es el valor deseado de dicho acoplamiento?",
+    "question": "¿Cuál es el significado el término acoplamiento cuando se habla de los módulos de un determinado programa? ¿Cuál es el valor deseado de dicho acoplamiento?",
     "options": [
       "a) Relación funcional entre las distintas sentencias que componen un módulo. Debe ser bajo.",
       "b) Grado de interdependencia entre los distintos módulos de un programa. Debe ser bajo.",
@@ -30198,7 +30198,7 @@
     "id": "b3_4_q21",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI L 08) En el Lenguaje de Modelado Unificado (UML), según Métrica 3, en los diagramas de clase:",
+    "question": "En el Lenguaje de Modelado Unificado (UML), según Métrica 3, en los diagramas de clase:",
     "options": [
       "a) Las relaciones de composición se representan mediante un rombo hueco.",
       "b) Las relaciones de dependencia se representan mediante un rombo hueco.",
@@ -30213,7 +30213,7 @@
     "id": "b3_4_q22",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI L 08) En Programación Orientada a Objetos, se define clase como:",
+    "question": "En Programación Orientada a Objetos, se define clase como:",
     "options": [
       "a) Entidad provista de un conjunto de propiedades o atributos.",
       "b) Algoritmo asociado a un objeto.",
@@ -30228,7 +30228,7 @@
     "id": "b3_4_q23",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI L 08) En el diseño y programación Orientada a Objetos, ¿qué afirmación es correcta?",
+    "question": "En el diseño y programación Orientada a Objetos, ¿qué afirmación es correcta?",
     "options": [
       "a) Cuando una clase hereda de otra, todos los elementos privados de la clase base no son accesibles a la clase derivada.",
       "b) Cuando una clase hereda de otra, todos los elementos privados de la clase base sí son accesibles a la clase derivada.",
@@ -30243,7 +30243,7 @@
     "id": "b3_4_q24",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI L 08) ¿En qué consiste la herencia en programación orientada a objetos?",
+    "question": "¿En qué consiste la herencia en programación orientada a objetos?",
     "options": [
       "a) El tiempo en que un objeto permanece activo en memoria.",
       "b) En el mecanismo por el cual una clase adquiere las propiedades de una clase superior.",
@@ -30258,7 +30258,7 @@
     "id": "b3_4_q25",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI L 08) Se denomina polimorfismo a:",
+    "question": "Se denomina polimorfismo a:",
     "options": [
       "a) Presentar información oculta.",
       "b) Relaciones entre objetos.",
@@ -30273,7 +30273,7 @@
     "id": "b3_4_q26",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI L 08) El Proceso Unificado de Desarrollo del software:",
+    "question": "El Proceso Unificado de Desarrollo del software:",
     "options": [
       "a) No tiene en cuenta los riesgos.",
       "b) Es iterativo e incremental.",
@@ -30288,7 +30288,7 @@
     "id": "b3_4_q27",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI L 08) Respecto de la herencia en la programación orientada a objetos, ¿cuál de las siguientes afirmaciones es incorrecta?",
+    "question": "Respecto de la herencia en la programación orientada a objetos, ¿cuál de las siguientes afirmaciones es incorrecta?",
     "options": [
       "a) Tanto C++ como Java permiten la herencia múltiple.",
       "b) Por medio de la herencia unos objetos obtienen las características de otros ya existentes.",
@@ -30303,22 +30303,22 @@
     "id": "b3_4_q28",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI L 08) En C++, si en una clase declaramos una función, que no es miembro de ella, como friend (amiga), ¿qué conseguimos?",
+    "question": "En C++, si en una clase declaramos una función, que no es miembro de ella, como friend (amiga), ¿qué conseguimos?",
     "options": [
       "a) Que esa función acceda a la parte privada de la clase donde se declara.",
       "b) La sobrecarga de esa función.",
       "c) Es una manera de conseguir el polimorfismo de funciones.",
       "d) Que esa función acceda a la parte pública de la clase donde se declara."
     ],
-    "correctAnswer": 1,
-    "explanation": "Que esa función acceda a la parte privada de la clase donde se declara.",
+    "correctAnswer": 0,
+    "explanation": "friend concede acceso a miembros privados de la clase, no solo públicos.",
     "source": "Examen Test B3_4"
   },
   {
     "id": "b3_4_q29",
     "topicId": "b3_t2",
     "block": "Bloque III",
-    "question": "(TAI L 08) ¿Cuál de entre las siguientes no es una característica de Java?",
+    "question": "¿Cuál de entre las siguientes no es una característica de Java?",
     "options": [
       "a) Independencia de la plataforma.",
       "b) Orientación a objetos.",
@@ -30333,7 +30333,7 @@
     "id": "b3_4_q30",
     "topicId": "b3_t2",
     "block": "Bloque III",
-    "question": "(TAI L 08) En java, si queremos que el valor de una variable no pueda cambiar en tiempo de ejecución, utilizaremos la palabra reservada.",
+    "question": "En java, si queremos que el valor de una variable no pueda cambiar en tiempo de ejecución, utilizaremos la palabra reservada.",
     "options": [
       "a) static.",
       "b) protected.",
@@ -30348,7 +30348,7 @@
     "id": "b3_4_q31",
     "topicId": "b3_t5",
     "block": "Bloque III",
-    "question": "(TAI L 08) En un entorno .NET, ¿qué función realiza la instrucción i += 1?",
+    "question": "En un entorno .NET, ¿qué función realiza la instrucción i += 1?",
     "options": [
       "a) Incrementa en 1 la variable i, solo cuando el valor de i es 1.",
       "b) Suma 1 al contenido de la variable i.",
@@ -30363,7 +30363,7 @@
     "id": "b3_4_q32",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI L 07) En los diagramas de clase en UML, se representan mediante un rombo hueco, las relaciones:",
+    "question": "En los diagramas de clase en UML, se representan mediante un rombo hueco, las relaciones:",
     "options": [
       "a) Agregación.",
       "b) De dependencia.",
@@ -30378,7 +30378,7 @@
     "id": "b3_4_q33",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI L 07) En programación orientada a objetos, la posibilidad de tener dos o más funciones o métodos con el mismo nombre pero funcionalidad diferente, se denomina:",
+    "question": "En programación orientada a objetos, la posibilidad de tener dos o más funciones o métodos con el mismo nombre pero funcionalidad diferente, se denomina:",
     "options": [
       "a) Sobrecarga.",
       "b) Refactorización.",
@@ -30393,7 +30393,7 @@
     "id": "b3_4_q34",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI L 07) Todas las clases en JAVA:",
+    "question": "Todas las clases en JAVA:",
     "options": [
       "a) Implementan el interfaz “Interface”.",
       "b) Heredan de la clase “Object”.",
@@ -30408,7 +30408,7 @@
     "id": "b3_4_q35",
     "topicId": "b3_t2",
     "block": "Bloque III",
-    "question": "(TAI L 07) Java, como algunos otros lenguajes de programación, permite dinámicamente limpiar o eliminar los objetos no usados o referenciados. El mecanismo que realiza esta función en Java se denomina:",
+    "question": "Java, como algunos otros lenguajes de programación, permite dinámicamente limpiar o eliminar los objetos no usados o referenciados. El mecanismo que realiza esta función en Java se denomina:",
     "options": [
       "a) Debbuger aitor.",
       "b) Garbage collector.",
@@ -30423,7 +30423,7 @@
     "id": "b3_4_q36",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI L 06) En relación al paradigma de POO, la relación “un libro tiene capítulos” es del tipo:",
+    "question": "En relación al paradigma de POO, la relación “un libro tiene capítulos” es del tipo:",
     "options": [
       "a) Especialización.",
       "b) Herencia.",
@@ -30438,7 +30438,7 @@
     "id": "b3_4_q37",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI L 06) ¿Cómo se denomina a la representación de una estructura de datos abstracta junto con las operaciones que se pueden realizar con ella?",
+    "question": "¿Cómo se denomina a la representación de una estructura de datos abstracta junto con las operaciones que se pueden realizar con ella?",
     "options": [
       "a) Herencia.",
       "b) Objeto.",
@@ -30453,7 +30453,7 @@
     "id": "b3_4_q38",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI L 06) En JAVA, la cualidad de los lenguajes OO denominada herencia, se implementa mediante:",
+    "question": "En JAVA, la cualidad de los lenguajes OO denominada herencia, se implementa mediante:",
     "options": [
       "a) “extends” para herencia simple y “inherits” para herencia múltiple.",
       "b) “extends” para herencia simple e “implements” para herencia múltiple.",
@@ -30468,7 +30468,7 @@
     "id": "b3_4_q39",
     "topicId": "b3_t2",
     "block": "Bloque III",
-    "question": "(TAI L 05) ¿Qué código ejecuta una Máquina Virtual Java?",
+    "question": "¿Qué código ejecuta una Máquina Virtual Java?",
     "options": [
       "a) Código Máquina.",
       "b) Bytecode.",
@@ -30483,7 +30483,7 @@
     "id": "b3_4_q40",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI L 05) En POO ¿qué son las clases abstractas?:",
+    "question": "En POO ¿qué son las clases abstractas?:",
     "options": [
       "a) Aquellas que se dividen en subclases.",
       "b) Aquellas que están predefinidas.",
@@ -30498,7 +30498,7 @@
     "id": "b3_4_q41",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI L 05) Un objeto:",
+    "question": "Un objeto:",
     "options": [
       "a) Es el elemento básico de ejecución en programación orientada a objetos y estructurada.",
       "b) Es una librería de métodos que se pueden realizar con un tipo de información.",
@@ -30513,7 +30513,7 @@
     "id": "b3_4_q42",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(CSIC 12) Un interfaz java:",
+    "question": "Un interfaz java:",
     "options": [
       "a) Puede heredar de una clase.",
       "b) Obligatoriamente tiene un nombre que empiece por la letra “I” y termine en “able” o“ible”.",
@@ -30528,7 +30528,7 @@
     "id": "b3_4_q43",
     "topicId": "b3_t2",
     "block": "Bloque III",
-    "question": "(CSIC 12) En Java, los métodos finales (“final”):",
+    "question": "En Java, los métodos finales (“final”):",
     "options": [
       "a) No pueden sobrecargarse.",
       "b) No pueden sobrescribirse.",
@@ -30543,7 +30543,7 @@
     "id": "b3_4_q44",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(UPM 11) Referente a POO, suponiendo que se tiene la clase abstracta ObjetoGrafico con los siguientes métodos abstractos: dibujar(), dibujar(int escala), dibujar(int escala, int rotación), y sabiendo que también se tienen las clases Cuadrado y Circulo que heredan de ObjetoGrafico. ¿Como se denomina la posibilidad de enviar el mensaje dibujar de diferentes formas a un objeto de la clase Cuadrado?",
+    "question": "Referente a POO, suponiendo que se tiene la clase abstracta ObjetoGrafico con los siguientes métodos abstractos: dibujar(), dibujar(int escala), dibujar(int escala, int rotación), y sabiendo que también se tienen las clases Cuadrado y Circulo que heredan de ObjetoGrafico. ¿Como se denomina la posibilidad de enviar el mensaje dibujar de diferentes formas a un objeto de la clase Cuadrado?",
     "options": [
       "a) Sobrecarga de operadores.",
       "b) Polimorfismo.",
@@ -30558,7 +30558,7 @@
     "id": "b3_4_q45",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(CAN 11) En el paradigma de la Programación Orientada a Objetos (POO), ¿Cómo se llama la propiedad por la cual una clase contiene diferentes versiones del mismo método pero con diferentes signaturas de parámetros?",
+    "question": "En el paradigma de la Programación Orientada a Objetos (POO), ¿Cómo se llama la propiedad por la cual una clase contiene diferentes versiones del mismo método pero con diferentes signaturas de parámetros?",
     "options": [
       "a) Redefinición.",
       "b) Polimorfismo.",
@@ -30573,7 +30573,7 @@
     "id": "b3_4_q46",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(CAN 11) ¿Cuál de las siguientes no es una característica fundamental contemplada por la programación orientada a objetos?",
+    "question": "¿Cuál de las siguientes no es una característica fundamental contemplada por la programación orientada a objetos?",
     "options": [
       "a) Cuantificación.",
       "b) Polimorfismo.",
@@ -30588,7 +30588,7 @@
     "id": "b3_4_q47",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(CAN 11) Con respecto a la Herencia en la programación orientada a objetos. Indicar ¿Cuál de las siguientes afirmaciones es cierta?",
+    "question": "Con respecto a la Herencia en la programación orientada a objetos. Indicar ¿Cuál de las siguientes afirmaciones es cierta?",
     "options": [
       "a) Una subclase siempre tiene acceso a todos los métodos de la superclase independientemente de los ámbitos de visibilidad que el lenguaje pueda tener definidos.",
       "b) Todos los lenguajes permiten la herencia cíclica o circular.",
@@ -30603,7 +30603,7 @@
     "id": "b3_4_q48",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(UNED 10) En lenguaje Java, herencia múltiple se refiere a:",
+    "question": "En lenguaje Java, herencia múltiple se refiere a:",
     "options": [
       "a) la capacidad de heredar métodos y propiedades de una o varias superclases.",
       "b) La capacidad de heredar métodos y propiedades de una superclase.",
@@ -30618,7 +30618,7 @@
     "id": "b3_4_q49",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(UNED 10) Si en una clase definimos una variable con la cláusula protected:",
+    "question": "Si en una clase definimos una variable con la cláusula protected:",
     "options": [
       "a) La variable sólo será visible por objetos de la misma clase.",
       "b) La variable será visible por objetos de la misma clase o subclases derivadas.",
@@ -30633,7 +30633,7 @@
     "id": "b3_4_q50",
     "topicId": "b3_t2",
     "block": "Bloque III",
-    "question": "(UAH 10) En lenguajes orientados a objetos, la sobrecarga de operadores, implica:",
+    "question": "En lenguajes orientados a objetos, la sobrecarga de operadores, implica:",
     "options": [
       "a) La redefinición de la funcionalidad del operador para trabajar con objetos.",
       "b) El tratamiento del operador para garantizar la ejecución del programa.",
@@ -30648,7 +30648,7 @@
     "id": "b3_4_q51",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(UAH 10) En un lenguaje orientado a objetos, la herencia, permite:",
+    "question": "En un lenguaje orientado a objetos, la herencia, permite:",
     "options": [
       "a) El paso de valores de variable a una clase.",
       "b) El paso de propiedades de una clase a una subclase.",
@@ -30663,7 +30663,7 @@
     "id": "b3_4_q52",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(UAH 10) El atributo private definido para una clase implica que:",
+    "question": "El atributo private definido para una clase implica que:",
     "options": [
       "a) Las variables pueden ser accedidas desde dentro de la clase, pero no los métodos.",
       "b) Los métodos pueden ser accedidos desde dentro de la clase, pero no las variables.",
@@ -30678,7 +30678,7 @@
     "id": "b3_4_q53",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(UAH 10) En programación orientada a objetos, un constructor:",
+    "question": "En programación orientada a objetos, un constructor:",
     "options": [
       "a) Es un tipo específico de método que siempre tiene el mismo nombre que la clase.",
       "b) Es un tipo específico de variable en el que se retorna el valor de ejecución de una función.",
@@ -30693,7 +30693,7 @@
     "id": "b3_4_q54",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(UAH 10) En programación orientada a objetos, la agrupación lógica de objetos de la misma estructura y el mismo comportamiento se denomina:",
+    "question": "En programación orientada a objetos, la agrupación lógica de objetos de la misma estructura y el mismo comportamiento se denomina:",
     "options": [
       "a) Método.",
       "b) Array.",
@@ -30708,7 +30708,7 @@
     "id": "b3_4_q55",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(UAH 10) En java, las palabras reservadas this y super, permiten:",
+    "question": "En java, las palabras reservadas this y super, permiten:",
     "options": [
       "a) El acceso de un objeto a una referencia de sí mismo y de una clase heredada.",
       "b) El acceso de un objeto a una referencia de sí mismo y de una clase padre.",
@@ -30723,7 +30723,7 @@
     "id": "b3_4_q56",
     "topicId": "b3_t2",
     "block": "Bloque III",
-    "question": "(UAH 10) La palabra clave new en Java permite:",
+    "question": "La palabra clave new en Java permite:",
     "options": [
       "a) Indicar un salto de línea al compilador.",
       "b) Reservar espacio para un número determinado de elementos.",
@@ -30738,7 +30738,7 @@
     "id": "b3_4_q57",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(JCM 10) En Java, ¿Cuál es la clase raíz de la jerarquía de clases y de la cual el resto de clases heredan?",
+    "question": "En Java, ¿Cuál es la clase raíz de la jerarquía de clases y de la cual el resto de clases heredan?",
     "options": [
       "a) Class.",
       "b) Extends.",
@@ -30753,7 +30753,7 @@
     "id": "b3_4_q58",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(JCM 10) En Métrica V3, la técnica “Diagrama de Clases”:",
+    "question": "En Métrica V3, la técnica “Diagrama de Clases”:",
     "options": [
       "a) No permite usar paquetes para dividir el modelo de clases.",
       "b) Incluye Interfaces como elementos básicos del diagrama.",
@@ -30768,7 +30768,7 @@
     "id": "b3_4_q59",
     "topicId": "b3_t5",
     "block": "Bloque III",
-    "question": "(JCM 10) En la plataforma .NET, la herramienta de desarrollo compila el código fuente de cualquiera de los lenguajes soportados por .NET en un código intermedio. ¿Cómo se denomina ese código?",
+    "question": "En la plataforma .NET, la herramienta de desarrollo compila el código fuente de cualquiera de los lenguajes soportados por .NET en un código intermedio. ¿Cómo se denomina ese código?",
     "options": [
       "a) MSIL.",
       "b) IntermediateCode.",
@@ -30783,7 +30783,7 @@
     "id": "b3_4_q60",
     "topicId": "b3_t9",
     "block": "Bloque III",
-    "question": "(JCM 10) En programación orientada a objetos ¿Qué es un objeto mock?",
+    "question": "En programación orientada a objetos ¿Qué es un objeto mock?",
     "options": [
       "a) No existen los objetos mock.",
       "b) Un objeto que no funciona correctamente.",
@@ -30798,7 +30798,7 @@
     "id": "b3_4_q61",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(JCM 10) ¿Cómo se denomina la propiedad por la cual un mismo mensaje puede originar conductas completamente diferentes al ser recibido por diferentes objetos?",
+    "question": "¿Cómo se denomina la propiedad por la cual un mismo mensaje puede originar conductas completamente diferentes al ser recibido por diferentes objetos?",
     "options": [
       "a) Reutilización.",
       "b) Sobrecarga.",
@@ -30813,7 +30813,7 @@
     "id": "b3_4_q62",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(AM 10) En Orientación a Objetos, ¿qué es cierto acerca de la herencia múltiple?:",
+    "question": "En Orientación a Objetos, ¿qué es cierto acerca de la herencia múltiple?:",
     "options": [
       "a) Consiste en que una superclase puede tener varias subclases.",
       "b) Las respuestas a y b son falsas.",
@@ -30828,7 +30828,7 @@
     "id": "b3_4_q63",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(XUNTA 09) Cuál es la expresión utilizada en Java para indicar que una clase hereda de otra:",
+    "question": "Cuál es la expresión utilizada en Java para indicar que una clase hereda de otra:",
     "options": [
       "a) : (dos puntos).",
       "b) Subclass.",
@@ -30843,7 +30843,7 @@
     "id": "b3_4_q64",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(XUNTA 09) Con qué nivel de acceso debe declararse un método de una clase Java para que sea accesible directamente solo desde la clase en que se define, sus subclases y las clases que se encuentran dentro de su mismo paquete.",
+    "question": "Con qué nivel de acceso debe declararse un método de una clase Java para que sea accesible directamente solo desde la clase en que se define, sus subclases y las clases que se encuentran dentro de su mismo paquete.",
     "options": [
       "a) Public.",
       "b) Protected.",
@@ -30858,7 +30858,7 @@
     "id": "b3_4_q65",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(XUNTA 09) Indique la respuesta CORRECTA. El destructor de la clase PILA en C++ se declara:",
+    "question": "Indique la respuesta CORRECTA. El destructor de la clase PILA en C++ se declara:",
     "options": [
       "a) ~PILA(*PILAp).",
       "b) ~PILA ().",
@@ -30873,7 +30873,7 @@
     "id": "b3_4_q66",
     "topicId": "b3_t2",
     "block": "Bloque III",
-    "question": "(GSI PI 13) Señale la respuesta correcta. En la programación orientada a objetos en Java, si una clase hereda de otra clase un método abstracto:",
+    "question": "Señale la respuesta correcta. En la programación orientada a objetos en Java, si una clase hereda de otra clase un método abstracto:",
     "options": [
       "a) Puede usar el método de la clase de la que ha heredado siempre que esté declarado como public.",
       "b) Tiene que implementar ese método, si no es así, la clase que hereda deberá ser definida abstracta.",
@@ -30888,7 +30888,7 @@
     "id": "b3_4_q67",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(GSI L 13) ¿Cuál de los siguientes es un Sistema Gestor de Bases de Datos Orientado a Objetos?",
+    "question": "¿Cuál de los siguientes es un Sistema Gestor de Bases de Datos Orientado a Objetos?",
     "options": [
       "a) Versant.",
       "b) MySQL.",
@@ -30903,7 +30903,7 @@
     "id": "b3_4_q68",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(GSI L 13) ¿Cuál de los siguientes NO es un concepto clave asociado con casos de uso según la definición de UML 2.4.1?",
+    "question": "¿Cuál de los siguientes NO es un concepto clave asociado con casos de uso según la definición de UML 2.4.1?",
     "options": [
       "a) Scenario.",
       "b) Subject.",
@@ -30918,7 +30918,7 @@
     "id": "b3_4_q69",
     "topicId": "b3_t2",
     "block": "Bloque III",
-    "question": "(GSI PI 11) Señale cuál de los siguientes lenguajes de programación NO es orientado a objetos:",
+    "question": "Señale cuál de los siguientes lenguajes de programación NO es orientado a objetos:",
     "options": [
       "a) Eiffel.",
       "b) VB.NET.",
@@ -30933,7 +30933,7 @@
     "id": "b3_4_q70",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(GSI PI 11) En UML 2.0 hay 13 tipos diferentes de diagramas. Estos se pueden dividir en: Diagramas de estructura y de Comportamiento. ¿Cuál de los siguientes es un diagrama de comportamiento?",
+    "question": "En UML 2.0 hay 13 tipos diferentes de diagramas. Estos se pueden dividir en: Diagramas de estructura y de Comportamiento. ¿Cuál de los siguientes es un diagrama de comportamiento?",
     "options": [
       "a) Diagrama de paquetes.",
       "b) Diagrama de clases.",
@@ -30948,7 +30948,7 @@
     "id": "b3_4_q71",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(GSI PI 11) Son diagramas se representan dos tipos de elementos: nodos y conexiones, así como la distribución de componentes del sistema de información con respecto a la partición física del sistema. ¿De qué tipo de diagrama estamos hablando, según Métrica V3?",
+    "question": "Son diagramas se representan dos tipos de elementos: nodos y conexiones, así como la distribución de componentes del sistema de información con respecto a la partición física del sistema. ¿De qué tipo de diagrama estamos hablando, según Métrica V3?",
     "options": [
       "a) Diagrama de descomposición.",
       "b) Diagrama de paquetes.",
@@ -30963,7 +30963,7 @@
     "id": "b3_4_q72",
     "topicId": "b3_t2",
     "block": "Bloque III",
-    "question": "(GSI PI 11) ¿Cómo se denomina a la conversión implícita de cualquier tipo de valor al tipo objeto en el lenguaje C#?",
+    "question": "¿Cómo se denomina a la conversión implícita de cualquier tipo de valor al tipo objeto en el lenguaje C#?",
     "options": [
       "a) Boxing.",
       "b) Down-casting.",
@@ -30978,7 +30978,7 @@
     "id": "b3_4_q73",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI PI 10 T) Un tipo abstracto de datos (TAD) representa una abstracción donde:",
+    "question": "Un tipo abstracto de datos (TAD) representa una abstracción donde:",
     "options": [
       "a) Se destacan los detalles de la especificación (el qué) y se ocultan los detalles de la implementación (el cómo).",
       "b) Se destacan los detalles de la especificación (el qué) y se destacan los detalles de la implementación (el cómo).",
@@ -30993,7 +30993,7 @@
     "id": "b3_4_q74",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI PI 10 T) En programación orientada a objetos, aquella clase que nunca será instanciada se denomina:",
+    "question": "En programación orientada a objetos, aquella clase que nunca será instanciada se denomina:",
     "options": [
       "a) Clase Abstracta.",
       "b) Clase Pública.",
@@ -31008,7 +31008,7 @@
     "id": "b3_4_q75",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI PI 10 T) Dentro de la programación orientada a objetos, la característica que permite a los valores de diferentes tipos de datos ser manejados usando una interfaz uniforme se denomina:",
+    "question": "Dentro de la programación orientada a objetos, la característica que permite a los valores de diferentes tipos de datos ser manejados usando una interfaz uniforme se denomina:",
     "options": [
       "a) Encapsulación.",
       "b) Herencia.",
@@ -31023,7 +31023,7 @@
     "id": "b3_4_q76",
     "topicId": "b3_t5",
     "block": "Bloque III",
-    "question": "(TAI PI 10 T) En el framework .NET, el encargado de proveer lo que se llama código administrado se denomina:",
+    "question": "En el framework .NET, el encargado de proveer lo que se llama código administrado se denomina:",
     "options": [
       "a) J2EE (Java 2 Platform, Enterprise Edition).",
       "b) BYTECODE.",
@@ -31038,7 +31038,7 @@
     "id": "b3_4_q77",
     "topicId": "b3_t1",
     "block": "Bloque III",
-    "question": "(TAI 11) ¿Qué es la taxonomía de Flynn?",
+    "question": "¿Qué es la taxonomía de Flynn?",
     "options": [
       "a) Una clasificación de patrones de diseño para objetos de software, centrados en su creación, relación e interacción.",
       "b) Una clasificación de los tipos de controladores (drivers) JDBC.",
@@ -31053,7 +31053,7 @@
     "id": "b3_4_q78",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI 19) Señale la respuesta INCORRECTA. El patrón de diseño “Composite”:",
+    "question": "Señale la respuesta INCORRECTA. El patrón de diseño “Composite”:",
     "options": [
       "a) Simplifica el tratamiento de los objetos creados que, al poseer de una interfaz común, se tratan todos de la misma manera.",
       "b) Se recomienda su uso cuando se quiere añadir responsabilidades a objetos concretos de manera dinámica y transparente y sin afectar a otros objetos.",
@@ -31068,7 +31068,7 @@
     "id": "b3_4_q79",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI 19) Señale la respuesta INCORRECTA respecto al Lenguaje de Modelado Unificado (UML):",
+    "question": "Señale la respuesta INCORRECTA respecto al Lenguaje de Modelado Unificado (UML):",
     "options": [
       "a) Es un lenguaje basado en diagramas para la especificación, visualización, construcción y documentación de cualquier sistema software.",
       "b) Es independiente de las metodologías de análisis y diseño y de los lenguajes de programación que se utilicen en la construcción del software.",
@@ -31083,7 +31083,7 @@
     "id": "b3_4_q80",
     "topicId": "b3_t3",
     "block": "Bloque III",
-    "question": "(TAI 19) Señale la respuesta INCORRECTA acerca de los tipos abstractos de datos (TAD):",
+    "question": "Señale la respuesta INCORRECTA acerca de los tipos abstractos de datos (TAD):",
     "options": [
       "a) Es una colección de propiedades y operaciones que se definen mediante una especificación que es independiente de cualquier representación.",
       "b) Nos permiten diseñar nuestros propios tipos para encapsular lógica algorítmica y proveer abstracción a las capas de software de más alto nivel.",
@@ -31098,7 +31098,7 @@
     "id": "b3_4_q81",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI 19) En diseño y programación orientada a objetos, una relación de generalización entre clases:",
+    "question": "En diseño y programación orientada a objetos, una relación de generalización entre clases:",
     "options": [
       "a) Implica que la subclase hereda las propiedades, el comportamiento y las relaciones de la superclase, a la vez que puede añadir sus propias propiedades, relaciones y comportamiento.",
       "b) Asume una subordinación conceptual del tipo “todo/parte”, o bien “tiene un”.",
@@ -31113,7 +31113,7 @@
     "id": "b3_4_q82",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI 19) ¿Cuál de los siguientes términos hace referencia a patrones generales de software para asignación de responsabilidades en el diseño orientado a objetos?",
+    "question": "¿Cuál de los siguientes términos hace referencia a patrones generales de software para asignación de responsabilidades en el diseño orientado a objetos?",
     "options": [
       "a) Fan-In & Fan-Out",
       "b) GRASP",
@@ -31128,7 +31128,7 @@
     "id": "b3_4_q83",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI 19) Según METRICA v3, la relación jerárquica entre un objeto que representa la totalidad de ese objeto y las partes que lo componen, es una relación entre clases de tipo:",
+    "question": "Según METRICA v3, la relación jerárquica entre un objeto que representa la totalidad de ese objeto y las partes que lo componen, es una relación entre clases de tipo:",
     "options": [
       "a) Composición.",
       "b) Asociación.",
@@ -31143,7 +31143,7 @@
     "id": "b3_4_q84",
     "topicId": "b3_t2",
     "block": "Bloque III",
-    "question": "(TAI 19) ¿Cómo se denomina a la conversión implícita de cualquier tipo de valor al tipo objeto en el lenguaje C#?",
+    "question": "¿Cómo se denomina a la conversión implícita de cualquier tipo de valor al tipo objeto en el lenguaje C#?",
     "options": [
       "a) Casting.",
       "b) Down-casting.",
@@ -31158,7 +31158,7 @@
     "id": "b3_4_q85",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI 19) Respecto a los patrones de diseño GoF (Gang of Four), indique cuál de las siguientes definiciones se corresponde con el patrón Decorator:",
+    "question": "Respecto a los patrones de diseño GoF (Gang of Four), indique cuál de las siguientes definiciones se corresponde con el patrón Decorator:",
     "options": [
       "a) Proporciona una interfaz unificada para un conjunto de interfaces de un subsistema.",
       "b) Proporciona un sustituto o representante de otro objeto para controlar el acceso a éste.",
@@ -31173,7 +31173,7 @@
     "id": "b3_4_q86",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI 18) El patrón de diseño que permite disponer de varios métodos y posibilita elegir cuál utilizar en tiempo de ejecución es:",
+    "question": "El patrón de diseño que permite disponer de varios métodos y posibilita elegir cuál utilizar en tiempo de ejecución es:",
     "options": [
       "a) Interpreter",
       "b) Strategy",
@@ -31188,7 +31188,7 @@
     "id": "b3_4_q87",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI 17) El patrón de diseño Fachada (Facade) es del tipo:",
+    "question": "El patrón de diseño Fachada (Facade) es del tipo:",
     "options": [
       "a) De prototipado.",
       "b) Creacional.",
@@ -31203,7 +31203,7 @@
     "id": "b3_4_q88",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI 17) Cuál de los siguientes NO es un patrón de diseño de comportamiento:",
+    "question": "Cuál de los siguientes NO es un patrón de diseño de comportamiento:",
     "options": [
       "a) Iterator.",
       "b) Mediator.",
@@ -31218,7 +31218,7 @@
     "id": "b3_4_q89",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI 16) El patrón de diseño cuyo propósito es convertir la interfaz de una clase en otra que esperan los clientes es:",
+    "question": "El patrón de diseño cuyo propósito es convertir la interfaz de una clase en otra que esperan los clientes es:",
     "options": [
       "a) Adapter",
       "b) Proxy",
@@ -31233,7 +31233,7 @@
     "id": "b3_4_q90",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI 16) Según la clasificación de la GoF (Gang of Four), ¿qué patrón de diseño se categoriza como estructural?",
+    "question": "Según la clasificación de la GoF (Gang of Four), ¿qué patrón de diseño se categoriza como estructural?",
     "options": [
       "a) Prototype",
       "b) Mediator",
@@ -31248,7 +31248,7 @@
     "id": "b3_4_q91",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI 16) Dentro de los mecanismos comunes en UML se encuentran los mecanismos de extensibilidad. Señale cuál de los siguientes NO es un mecanismo de extensión de UML:",
+    "question": "Dentro de los mecanismos comunes en UML se encuentran los mecanismos de extensibilidad. Señale cuál de los siguientes NO es un mecanismo de extensión de UML:",
     "options": [
       "a) Restricciones.",
       "b) Adornos.",
@@ -31263,7 +31263,7 @@
     "id": "b3_4_q92",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI 15) En Métrica v3, indique la tarea englobada dentro de la actividad DSI 4 \"Diseño de Clases\":",
+    "question": "En Métrica v3, indique la tarea englobada dentro de la actividad DSI 4 \"Diseño de Clases\":",
     "options": [
       "a) Diseño de Módulos del Sistema.",
       "b) Identificación de Clases Asociadas a un Caso de Uso.",
@@ -31278,7 +31278,7 @@
     "id": "b3_4_q93",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI 15) En los diagramas de clases de UML, ¿qué diferencia existe entre una relación de agregación y una relación de composición?",
+    "question": "En los diagramas de clases de UML, ¿qué diferencia existe entre una relación de agregación y una relación de composición?",
     "options": [
       "a) No existe ninguna diferencia: los términos se usan indistintamente para definir el mismo concepto en el que una clase está fuertemente ligada a otra clase.",
       "b) La agregación es un tipo de relación que indica que una clase es “parte de” otra clase. La composición es una forma de agregación donde la relación de propiedad entre las partes y el todo es más fuerte que en la agregación.",
@@ -31293,7 +31293,7 @@
     "id": "b3_4_q94",
     "topicId": "b3_t4",
     "block": "Bloque III",
-    "question": "(TAI 15) ¿Cuál de los siguientes patrones de diseño se utiliza para generar clases de las que se puede instanciar sólo un objeto?",
+    "question": "¿Cuál de los siguientes patrones de diseño se utiliza para generar clases de las que se puede instanciar sólo un objeto?",
     "options": [
       "a) Delegate.",
       "b) Unity.",
@@ -32035,8 +32035,8 @@
       "c) `equals()`",
       "d) `compareTo()`"
     ],
-    "correctAnswer": 3,
-    "explanation": "`equals()`",
+    "correctAnswer": 2,
+    "explanation": "equals() compara contenido; == compara referencias.",
     "source": "Examen Test B3_4"
   },
   {
@@ -32412,21 +32412,6 @@
     ],
     "correctAnswer": 1,
     "explanation": "`<<create>>` o `<<instantiate>>`",
-    "source": "Examen Test B3_4"
-  },
-  {
-    "id": "b3_4_q169",
-    "topicId": "b3_t4",
-    "block": "Bloque III",
-    "question": "¿Qué es una *clase abstracta*?",
-    "options": [
-      "a) Una clase que no tiene métodos.",
-      "b) Una clase que se instancia automáticamente.",
-      "c) Una clase que no puede ser instanciada y está diseñada para ser heredada.",
-      "d) Una clase que solo tiene métodos estáticos."
-    ],
-    "correctAnswer": 2,
-    "explanation": "Una clase que no puede ser instanciada y está diseñada para ser heredada.",
     "source": "Examen Test B3_4"
   },
   {
@@ -33520,7 +33505,7 @@
       "c) Internet Message Access Protocol.",
       "d) Internet Mail Access Protocol."
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 2,
     "explanation": "Internet Message Access Protocol.",
     "source": "Examen Test B3_7"
   },
@@ -34255,8 +34240,8 @@
       "c) Show-NetworkStatus",
       "d) Get-NetAdapter"
     ],
-    "correctAnswer": 0,
-    "explanation": "Propiedades adaptador red físico.",
+    "correctAnswer": 3,
+    "explanation": "Get-NetAdapter muestra LinkSpeed y MediaState de los adaptadores de red.",
     "source": "Examen Test B4_1"
   },
   {
@@ -34615,8 +34600,8 @@
       "c) netsh routing add static 192.168.2.0 255.255.255.0 192.168.1.1",
       "d) ip route add 192.168.2.0/24 via 192.168.1.1 permanent"
     ],
-    "correctAnswer": 1,
-    "explanation": "Ruta estática persistente.",
+    "correctAnswer": 0,
+    "explanation": "route add con mask y -p hace la ruta persistente. La notación /24 no es válida en route de Windows.",
     "source": "Examen Test B4_1"
   },
   {
@@ -36640,8 +36625,8 @@
       "c) Permiten crear nuevas bases de datos, añadiendo y eliminando elementos.",
       "d) El comando SELECT es un comando DML."
     ],
-    "correctAnswer": 1,
-    "explanation": "El comando TRUNCATE es DDL.",
+    "correctAnswer": 3,
+    "explanation": "SELECT es DML. TRUNCATE es DDL (define/borra estructura), no DML.",
     "source": "Examen Test B4_2"
   },
   {
@@ -37465,8 +37450,8 @@
       "c) RTO (Recovery Time Objective).",
       "d) RPO (Recovery Point Objective)."
     ],
-    "correctAnswer": 3,
-    "explanation": "Pérdida máxima de datos.",
+    "correctAnswer": 2,
+    "explanation": "RTO = tiempo máximo de inactividad tolerable tras un desastre. RPO = pérdida máxima de datos.",
     "source": "Examen Test B4_2"
   },
   {
@@ -39160,8 +39145,8 @@
       "c) Índice Bitmap.",
       "d) Índice Clustered."
     ],
-    "correctAnswer": 1,
-    "explanation": "Pocos valores únicos.",
+    "correctAnswer": 2,
+    "explanation": "Bitmap: indexado eficiente para columnas con pocos valores distintos.",
     "source": "Examen Test B4_2"
   },
   {
@@ -39445,8 +39430,8 @@
       "c) Una columna que permite valores duplicados.",
       "d) Una clave externa de otra tabla."
     ],
-    "correctAnswer": 0,
-    "explanation": "Identificador único fila.",
+    "correctAnswer": 1,
+    "explanation": "PK identifica cada fila de forma única y no admite nulos.",
     "source": "Examen Test B4_2"
   },
   {
@@ -41187,21 +41172,6 @@
     ],
     "correctAnswer": 3,
     "explanation": "El diagrama de casos de uso muestra qué funcionalidades ofrece el sistema a sus actores y cómo se relacionan.",
-    "source": "Examen TAI Oficial / EstudiaTAI"
-  },
-  {
-    "id": "estudiatai_b6f04de9",
-    "topicId": "b3_t4",
-    "block": "Bloque III",
-    "question": "¿Qué es un patrón de diseño?",
-    "options": [
-      "a) Un enfoque de programación que utiliza funciones para resolver problemas",
-      "b) Una solución reutilizable a un problema común en el diseño de software",
-      "c) Un lenguaje de consulta para bases de datos",
-      "d) Un sistema operativo"
-    ],
-    "correctAnswer": 1,
-    "explanation": "Un patrón de diseño es una solución probada y reutilizable para un problema recurrente de diseño de software.",
     "source": "Examen TAI Oficial / EstudiaTAI"
   },
   {
@@ -43617,21 +43587,6 @@
     ],
     "correctAnswer": 0,
     "explanation": "NTFS es el sistema de archivos de Windows, con journaling y permisos avanzados (ACL).",
-    "source": "Examen TAI Oficial / EstudiaTAI"
-  },
-  {
-    "id": "estudiatai_30032a40",
-    "topicId": "b2_t4",
-    "block": "Bloque II",
-    "question": "¿Qué es un driver o controlador?",
-    "options": [
-      "a) Un programa que traduce órdenes del sistema operativo para un dispositivo concreto",
-      "b) Un usuario administrador",
-      "c) Un algoritmo de cifrado simétrico",
-      "d) Una partición de arranque"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Un driver es el programa que permite al sistema operativo usar un dispositivo concreto.",
     "source": "Examen TAI Oficial / EstudiaTAI"
   },
   {
@@ -49902,21 +49857,6 @@
     ],
     "correctAnswer": 0,
     "explanation": "DoS/DDoS afectan a la disponibilidad.",
-    "source": "Tema 29"
-  },
-  {
-    "id": "b4_t5_n35",
-    "topicId": "b4_t5",
-    "block": "Bloque IV",
-    "question": "¿Qué es el phishing?",
-    "options": [
-      "a) Engaño para obtener credenciales o datos mediante mensajes falsos",
-      "b) Un cifrado simétrico",
-      "c) Una copia de seguridad",
-      "d) Un protocolo de red"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Phishing: suplantación con engaño.",
     "source": "Tema 29"
   },
   {
@@ -70983,15 +70923,15 @@
     "id": "b4_t2_n174",
     "topicId": "b4_t2",
     "block": "Bloque IV",
-    "question": "¿Con qué rasgo se identifica específicamente «RAID 0» dentro de «RAID con cuatro discos»?",
+    "question": "Cuatro discos de 2 TB en RAID 0. ¿Cuál es la capacidad útil?",
     "options": [
       "a) 4 TB",
-      "b) Otra función",
+      "b) 6 TB",
       "c) 8 TB",
-      "d) Un espejo"
+      "d) 2 TB"
     ],
     "correctAnswer": 2,
-    "explanation": "La respuesta correcta es «8 TB».",
+    "explanation": "RAID 0 reparte datos sin redundancia: capacidad útil = N × D = 4 × 2 TB = 8 TB. Si falla un disco se pierden todos los datos.",
     "source": "Banco 1.520 preguntas (Drive)"
   },
   {
@@ -78625,8 +78565,8 @@
       "c) 20 del mes",
       "d) 22 del mes"
     ],
-    "correctAnswer": 2,
-    "explanation": "La respuesta correcta es «20 del mes».",
+    "correctAnswer": 3,
+    "explanation": "Un escrito presentado en día inhábil se tiene por presentado el primer día hábil siguiente. Día 20 inhábil, 21 inhábil, 22 hábil: presentación efectiva el 22 del mes.",
     "source": "Banco 1.520 preguntas (Drive)"
   },
   {
@@ -79326,12 +79266,12 @@
     "question": "¿Con qué rasgo se identifica específicamente «Sin signo» dentro de «Tipos, rango y representación»?",
     "options": [
       "a) Dos valores",
-      "b) 0 a 2ⁿ 1 −",
+      "b) 0 a 2ⁿ − 1",
       "c) Anchura definida",
       "d) Aproximación"
     ],
     "correctAnswer": 1,
-    "explanation": "La respuesta correcta es «0 a 2ⁿ 1 −».",
+    "explanation": "La respuesta correcta es «0 a 2ⁿ − 1».",
     "source": "Banco 1.520 preguntas (Drive)"
   },
   {
@@ -80995,8 +80935,8 @@
       "c) Derechos y responsabilidades en protección de datos",
       "d) Calendario del RIA"
     ],
-    "correctAnswer": 2,
-    "explanation": "La descripción corresponde a «Derechos y responsabilidades en protección de datos».",
+    "correctAnswer": 0,
+    "explanation": "La descripción corresponde a «Responsable, encargado y delegado». El delegado de protección de datos actúa como punto de contacto con la autoridad de control.",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -83018,10 +82958,10 @@
       "a) Rutas y herramientas de Linux",
       "b) Carreras e interbloqueos",
       "c) Proceso, hilo y cambio de estado",
-      "d) Cómo se ejecutan Android e iOS"
+      "d) El núcleo y sus servicios"
     ],
     "correctAnswer": 3,
-    "explanation": "La descripción corresponde a «Cómo se ejecutan Android e iOS».",
+    "explanation": "La descripción corresponde a «El núcleo y sus servicios».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -83152,11 +83092,11 @@
     "options": [
       "a) Entrada/salida y colas de disco",
       "b) Reemplazar una página",
-      "c) Active Directory y Registro",
+      "c) El núcleo y sus servicios",
       "d) Windows por dentro: núcleo y WSL"
     ],
-    "correctAnswer": 3,
-    "explanation": "La descripción corresponde a «Windows por dentro: núcleo y WSL».",
+    "correctAnswer": 2,
+    "explanation": "La descripción corresponde a «El núcleo y sus servicios».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -83905,8 +83845,8 @@
       "c) Herramientas CASE y documentación",
       "d) MÉTRICA v3 por procesos"
     ],
-    "correctAnswer": 0,
-    "explanation": "La descripción corresponde a «Desarrollo clásico y ágil».",
+    "correctAnswer": 1,
+    "explanation": "La descripción corresponde a «Scrum, Kanban y desarrollo iterativo».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -84472,11 +84412,11 @@
     "options": [
       "a) MÉTRICA v3 por procesos",
       "b) Herramientas CASE y documentación",
-      "c) Desarrollo clásico y ágil",
+      "c) Scrum, Kanban y desarrollo iterativo",
       "d) Caja negra, caja blanca y valores límite"
     ],
     "correctAnswer": 2,
-    "explanation": "La descripción corresponde a «Desarrollo clásico y ágil».",
+    "explanation": "La descripción corresponde a «Scrum, Kanban y desarrollo iterativo».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -84490,8 +84430,8 @@
       "c) Herramientas CASE y documentación",
       "d) Integración continua"
     ],
-    "correctAnswer": 0,
-    "explanation": "La descripción corresponde a «Git en equipo e integración continua».",
+    "correctAnswer": 3,
+    "explanation": "La descripción corresponde a «Integración continua».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -84813,7 +84753,7 @@
     "id": "b4_t2_r12",
     "topicId": "b4_t2",
     "block": "Bloque IV",
-    "question": "¿Qué concepto del temario describe lo siguiente? «Con N discos de tamaño D, la capacidad es (N 1) × D. Tolera la pérdida de un − disco cualquiera.»",
+    "question": "¿Qué concepto del temario describe lo siguiente? «Con N discos de tamaño D, la capacidad es (N − 1) × D. Tolera la pérdida de un disco cualquiera.»",
     "options": [
       "a) RAID con cuatro discos",
       "b) RPO y RTO en un reloj",
@@ -85293,7 +85233,7 @@
     "id": "b4_t2_r44",
     "topicId": "b4_t2",
     "block": "Bloque IV",
-    "question": "¿Qué concepto del temario describe lo siguiente? «La doble paridad deja (N 2) × D. Tolera − el fallo de dos miembros cualesquiera.»",
+    "question": "¿Qué concepto del temario describe lo siguiente? «La doble paridad deja (N − 2) × D. Tolera el fallo de dos miembros cualesquiera.»",
     "options": [
       "a) RPO y RTO en un reloj",
       "b) Docker de la imagen al volumen",
@@ -85790,13 +85730,13 @@
     "block": "Bloque IV",
     "question": "¿Qué concepto del temario describe lo siguiente? «TCP y UDP dan servicio a procesos. El número de puerto ayuda a entregar los datos al extremo adecuado.»",
     "options": [
-      "a) IPv6 abreviar y reconocer",
+      "a) TCP, UDP y los puertos",
       "b) De siete capas a cuatro",
       "c) El modelo OSI en 7 capas",
       "d) TCP al abrir y cerrar"
     ],
-    "correctAnswer": 1,
-    "explanation": "La descripción corresponde a «De siete capas a cuatro».",
+    "correctAnswer": 0,
+    "explanation": "La descripción corresponde a «TCP, UDP y los puertos».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -86185,8 +86125,8 @@
       "c) El modelo OSI en 7 capas",
       "d) TCP, UDP y los puertos"
     ],
-    "correctAnswer": 2,
-    "explanation": "La descripción corresponde a «El modelo OSI en 7 capas».",
+    "correctAnswer": 3,
+    "explanation": "La descripción corresponde a «TCP, UDP y los puertos».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -86260,8 +86200,8 @@
       "c) Cabecera IPv6 frente a IPv4",
       "d) De siete capas a cuatro"
     ],
-    "correctAnswer": 3,
-    "explanation": "La descripción corresponde a «De siete capas a cuatro».",
+    "correctAnswer": 1,
+    "explanation": "La descripción corresponde a «El modelo OSI en 7 capas».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -87247,11 +87187,11 @@
     "options": [
       "a) DELETE, TRUNCATE y DROP",
       "b) Conectar una aplicación con la base de datos",
-      "c) Los lenguajes dentro de SQL",
+      "c) Confirmar, deshacer y conceder permisos.",
       "d) NULL, EXISTS y NOT IN"
     ],
     "correctAnswer": 2,
-    "explanation": "La descripción corresponde a «Los lenguajes dentro de SQL».",
+    "explanation": "La descripción corresponde a «Confirmar, deshacer y conceder permisos».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -87635,13 +87575,13 @@
     "block": "Bloque III",
     "question": "¿Qué concepto del temario describe lo siguiente? «COMMIT confirma. ROLLBACK deshace. SAVEPOINT fija un punto de retorno dentro de la transacción.»",
     "options": [
-      "a) Los lenguajes dentro de SQL",
+      "a) Confirmar, deshacer y conceder permisos.",
       "b) Conectar una aplicación con la base de datos",
       "c) Combinar resultados de consultas",
       "d) Contar cero con LEFT JOIN"
     ],
     "correctAnswer": 0,
-    "explanation": "La descripción corresponde a «Los lenguajes dentro de SQL».",
+    "explanation": "La descripción corresponde a «Confirmar, deshacer y conceder permisos».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -87772,11 +87712,11 @@
     "options": [
       "a) Qué hace un sistema de IA",
       "b) Aprendizaje y explotación de datos",
-      "c) BI y cuadros de mando",
+      "c) OLTP y OLAP",
       "d) BI y explotación de datos"
     ],
-    "correctAnswer": 3,
-    "explanation": "La descripción corresponde a «BI y explotación de datos».",
+    "correctAnswer": 2,
+    "explanation": "La descripción corresponde a «OLTP y OLAP».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -87865,8 +87805,8 @@
       "c) Aprendizaje y explotación de datos",
       "d) Tipos de aprendizaje"
     ],
-    "correctAnswer": 2,
-    "explanation": "La descripción corresponde a «Aprendizaje y explotación de datos».",
+    "correctAnswer": 0,
+    "explanation": "La descripción corresponde a «IA generativa y fuentes».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -87877,11 +87817,11 @@
     "options": [
       "a) BI y cuadros de mando",
       "b) Aprendizaje y explotación de datos",
-      "c) Tipos de aprendizaje",
+      "c) OLTP y OLAP",
       "d) BI y explotación de datos"
     ],
-    "correctAnswer": 3,
-    "explanation": "La descripción corresponde a «BI y explotación de datos».",
+    "correctAnswer": 2,
+    "explanation": "La descripción corresponde a «OLTP y OLAP».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -88180,8 +88120,8 @@
       "c) Aprendizaje y explotación de datos",
       "d) Qué hace un sistema de IA"
     ],
-    "correctAnswer": 0,
-    "explanation": "La descripción corresponde a «Tipos de aprendizaje».",
+    "correctAnswer": 1,
+    "explanation": "La descripción corresponde a «Evaluación de un modelo».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -88225,8 +88165,8 @@
       "c) Qué hace un sistema de IA",
       "d) Aprendizaje y explotación de datos"
     ],
-    "correctAnswer": 3,
-    "explanation": "La descripción corresponde a «Aprendizaje y explotación de datos».",
+    "correctAnswer": 0,
+    "explanation": "La descripción corresponde a «IA generativa y fuentes».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -88390,8 +88330,8 @@
       "c) Aprendizaje y explotación de datos",
       "d) OLTP y OLAP"
     ],
-    "correctAnswer": 1,
-    "explanation": "La descripción corresponde a «BI y cuadros de mando».",
+    "correctAnswer": 0,
+    "explanation": "La descripción corresponde a «BI y explotación de datos».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -93082,11 +93022,11 @@
     "options": [
       "a) JavaScript tipos, ámbito e iteración",
       "b) Disposición y diseño adaptable",
-      "c) Tablas, imágenes y multimedia HTML",
+      "c) Almacenamiento en el navegador",
       "d) Ruby métodos, bloques y excepciones"
     ],
     "correctAnswer": 2,
-    "explanation": "La descripción corresponde a «Tablas, imágenes y multimedia HTML».",
+    "explanation": "La descripción corresponde a «Almacenamiento en el navegador».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -93396,12 +93336,12 @@
     "question": "¿Qué concepto del temario describe lo siguiente? «Si existe composer.lock, install utiliza sus versiones fijadas al instalar las dependencias del proyecto. 2. Con a =»",
     "options": [
       "a) Web, híbrida o nativa",
-      "b) 10, 20, 30",
+      "b) PHP formularios, sesiones y paquetes",
       "c) 10, 20",
       "d) JavaScript asíncrono y peticiones web"
     ],
     "correctAnswer": 1,
-    "explanation": "La descripción corresponde a «10, 20, 30».",
+    "explanation": "La descripción corresponde a «PHP formularios, sesiones y paquetes».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -94975,8 +94915,8 @@
       "c) Descifrar los nombres Ethernet",
       "d) Leer una dirección MAC"
     ],
-    "correctAnswer": 2,
-    "explanation": "La descripción corresponde a «Descifrar los nombres Ethernet».",
+    "correctAnswer": 0,
+    "explanation": "La descripción corresponde a «Hub, switch o router».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -95133,7 +95073,7 @@
     "id": "b4_t10_r14",
     "topicId": "b4_t10",
     "block": "Bloque IV",
-    "question": "¿Qué concepto del temario describe lo siguiente? «Con distancia mínima d se detectan hasta d 1 errores. Para corregir uno de forma − garantizada hace falta distancia mínima 3.»",
+    "question": "¿Qué concepto del temario describe lo siguiente? «Con distancia mínima d se detectan hasta d − 1 errores. Para corregir uno de forma garantizada hace falta distancia mínima 3.»",
     "options": [
       "a) FCS, Hamming y MACsec",
       "b) Evitar bucles con STP",
@@ -95455,8 +95395,8 @@
       "c) FCS, Hamming y MACsec",
       "d) Leer una dirección MAC"
     ],
-    "correctAnswer": 1,
-    "explanation": "La descripción corresponde a «Una VLAN a través de dos switches».",
+    "correctAnswer": 0,
+    "explanation": "La descripción corresponde a «Hub, switch o router».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -96280,8 +96220,8 @@
       "c) Tribunal Constitucional y Defensor",
       "d) Congreso y Senado"
     ],
-    "correctAnswer": 1,
-    "explanation": "La descripción corresponde a «Funciones constitucionales».",
+    "correctAnswer": 2,
+    "explanation": "La descripción corresponde a «Tribunal Constitucional y Defensor».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -96430,8 +96370,8 @@
       "c) Congreso y Senado",
       "d) Mayorías de las Cámaras"
     ],
-    "correctAnswer": 3,
-    "explanation": "La descripción corresponde a «Mayorías de las Cámaras».",
+    "correctAnswer": 1,
+    "explanation": "La descripción corresponde a «Tribunal Constitucional y Defensor».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -96595,8 +96535,8 @@
       "c) Tribunal Constitucional y Defensor",
       "d) Congreso y Senado"
     ],
-    "correctAnswer": 1,
-    "explanation": "La descripción corresponde a «Funciones constitucionales».",
+    "correctAnswer": 2,
+    "explanation": "La descripción corresponde a «Tribunal Constitucional y Defensor».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -100580,13 +100520,13 @@
     "block": "Bloque I",
     "question": "¿Qué concepto del temario describe lo siguiente? «Una persona ocupa por nombramiento un puesto no permanente de confianza expresa de una autoridad.»",
     "options": [
-      "a) Empleo público y transparencia",
+      "a) Cuatro clases de empleados",
       "b) Situaciones e incompatibilidades",
       "c) Faltas, sanciones y prescripción",
       "d) Transparencia y buen gobierno"
     ],
     "correctAnswer": 0,
-    "explanation": "La descripción corresponde a «Empleo público y transparencia».",
+    "explanation": "La descripción corresponde a «Cuatro clases de empleados».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -100690,8 +100630,8 @@
       "c) Faltas, sanciones y prescripción",
       "d) Cuatro clases de empleados"
     ],
-    "correctAnswer": 1,
-    "explanation": "La descripción corresponde a «Empleo público y transparencia».",
+    "correctAnswer": 3,
+    "explanation": "La descripción corresponde a «Cuatro clases de empleados».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -100957,11 +100897,11 @@
     "options": [
       "a) Gobierno abierto",
       "b) Normas con rango de ley",
-      "c) Empleo público y transparencia",
+      "c) Cuatro clases de empleados",
       "d) Faltas, sanciones y prescripción"
     ],
     "correctAnswer": 2,
-    "explanation": "La descripción corresponde a «Empleo público y transparencia».",
+    "explanation": "La descripción corresponde a «Cuatro clases de empleados».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -102040,8 +101980,8 @@
       "c) Igualdad en la empresa",
       "d) Igualdad, violencia, discriminación y dependencia"
     ],
-    "correctAnswer": 3,
-    "explanation": "La descripción corresponde a «Igualdad, violencia, discriminación y dependencia».",
+    "correctAnswer": 1,
+    "explanation": "La descripción corresponde a «Igualdad y discriminación».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -102070,8 +102010,8 @@
       "c) Igualdad y discriminación",
       "d) Igualdad, violencia, discriminación y dependencia"
     ],
-    "correctAnswer": 3,
-    "explanation": "La descripción corresponde a «Igualdad, violencia, discriminación y dependencia».",
+    "correctAnswer": 0,
+    "explanation": "La descripción corresponde a «Grados de dependencia».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -102130,8 +102070,8 @@
       "c) Igualdad, violencia, discriminación y dependencia",
       "d) Igualdad y discriminación"
     ],
-    "correctAnswer": 2,
-    "explanation": "La descripción corresponde a «Igualdad, violencia, discriminación y dependencia».",
+    "correctAnswer": 0,
+    "explanation": "La descripción corresponde a «Grados de dependencia».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -102415,8 +102355,8 @@
       "c) Igualdad en la empresa",
       "d) Igualdad y discriminación"
     ],
-    "correctAnswer": 0,
-    "explanation": "La descripción corresponde a «Igualdad, violencia, discriminación y dependencia».",
+    "correctAnswer": 3,
+    "explanation": "La descripción corresponde a «Igualdad y discriminación».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -102445,8 +102385,8 @@
       "c) Igualdad y discriminación",
       "d) Igualdad, violencia, discriminación y dependencia"
     ],
-    "correctAnswer": 3,
-    "explanation": "La descripción corresponde a «Igualdad, violencia, discriminación y dependencia».",
+    "correctAnswer": 2,
+    "explanation": "La descripción corresponde a «Igualdad y discriminación».",
     "source": "Banco reescrito (conceptos del tema)"
   },
   {
@@ -103173,7 +103113,7 @@
     "id": "b3_t2_r27",
     "topicId": "b3_t2",
     "block": "Bloque III",
-    "question": "¿Qué concepto del temario describe lo siguiente? «Con n bits, los extremos son 2⁽ⁿ⁻¹⁾ y 2⁽ⁿ⁻¹⁾ − 1. Con 16 bits van de 32.768 a 32.767. − −»",
+    "question": "¿Qué concepto del temario describe lo siguiente? «Con n bits, los extremos son 2⁽ⁿ⁻¹⁾ y 2⁽ⁿ⁻¹⁾ − 1. Con 16 bits van de −32.768 a 32.767.»",
     "options": [
       "a) Bucles y recursividad",
       "b) Funciones, parámetros y colecciones",
