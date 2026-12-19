@@ -112,22 +112,22 @@ export default function EstadisticasPage() {
 
         <div className="system-card p-5 rounded-lg space-y-2">
           <div className="text-xs text-zinc-500 flex items-center gap-2 font-medium">
-            <Trophy className="w-4 h-4 text-[#34c759]" />
+            <Trophy className="w-4 h-4 text-[var(--color-ok)]" />
             <span>Promedio de Acierto</span>
           </div>
           <div className="text-2xl font-extrabold text-[var(--color-ink)]">{avgScore}%</div>
-          <div className="text-[11px] text-[#34c759] font-semibold">
+          <div className="text-[11px] text-[var(--color-ok)] font-semibold">
             {avgScore >= 50 ? 'Nivel Apto' : 'Requiere refuerzo'}
           </div>
         </div>
 
         <div className="system-card p-5 rounded-lg space-y-2">
           <div className="text-xs text-zinc-500 flex items-center gap-2 font-medium">
-            <AlertTriangle className="w-4 h-4 text-[#ff9500]" />
+            <AlertTriangle className="w-4 h-4 text-[var(--color-ink-muted)]" />
             <span>Preguntas Falladas</span>
           </div>
           <div className="text-2xl font-extrabold text-[var(--color-ink)]">{failedQuestions.length}</div>
-          <div className="text-[11px] text-[#ff9500] font-semibold">En cuaderno de errores</div>
+          <div className="text-[11px] text-[var(--color-ink-muted)] font-semibold">En cuaderno de errores</div>
         </div>
       </div>
 
@@ -142,7 +142,7 @@ export default function EstadisticasPage() {
         <div className="w-full md:w-1/2 h-64 bg-white rounded-lg p-4 shadow-sm">
           <ResponsiveContainer width="100%" height="100%">
             <RadarChart cx="50%" cy="50%" outerRadius="70%" data={radarData}>
-              <PolarGrid stroke="#e5e5ea" />
+              <PolarGrid stroke="var(--color-rule)" />
               <PolarAngleAxis dataKey="subject" tick={{ fill: 'var(--color-ink)', fontSize: 12, fontWeight: 600 }} />
               <PolarRadiusAxis angle={30} domain={[0, 'dataMax']} tick={false} axisLine={false} />
               <Tooltip formatter={(value: any) => [`${value} Fallos`, 'Acumulados']} />
@@ -179,7 +179,7 @@ export default function EstadisticasPage() {
                     <td className="py-3 pr-4">{item.scorePercent}%</td>
                     <td className="py-3">
                       <span className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold ${
-                        item.scorePercent >= 50 ? 'bg-[#34c759]/15 text-[#34c759]' : 'bg-[#ff3b30]/15 text-[#ff3b30]'
+                        item.scorePercent >= 50 ? 'bg-[var(--color-ok)]/15 text-[var(--color-ok)]' : 'bg-[var(--color-bad)]/15 text-[var(--color-bad)]'
                       }`}>
                         {item.scorePercent >= 50 ? 'Apto' : 'No Apto'}
                       </span>

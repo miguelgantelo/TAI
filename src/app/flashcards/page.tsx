@@ -126,8 +126,8 @@ export default function FlashcardsPage() {
   if (isAuthError) {
     return (
       <div className="flex flex-col items-center justify-center py-20 text-center space-y-6">
-        <div className="w-20 h-20 bg-[#ff3b30]/10 rounded-full flex items-center justify-center">
-          <LogIn className="w-10 h-10 text-[#ff3b30]" />
+        <div className="w-20 h-20 bg-[var(--color-bad)]/10 rounded-full flex items-center justify-center">
+          <LogIn className="w-10 h-10 text-[var(--color-bad)]" />
         </div>
         <div>
           <h2 className="text-2xl font-bold text-[var(--color-ink)]">Inicia sesión para continuar</h2>
@@ -223,13 +223,13 @@ export default function FlashcardsPage() {
             <div className="flex items-center justify-center gap-3 pt-4">
               <button
                 onClick={(e) => { e.stopPropagation(); handleRating(1); }}
-                className="flex-1 py-4 rounded-lg bg-[#ff3b30] text-white text-xs font-bold  hover:bg-[#d63328] transition-all"
+                className="flex-1 py-4 rounded-lg bg-[var(--color-bad)] text-white text-xs font-bold  hover:bg-[var(--color-bad)] transition-all"
               >
                 Difícil<br/><span className="text-[10px] opacity-80">&lt; 1 día</span>
               </button>
               <button
                 onClick={(e) => { e.stopPropagation(); handleRating(3); }}
-                className="flex-1 py-4 rounded-lg bg-[#ff9500] text-white text-xs font-bold  hover:bg-[#e08400] transition-all"
+                className="flex-1 py-4 rounded-lg bg-[var(--color-ink-muted)] text-white text-xs font-bold  hover:bg-[var(--color-ink-muted)] transition-all"
               >
                 Normal<br/><span className="text-[10px] opacity-80">
                   {dueCards[currentIndex].progress?.repetitions ? 'Días variados' : '1 día'}
@@ -237,7 +237,7 @@ export default function FlashcardsPage() {
               </button>
               <button
                 onClick={(e) => { e.stopPropagation(); handleRating(5); }}
-                className="flex-1 py-4 rounded-lg bg-[#34c759] text-white text-xs font-bold  hover:bg-[#2eaf4f] transition-all"
+                className="flex-1 py-4 rounded-lg bg-[var(--color-ok)] text-white text-xs font-bold  hover:bg-[var(--color-ok)] transition-all"
               >
                 Fácil<br/><span className="text-[10px] opacity-80">
                   {dueCards[currentIndex].progress?.repetitions ? 'Mayor plazo' : '6 días'}

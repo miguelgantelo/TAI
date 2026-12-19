@@ -240,8 +240,8 @@ function TestExecutionContent() {
   if (noQuestions) {
     return (
       <div className="flex flex-col items-center justify-center text-center py-20 space-y-6 max-w-md mx-auto">
-        <div className="w-16 h-16 rounded-lg bg-[#ffd60a]/10 flex items-center justify-center">
-          <CheckCircle2 className="w-8 h-8 text-[#ffd60a]" />
+        <div className="w-16 h-16 rounded-lg bg-[var(--color-ink-muted)]/10 flex items-center justify-center">
+          <CheckCircle2 className="w-8 h-8 text-[var(--color-ink-muted)]" />
         </div>
         <div className="space-y-2">
           <h2 className="text-xl font-bold text-[var(--color-ink)]">¡Sin errores pendientes!</h2>
@@ -298,7 +298,7 @@ function TestExecutionContent() {
                   isCur
                     ? 'bg-[var(--color-accent)] text-white ring-2 ring-[var(--color-accent)]/30'
                     : isFlg
-                    ? 'bg-[#ff9500]/20 text-[#ff9500] border border-[#ff9500]/30'
+                    ? 'bg-[var(--color-ink-muted)]/20 text-[var(--color-ink-muted)] border border-[var(--color-ink-muted)]/30'
                     : isAns
                     ? 'bg-zinc-200 text-[var(--color-ink)]'
                     : 'bg-white border border-black/[0.08] text-zinc-400 hover:bg-zinc-50'
@@ -357,7 +357,7 @@ function TestExecutionContent() {
         {!isFinished && (
           <button
             onClick={finishTest}
-            className="px-3 md:px-4 py-1.5 rounded-xl bg-[#34c759] hover:bg-[#30d158] text-white text-xs font-bold shadow-sm transition-all"
+            className="px-3 md:px-4 py-1.5 rounded-xl bg-[var(--color-ok)] hover:bg-[var(--color-ok)] text-white text-xs font-bold shadow-sm transition-all"
           >
             Finalizar
           </button>
@@ -403,7 +403,7 @@ function TestExecutionContent() {
                 onClick={toggleFlag}
                 className={`p-2 rounded-xl transition-colors ${
                   flagged[currentIndex]
-                    ? 'bg-[#ff9500]/15 text-[#ff9500]'
+                    ? 'bg-[var(--color-ink-muted)]/15 text-[var(--color-ink-muted)]'
                     : 'bg-black/[0.04] text-zinc-400 hover:text-zinc-700'
                 }`}
                 title="Marcar para revisión"
@@ -468,7 +468,7 @@ function TestExecutionContent() {
                         isCur
                           ? 'bg-[var(--color-accent)] text-white ring-2 ring-[var(--color-accent)]/30'
                           : isFlg
-                          ? 'bg-[#ff9500]/20 text-[#ff9500]'
+                          ? 'bg-[var(--color-ink-muted)]/20 text-[var(--color-ink-muted)]'
                           : isAns
                           ? 'bg-zinc-200 text-[var(--color-ink)]'
                           : 'bg-black/[0.04] text-zinc-400 hover:bg-black/[0.08]'
@@ -499,12 +499,12 @@ function TestExecutionContent() {
           {/* Result Banner */}
           <div className={`p-8 rounded-xl border flex flex-col md:flex-row items-center justify-between gap-6 ${
             scoreData?.passed
-              ? 'bg-[#34c759]/10 border-[#34c759]/30'
-              : 'bg-[#ff3b30]/10 border-[#ff3b30]/30'
+              ? 'bg-[var(--color-ok)]/10 border-[var(--color-ok)]/30'
+              : 'bg-[var(--color-bad)]/10 border-[var(--color-bad)]/30'
           }`}>
             <div className="space-y-2 text-center md:text-left">
               <span className={`px-3 py-1 rounded-full text-xs font-bold   inline-block ${
-                scoreData?.passed ? 'bg-[#34c759]/20 text-[#34c759]' : 'bg-[#ff3b30]/20 text-[#ff3b30]'
+                scoreData?.passed ? 'bg-[var(--color-ok)]/20 text-[var(--color-ok)]' : 'bg-[var(--color-bad)]/20 text-[var(--color-bad)]'
               }`}>
                 {scoreData?.passed ? '¡Apto! - Examen Superado' : 'No Apto - Necesita Repaso'}
               </span>
@@ -536,10 +536,10 @@ function TestExecutionContent() {
                   key={q.id}
                   className={`p-6 rounded-lg border space-y-3 ${
                     isCorrect
-                      ? 'bg-[#34c759]/5 border-[#34c759]/30'
+                      ? 'bg-[var(--color-ok)]/5 border-[var(--color-ok)]/30'
                       : isUnanswered
                       ? 'bg-white border-black/[0.08]'
-                      : 'bg-[#ff3b30]/5 border-[#ff3b30]/30'
+                      : 'bg-[var(--color-bad)]/5 border-[var(--color-bad)]/30'
                   }`}
                 >
                   <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3 sm:gap-4">
@@ -548,10 +548,10 @@ function TestExecutionContent() {
                     </h4>
                     <span className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold self-start sm:self-auto shrink-0 ${
                       isCorrect
-                        ? 'bg-[#34c759]/20 text-[#34c759]'
+                        ? 'bg-[var(--color-ok)]/20 text-[var(--color-ok)]'
                         : isUnanswered
                         ? 'bg-zinc-200 text-zinc-600'
-                        : 'bg-[#ff3b30]/20 text-[#ff3b30]'
+                        : 'bg-[var(--color-bad)]/20 text-[var(--color-bad)]'
                     }`}>
                       {isCorrect ? 'Correcta' : isUnanswered ? 'No contestada' : 'Incorrecta'}
                     </span>
@@ -568,15 +568,15 @@ function TestExecutionContent() {
                           key={optIdx}
                           className={`p-3 rounded-xl text-xs sm:text-sm font-medium border flex items-center justify-between ${
                             isCorrectChoice
-                              ? 'bg-[#34c759]/15 border-[#34c759]/40 text-[var(--color-ink)] font-semibold'
+                              ? 'bg-[var(--color-ok)]/15 border-[var(--color-ok)]/40 text-[var(--color-ink)] font-semibold'
                               : isUserChoice
-                              ? 'bg-[#ff3b30]/15 border-[#ff3b30]/40 text-[var(--color-ink)] font-semibold'
+                              ? 'bg-[var(--color-bad)]/15 border-[var(--color-bad)]/40 text-[var(--color-ink)] font-semibold'
                               : 'bg-white border-black/[0.06] text-zinc-600'
                           }`}
                         >
                           <span className="pr-3">{opt}</span>
-                          {isCorrectChoice && <CheckCircle2 className="w-5 h-5 text-[#34c759] shrink-0" />}
-                          {isUserChoice && !isCorrectChoice && <XCircle className="w-5 h-5 text-[#ff3b30] shrink-0" />}
+                          {isCorrectChoice && <CheckCircle2 className="w-5 h-5 text-[var(--color-ok)] shrink-0" />}
+                          {isUserChoice && !isCorrectChoice && <XCircle className="w-5 h-5 text-[var(--color-bad)] shrink-0" />}
                         </div>
                       );
                     })}

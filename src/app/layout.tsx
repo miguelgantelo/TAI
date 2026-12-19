@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     default: 'TAI Oposición – Preparación Gratis AGE 2026',
     template: '%s | TAI Oposición',
   },
-  description: 'Plataforma gratuita e interactiva para preparar la oposición TAI (Técnico Auxiliar de Informática de la AGE). Temario completo, más de 1.500 preguntas de examen oficiales, simulacros con temporizador y flashcards.',
+  description: 'Plataforma gratuita e interactiva para preparar la oposición TAI (Técnico Auxiliar de Informática de la AGE). Temario completo, más de 6.900 preguntas de examen oficiales, simulacros con temporizador y flashcards.',
   keywords: ['TAI', 'oposición TAI', 'AGE', 'Técnico Auxiliar de Informática', 'test TAI', 'temario TAI 2026', 'oposiciones informática gratis', 'simulacro TAI'],
   manifest: '/manifest.json',
   metadataBase: new URL('https://www.taioposicion.com'),
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'TAI Oposición – Preparación Gratis AGE 2026',
-    description: 'La plataforma gratuita para preparar tu oposición TAI. Temario completo, +1.500 preguntas reales, simulacros oficiales y estadísticas de progreso.',
+    description: 'La plataforma gratuita para preparar tu oposición TAI. Temario completo, más de 6.900 preguntas, simulacros oficiales y estadísticas de progreso.',
     url: 'https://www.taioposicion.com',
     siteName: 'TAI Oposición',
     images: [
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'TAI Oposición – Preparación Gratis AGE 2026',
-    description: 'Plataforma gratuita: temario completo, +1.500 preguntas reales y simulacros oficiales para la oposición TAI de la AGE.',
+    description: 'Plataforma gratuita: temario completo, más de 6.900 preguntas y simulacros oficiales para la oposición TAI de la AGE.',
     images: ['/icons/icon-512x512.png'],
   },
   appleWebApp: {

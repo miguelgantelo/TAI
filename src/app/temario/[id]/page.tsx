@@ -224,8 +224,8 @@ export default function TopicDetailPage() {
   if (isAuthError) {
     return (
       <div className="flex flex-col items-center justify-center py-20 text-center space-y-6">
-        <div className="w-20 h-20 bg-[#ff3b30]/10 rounded-full flex items-center justify-center">
-          <LogIn className="w-10 h-10 text-[#ff3b30]" />
+        <div className="w-20 h-20 bg-[var(--color-bad)]/10 rounded-full flex items-center justify-center">
+          <LogIn className="w-10 h-10 text-[var(--color-bad)]" />
         </div>
         <div>
           <h2 className="text-2xl font-bold text-[var(--color-ink)]">Inicia sesión para continuar</h2>
@@ -280,12 +280,12 @@ export default function TopicDetailPage() {
             onClick={() => { setShowBookmarkPanel(!showBookmarkPanel); setShowCommentPanel(false); setShowTOC(false); }}
             className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold transition-all border shadow-sm ${
               bookmarks.length > 0
-                ? 'bg-[#ff9f0a]/10 border-[#ff9f0a]/30 text-[#b36a00]'
+                ? 'bg-[var(--color-ink-muted)]/10 border-[var(--color-ink-muted)]/30 text-[var(--color-ink-muted)]'
                 : 'bg-white border-black/[0.08] text-zinc-700 hover:bg-zinc-50'
             }`}
           >
             {bookmarks.length > 0 ? (
-              <BookmarkCheck className="w-3.5 h-3.5 text-[#ff9f0a]" />
+              <BookmarkCheck className="w-3.5 h-3.5 text-[var(--color-ink-muted)]" />
             ) : (
               <Bookmark className="w-3.5 h-3.5 text-zinc-400" />
             )}
@@ -310,7 +310,7 @@ export default function TopicDetailPage() {
             onClick={toggleCompleted}
             className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold transition-all border shadow-sm ${
               isCompleted
-                ? 'bg-[#34c759]/10 border-[#34c759]/30 text-[#34c759]'
+                ? 'bg-[var(--color-ok)]/10 border-[var(--color-ok)]/30 text-[var(--color-ok)]'
                 : 'bg-white border-black/[0.08] text-zinc-700 hover:bg-zinc-50'
             }`}
           >
@@ -339,10 +339,10 @@ export default function TopicDetailPage() {
 
       {/* ── Bookmark Panel ───────────────────────────────────────────── */}
       {showBookmarkPanel && (
-        <div className="system-card rounded-lg p-5 border border-[#ff9f0a]/20 space-y-4">
+        <div className="system-card rounded-lg p-5 border border-[var(--color-ink-muted)]/20 space-y-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <Bookmark className="w-4 h-4 text-[#ff9f0a]" />
+              <Bookmark className="w-4 h-4 text-[var(--color-ink-muted)]" />
               <span className="text-sm font-bold text-[var(--color-ink)]">Marcadores de este tema</span>
             </div>
             <button onClick={() => setShowBookmarkPanel(false)} className="text-zinc-400 hover:text-zinc-600">
@@ -359,9 +359,9 @@ export default function TopicDetailPage() {
                 onChange={(e) => setNewBookmarkLabel(e.target.value)}
                 onKeyDown={(e) => e.key === 'Enter' && addBookmark()}
                 placeholder={`Etiqueta (posición: ${readProgress}%)`}
-                className="flex-1 text-xs px-3 py-2 rounded-xl border border-black/[0.08] bg-white focus:outline-none focus:ring-2 focus:ring-[#ff9f0a]/40"
+                className="flex-1 text-xs px-3 py-2 rounded-xl border border-black/[0.08] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-ink-muted)]/40"
               />
-              <button onClick={addBookmark} className="px-3 py-2 rounded-xl bg-[#ff9f0a] text-white text-xs font-bold">
+              <button onClick={addBookmark} className="px-3 py-2 rounded-xl bg-[var(--color-ink-muted)] text-white text-xs font-bold">
                 Guardar
               </button>
               <button onClick={() => setAddingBookmark(false)} className="px-3 py-2 rounded-xl bg-zinc-100 text-zinc-600 text-xs font-bold">
@@ -371,7 +371,7 @@ export default function TopicDetailPage() {
           ) : (
             <button
               onClick={() => setAddingBookmark(true)}
-              className="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-[#ff9f0a]/10 border border-[#ff9f0a]/20 text-[#b36a00] text-xs font-semibold hover:bg-[#ff9f0a]/20 transition-colors"
+              className="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-[var(--color-ink-muted)]/10 border border-[var(--color-ink-muted)]/20 text-[var(--color-ink-muted)] text-xs font-semibold hover:bg-[var(--color-ink-muted)]/20 transition-colors"
             >
               <Plus className="w-3.5 h-3.5" />
               Añadir marcador aquí ({readProgress}%)
@@ -389,9 +389,9 @@ export default function TopicDetailPage() {
                 <li key={bm.id} className="flex items-center gap-2 group">
                   <button
                     onClick={() => jumpToBookmark(bm.scrollY)}
-                    className="flex-1 flex items-center gap-2 text-left px-3 py-2 rounded-xl hover:bg-[#ff9f0a]/10 transition-colors"
+                    className="flex-1 flex items-center gap-2 text-left px-3 py-2 rounded-xl hover:bg-[var(--color-ink-muted)]/10 transition-colors"
                   >
-                    <Bookmark className="w-3.5 h-3.5 text-[#ff9f0a] shrink-0" />
+                    <Bookmark className="w-3.5 h-3.5 text-[var(--color-ink-muted)] shrink-0" />
                     <span className="text-xs font-semibold text-[var(--color-ink)] truncate">{bm.label}</span>
                     <span className="ml-auto text-[10px] text-zinc-400 whitespace-nowrap">
                       {new Date(bm.createdAt).toLocaleDateString('es-ES', { month: 'short', day: 'numeric' })}

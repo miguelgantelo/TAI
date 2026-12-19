@@ -23,7 +23,7 @@ function CodeBlock({ children, className }: { children: any; className?: string 
 
   return (
     <div className="my-4 rounded-xl border border-black/[0.08] overflow-hidden bg-[var(--color-ink)] shadow-sm">
-      <div className="flex items-center justify-between px-4 py-2 bg-[#2c2c2e] border-b border-white/10 text-xs text-zinc-300 font-mono">
+      <div className="flex items-center justify-between px-4 py-2 bg-[var(--color-ink)] border-b border-white/10 text-xs text-zinc-300 font-mono">
         <span className="flex items-center gap-1.5  font-semibold text-[10px]  text-zinc-400">
           <Code className="w-3.5 h-3.5 text-[var(--color-accent)]" />
           {lang}
@@ -34,7 +34,7 @@ function CodeBlock({ children, className }: { children: any; className?: string 
         >
           {copied ? (
             <>
-              <Check className="w-3.5 h-3.5 text-[#34c759]" /> Copiado
+              <Check className="w-3.5 h-3.5 text-[var(--color-ok)]" /> Copiado
             </>
           ) : (
             <>

@@ -167,12 +167,12 @@ export default function AdminDashboard() {
                     </td>
                     <td className="px-6 py-4">
                       {user.banned ? (
-                        <span className="flex items-center gap-1.5 text-xs font-bold text-[#ff3b30] bg-[#ff3b30]/10 px-2.5 py-1 rounded-full w-fit">
+                        <span className="flex items-center gap-1.5 text-xs font-bold text-[var(--color-bad)] bg-[var(--color-bad)]/10 px-2.5 py-1 rounded-full w-fit">
                           <Ban className="w-3 h-3" /> Baneado
                         </span>
                       ) : (
-                        <span className="flex items-center gap-1.5 text-xs font-bold text-[#34c759] bg-[#34c759]/10 px-2.5 py-1 rounded-full w-fit">
-                          <div className="w-1.5 h-1.5 rounded-full bg-[#34c759]"></div> Activo
+                        <span className="flex items-center gap-1.5 text-xs font-bold text-[var(--color-ok)] bg-[var(--color-ok)]/10 px-2.5 py-1 rounded-full w-fit">
+                          <div className="w-1.5 h-1.5 rounded-full bg-[var(--color-ok)]"></div> Activo
                         </span>
                       )}
                     </td>
@@ -188,8 +188,8 @@ export default function AdminDashboard() {
                           onClick={() => handleBanUser(user.id, user.banned)}
                           className={`px-3 py-1.5 text-xs font-semibold rounded-lg transition-all ${
                             user.banned 
-                              ? 'bg-black/[0.04] text-zinc-600 hover:text-white hover:bg-[#34c759]'
-                              : 'bg-[#ff3b30]/10 text-[#ff3b30] hover:bg-[#ff3b30] hover:text-white'
+                              ? 'bg-black/[0.04] text-zinc-600 hover:text-white hover:bg-[var(--color-ok)]'
+                              : 'bg-[var(--color-bad)]/10 text-[var(--color-bad)] hover:bg-[var(--color-bad)] hover:text-white'
                           }`}
                         >
                           {user.banned ? 'Desbanear' : 'Banear'}

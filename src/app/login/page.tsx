@@ -18,31 +18,31 @@ import {
 const features = [
   {
     icon: BookOpen,
-    title: '33 temas completos',
+    title: '34 temas completos',
     desc: 'Temario oficial en Markdown, organizado por bloques y con tiempo de lectura.',
     color: 'text-[var(--color-accent)]',
     bg: 'bg-[var(--color-accent)]/10',
   },
   {
     icon: CheckSquare,
-    title: '+1.500 preguntas reales',
+    title: 'más de 6.900 preguntas',
     desc: 'Banco de preguntas de exámenes oficiales AGE con explicación justificada.',
-    color: 'text-[#30d158]',
-    bg: 'bg-[#30d158]/10',
+    color: 'text-[var(--color-ok)]',
+    bg: 'bg-[var(--color-ok)]/10',
   },
   {
     icon: Sparkles,
     title: 'Flashcards y esquemas',
     desc: 'Tarjetas de memoria para plazos legales, comandos y conceptos clave.',
-    color: 'text-[#bf5af2]',
-    bg: 'bg-[#bf5af2]/10',
+    color: 'text-[var(--color-accent)]',
+    bg: 'bg-[var(--color-accent)]/10',
   },
   {
     icon: Trophy,
     title: 'Simulacros oficiales',
     desc: '80 preguntas + temporizador real de 100 min y nota ponderada oficial.',
-    color: 'text-[#ff9500]',
-    bg: 'bg-[#ff9500]/10',
+    color: 'text-[var(--color-ink-muted)]',
+    bg: 'bg-[var(--color-ink-muted)]/10',
   },
 ];
 
@@ -152,46 +152,24 @@ function LoginPageContent() {
       {/* ── Marketing Banner ── */}
       <div className="w-full max-w-2xl">
         {/* Free badge */}
-        <div className="flex justify-center mb-4">
-          <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#30d158]/15 border border-[#30d158]/30 text-[#30d158] text-xs font-bold  ">
-            <Star className="w-3.5 h-3.5 fill-[#30d158]" />
-            100% Gratuito · Sin pago · Sin trampa
-          </span>
-        </div>
-
-        <div className="text-center space-y-3 mb-6">
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-[var(--color-ink)] tracking-tight leading-tight">
-            Prepara tu oposición<br />
-            <span className="text-[var(--color-accent)]">TAI AGE</span> sin gastar un euro
+        <div className="text-left space-y-3 mb-8">
+          <p className="text-xs text-[var(--color-ink-muted)]">Gratis, sin pago y sin publicidad.</p>
+          <h1 className="font-serif text-4xl sm:text-5xl text-[var(--color-ink)] leading-tight">
+            Prepara tu oposición <span className="text-[var(--color-accent)]">TAI AGE</span> sin gastar un euro
           </h1>
-          <p className="text-zinc-500 text-sm sm:text-base max-w-lg mx-auto leading-relaxed">
-            Todo lo que necesitas para aprobar la oposición a Técnico Auxiliar de Informática de la AGE, totalmente gratis y en tu bolsillo.
+          <p className="text-[var(--color-ink-muted)] text-sm sm:text-base max-w-lg leading-relaxed">
+            Todo lo necesario para la oposición a Técnico Auxiliar de Informática de la AGE: temario, preguntas con explicación, simulacros y repaso.
           </p>
         </div>
 
-        {/* Features grid */}
-        <div className="grid grid-cols-2 gap-3 mb-2">
-          {features.map((f) => {
-            const Icon = f.icon;
-            return (
-              <div
-                key={f.title}
-                className="bg-white rounded-lg p-4 border border-black/[0.06] shadow-sm space-y-2"
-              >
-                <div className={`w-8 h-8 rounded-xl ${f.bg} flex items-center justify-center`}>
-                  <Icon className={`w-4 h-4 ${f.color}`} />
-                </div>
-                <p className="text-xs font-bold text-[var(--color-ink)] leading-snug">{f.title}</p>
-                <p className="text-[11px] text-zinc-500 leading-relaxed">{f.desc}</p>
-              </div>
-            );
-          })}
-        </div>
-
-        {/* Social proof */}
-        <div className="flex items-center justify-center gap-2 mt-4 text-xs text-zinc-400">
-          <span>Opositores como tú ya lo están usando</span>
-        </div>
+        <ul className="divide-y divide-[var(--color-rule)] border-y border-[var(--color-rule)]">
+          {features.map((f) => (
+            <li key={f.title} className="py-3">
+              <p className="text-sm font-semibold text-[var(--color-ink)]">{f.title}</p>
+              <p className="text-sm text-[var(--color-ink-muted)]">{f.desc}</p>
+            </li>
+          ))}
+        </ul>
       </div>
 
       {/* ── Login Card ── */}
@@ -210,7 +188,7 @@ function LoginPageContent() {
           </div>
 
           {error && (
-            <div className="bg-[#ff3b30]/10 border border-[#ff3b30]/30 text-[#ff3b30] p-3 rounded-xl text-xs font-semibold text-center" role="alert">
+            <div className="bg-[var(--color-bad)]/10 border border-[var(--color-bad)]/30 text-[var(--color-bad)] p-3 rounded-xl text-xs font-semibold text-center" role="alert">
               {error}
             </div>
           )}
@@ -225,10 +203,10 @@ function LoginPageContent() {
               className="w-full flex justify-center items-center gap-2.5 py-3 px-4 border border-black/[0.08] rounded-xl shadow-sm text-sm font-bold text-[var(--color-ink)] bg-white hover:bg-zinc-50 disabled:opacity-50 transition-all active:scale-[0.98]"
             >
               <svg className="w-5 h-5 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
-                <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
-                <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
-                <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" />
-                <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" />
+                <path fill="var(--color-accent)" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+                <path fill="var(--color-ok)" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+                <path fill="var(--color-ink-muted)" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" />
+                <path fill="var(--color-bad)" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" />
               </svg>
               {loading ? 'Conectando...' : 'Continuar con Google'}
             </button>
@@ -278,7 +256,7 @@ function LoginPageContent() {
                 type="submit"
                 id="btn-email-submit"
                 disabled={loading}
-                className="w-full flex justify-center items-center gap-2 py-3 px-4 border border-transparent rounded-xl shadow-sm text-sm font-bold text-white bg-[var(--color-accent)] hover:bg-[#0056b3] disabled:opacity-50 transition-all active:scale-[0.98]"
+                className="w-full flex justify-center items-center gap-2 py-3 px-4 border border-transparent rounded-xl shadow-sm text-sm font-bold text-white bg-[var(--color-accent)] hover:bg-[var(--color-accent)] disabled:opacity-50 transition-all active:scale-[0.98]"
               >
                 {loading ? (
                   <>

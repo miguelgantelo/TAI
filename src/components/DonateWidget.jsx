@@ -102,7 +102,7 @@ export default function DonateWidget() {
           className={`px-6 py-2 rounded font-semibold text-white transition-all ${
             loading || displayAmount < 1
               ? 'bg-gray-400 cursor-not-allowed'
-              : 'bg-[var(--color-accent)] hover:bg-[#0051d5]'
+              : 'bg-[var(--color-accent)] hover:bg-[var(--color-accent)]'
           }`}
         >
           {loading ? 'Procesando...' : 'Donar'}

@@ -158,11 +158,11 @@ function TemarioContent() {
                       <div className="flex items-center gap-3 shrink-0">
                         <button
                           onClick={(e) => toggleTopicCompleted(t.id, e)}
-                          className="text-zinc-400 hover:text-[#34c759] transition-colors"
+                          className="text-zinc-400 hover:text-[var(--color-ok)] transition-colors"
                           title={isDone ? "Marcar como pendiente" : "Marcar como leído"}
                         >
                           {isDone ? (
-                            <CheckCircle2 className="w-5 h-5 text-[#34c759]" />
+                            <CheckCircle2 className="w-5 h-5 text-[var(--color-ok)]" />
                           ) : (
                             <Circle className="w-5 h-5" />
                           )}
