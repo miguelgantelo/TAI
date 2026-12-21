@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/api/', '/perfil/', '/admin/'],
       },
     ],
-    sitemap: 'https://www.taioposicion.com/sitemap.xml',
+    sitemap: 'https://taioposicion.com/sitemap.xml',
   };
 }
