@@ -6,12 +6,26 @@ import DonationBanner from '@/components/DonationBanner';
 import ReviewWidget from '@/components/ReviewWidget';
 import BottomNav from '@/components/BottomNav';
 import CookieBanner from '@/components/CookieBanner';
-import { Newsreader, IBM_Plex_Sans } from 'next/font/google';
+import localFont from 'next/font/local';
 import './globals.css';
 
-// Layout del HTML: `newsreader` = títulos, `plex` = interfaz (variables CSS en globals.css)
-const newsreader = Newsreader({ subsets: ['latin'], variable: '--font-newsreader', display: 'swap' });
-const plex = IBM_Plex_Sans({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-plex', display: 'swap' });
+// Fuentes auto-hospedadas (src/fonts): evita depender de fonts.googleapis en el build
+// `newsreader` = títulos, `plex` = interfaz (variables CSS en globals.css)
+const newsreader = localFont({
+  src: '../fonts/newsreader-latin.woff2',
+  weight: '200 800',
+  variable: '--font-newsreader',
+  display: 'swap',
+});
+const plex = localFont({
+  src: [
+    { path: '../fonts/plex-400.woff2', weight: '400', style: 'normal' },
+    { path: '../fonts/plex-500.woff2', weight: '500', style: 'normal' },
+    { path: '../fonts/plex-600.woff2', weight: '600', style: 'normal' },
+  ],
+  variable: '--font-plex',
+  display: 'swap',
+});
 
 export const metadata: Metadata = {
   title: {
