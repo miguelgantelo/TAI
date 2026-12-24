@@ -103,7 +103,7 @@ export default function EsquemasPage() {
             className="system-card p-6 rounded-lg space-y-4 cursor-pointer group"
           >
             <div className="flex items-center justify-between">
-              <span className="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-black/[0.05] text-zinc-600 border border-black/[0.06]">
+              <span className="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-[var(--color-highlight)] text-black border border-[var(--color-accent)]">
                 {scheme.category}
               </span>
               <ZoomIn className="w-5 h-5 text-zinc-400 group-hover:text-[var(--color-accent)] transition-colors" />

@@ -63,7 +63,7 @@ export default function TermsPage() {
             Aunque nos esforzamos por precisión, no garantizamos que sea completo ni que coincida
             exactamente con los exámenes oficiales de la AGE.
           </p>
-          <p className="text-xs text-gray-600 mt-2">
+          <p className="text-xs text-zinc-600 mt-2">
             [Nota: Incluye aviso que respuestas/explicaciones pueden contener IA generada]
           </p>
         </section>

@@ -56,7 +56,7 @@ export default function DonateWidget() {
   return (
     <div className="space-y-4 p-6 bg-white rounded-lg ">
       <h2 className="text-2xl font-bold">Apóyanos</h2>
-      <p className="text-gray-600">Tu donación nos ayuda a mantener esta plataforma gratuita.</p>
+      <p className="text-zinc-600">Tu donación nos ayuda a mantener esta plataforma gratuita.</p>
 
       <div className="grid grid-cols-3 gap-2">
         {presets.map((preset) => (
@@ -69,7 +69,7 @@ export default function DonateWidget() {
             className={`px-4 py-2 rounded font-semibold transition-all ${
               amount === preset && !custom
                 ? 'bg-[var(--color-accent)] text-white'
-                : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+                : 'bg-zinc-100 text-zinc-700 hover:bg-zinc-200'
             }`}
           >
             {preset}€
@@ -78,7 +78,7 @@ export default function DonateWidget() {
       </div>
 
       <div>
-        <label className="block text-sm font-medium text-gray-700 mb-2">
+        <label className="block text-sm font-medium text-zinc-700 mb-2">
           Cantidad personalizada (€)
         </label>
         <input
@@ -90,7 +90,7 @@ export default function DonateWidget() {
             setAmount(0);
           }}
           placeholder="Ingresa cantidad"
-          className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)]"
+          className="w-full px-3 py-2 border border-zinc-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)]"
         />
       </div>
 
@@ -101,7 +101,7 @@ export default function DonateWidget() {
           disabled={displayAmount < 1 || loading}
           className={`px-6 py-2 rounded font-semibold text-white transition-all ${
             loading || displayAmount < 1
-              ? 'bg-gray-400 cursor-not-allowed'
+              ? 'bg-zinc-400 cursor-not-allowed'
               : 'bg-[var(--color-accent)] hover:bg-[var(--color-accent)]'
           }`}
         >
@@ -109,7 +109,7 @@ export default function DonateWidget() {
         </button>
       </div>
 
-      {error && <p className="text-red-600 text-sm">{error}</p>}
+      {error && <p className="text-[var(--color-bad)] text-sm">{error}</p>}
     </div>
   );
 }

@@ -115,7 +115,7 @@ function TemarioContent() {
                   <div className="hidden sm:block text-xs text-zinc-500 font-medium">
                     {completedInBlock} de {blockTopics.length} completados ({percentBlock}%)
                   </div>
-                  <div className="w-24 h-2 rounded-full bg-black/[0.06] overflow-hidden">
+                  <div className="w-24 h-2 rounded-full bg-[var(--color-highlight)] border border-[var(--color-accent)] overflow-hidden">
                     <div 
                       className="h-full bg-[var(--color-accent)] transition-all duration-300"
                       style={{ width: `${percentBlock}%` }}

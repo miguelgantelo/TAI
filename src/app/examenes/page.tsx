@@ -51,13 +51,13 @@ function ExamenesContent() {
           onClick={() => setSelectedMode('simulacro')}
           className={`p-6 rounded-xl border cursor-pointer transition-all ${
             selectedMode === 'simulacro'
-              ? 'bg-[var(--color-accent)]/15 border-[var(--color-accent)]  shadow-[var(--color-accent)]/10'
+              ? 'bg-[var(--color-highlight)] border-[var(--color-accent)]'
               : 'system-card hover:border-black/[0.12]'
           }`}
         >
           <div className="flex items-start justify-between">
             <div className="space-y-2">
-              <span className="px-3 py-1 rounded-full text-[10px] font-bold   bg-[var(--color-accent)]/20 text-[var(--color-accent)] border border-[var(--color-accent)]/30">
+              <span className="inline-block px-3 py-1 rounded-full text-[10px] font-bold   bg-[var(--color-highlight)] text-black border border-[var(--color-accent)]">
                 Recomendado
               </span>
               <h3 className="text-lg font-bold text-[var(--color-ink)]">Simulacro Oficial TAI</h3>
@@ -76,13 +76,13 @@ function ExamenesContent() {
           onClick={() => setSelectedMode('random')}
           className={`p-6 rounded-xl border cursor-pointer transition-all ${
             selectedMode === 'random'
-              ? 'bg-[var(--color-accent)]/15 border-[var(--color-accent)]  shadow-[var(--color-accent)]/10'
+              ? 'bg-[var(--color-highlight)] border-[var(--color-accent)]'
               : 'system-card hover:border-black/[0.12]'
           }`}
         >
           <div className="flex items-start justify-between">
             <div className="space-y-2">
-              <span className="px-3 py-1 rounded-full text-[10px] font-bold   bg-[var(--color-accent)]/20 text-[var(--color-accent)] border border-[var(--color-accent)]/30">
+              <span className="inline-block px-3 py-1 rounded-full text-[10px] font-bold   bg-[var(--color-highlight)] text-black border border-[var(--color-accent)]">
                 Rápido · 20 Preguntas
               </span>
               <h3 className="text-lg font-bold text-[var(--color-ink)]">Test Aleatorio</h3>
@@ -101,13 +101,13 @@ function ExamenesContent() {
           onClick={() => setSelectedMode('topic')}
           className={`p-6 rounded-xl border cursor-pointer transition-all ${
             selectedMode === 'topic'
-              ? 'bg-[var(--color-accent)]/15 border-[var(--color-accent)]  shadow-[var(--color-accent)]/10'
+              ? 'bg-[var(--color-highlight)] border-[var(--color-accent)]'
               : 'system-card hover:border-black/[0.12]'
           }`}
         >
           <div className="flex items-start justify-between">
             <div className="space-y-2">
-              <span className="px-3 py-1 rounded-full text-[10px] font-bold   bg-[var(--color-accent)]/20 text-[var(--color-accent)] border border-[var(--color-accent)]/30">
+              <span className="inline-block px-3 py-1 rounded-full text-[10px] font-bold   bg-[var(--color-highlight)] text-black border border-[var(--color-accent)]">
                 Por Tema
               </span>
               <h3 className="text-lg font-bold text-[var(--color-ink)]">Test por Tema</h3>
@@ -132,7 +132,7 @@ function ExamenesContent() {
         >
           <div className="flex items-start justify-between">
             <div className="space-y-2">
-              <span className="px-3 py-1 rounded-full text-[10px] font-bold   bg-[var(--color-ink-muted)]/20 text-[var(--color-ink-muted)] border border-[var(--color-ink-muted)]/30">
+              <span className="inline-block px-3 py-1 rounded-full text-[10px] font-bold   bg-[var(--color-ink-muted)]/20 text-[var(--color-ink-muted)] border border-[var(--color-ink-muted)]/30">
                 Repaso Intensivo
               </span>
               <h3 className="text-lg font-bold text-[var(--color-ink)]">Cuaderno de Errores</h3>

@@ -47,27 +47,27 @@ export default function FallosPage() {
           {failedCount !== null && failedCount > 0 ? (
             <Link 
               href="/examenes/test?mode=errors" 
-              className="mt-4 px-6 py-3 rounded-xl bg-[var(--color-paper)]0 hover:bg-[var(--color-accent)] text-white font-bold text-sm shadow-sm transition-all flex items-center gap-2"
+              className="mt-4 px-6 py-3 rounded-xl bg-[var(--color-accent)] hover:bg-[var(--color-accent-hover)] text-white font-bold text-sm shadow-sm transition-all flex items-center gap-2"
             >
               <span>Repasar Fallos Ahora</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           ) : (
-            <div className="mt-4 px-6 py-3 rounded-xl bg-[var(--color-paper)]0/20 text-[var(--color-accent)] font-bold text-sm opacity-50 cursor-not-allowed">
+            <div className="mt-4 px-6 py-3 rounded-xl bg-black/[0.06] text-[var(--color-accent)] font-bold text-sm opacity-50 cursor-not-allowed">
               No hay fallos pendientes
             </div>
           )}
         </div>
 
-        <div className="system-card p-8 rounded-xl border border-green-200 bg-green-50/50 flex flex-col items-center justify-center text-center space-y-4">
-          <div className="w-16 h-16 rounded-full bg-green-100 text-green-500 flex items-center justify-center">
+        <div className="system-card p-8 rounded-xl border border-[var(--color-ok)]/30 bg-[var(--color-ok)]/5 flex flex-col items-center justify-center text-center space-y-4">
+          <div className="w-16 h-16 rounded-full bg-[var(--color-ok)]/10 text-[var(--color-ok)] flex items-center justify-center">
             <CheckCircle2 className="w-8 h-8" />
           </div>
           <div>
-            <h2 className="text-4xl font-black text-green-600">{resolvedCount === null ? '...' : resolvedCount}</h2>
-            <p className="text-green-800/60 font-semibold text-sm   mt-1">Fallos Superados</p>
+            <h2 className="text-4xl font-black text-[var(--color-ok)]">{resolvedCount === null ? '...' : resolvedCount}</h2>
+            <p className="text-[var(--color-ok)] font-semibold text-sm   mt-1">Fallos Superados</p>
           </div>
-          <p className="text-xs text-green-700/60 mt-4 max-w-xs">
+          <p className="text-xs text-[var(--color-ok)] mt-4 max-w-xs">
             Preguntas que fallaste en el pasado pero que has logrado acertar en repasos posteriores.
           </p>
         </div>

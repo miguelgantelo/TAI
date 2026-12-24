@@ -357,7 +357,7 @@ function TestExecutionContent() {
         {!isFinished && (
           <button
             onClick={finishTest}
-            className="px-3 md:px-4 py-1.5 rounded-xl bg-[var(--color-ok)] hover:bg-[var(--color-ok)] text-white text-xs font-bold shadow-sm transition-all"
+            className="px-3 md:px-4 py-1.5 rounded-xl bg-[var(--color-accent)] hover:bg-[var(--color-accent-hover)] text-white text-xs font-bold shadow-sm transition-all"
           >
             Finalizar
           </button>
@@ -393,7 +393,7 @@ function TestExecutionContent() {
             {/* Question Meta Header */}
             <div className="flex items-center justify-between border-b border-black/[0.06] pb-4">
               <div className="flex items-center gap-3 flex-wrap">
-                <span className="px-3 py-1 rounded-full text-xs font-bold bg-[var(--color-accent)]/10 text-[var(--color-accent)]">
+                <span className="px-3 py-1 rounded-full text-xs font-bold bg-[var(--color-highlight)] text-black border border-[var(--color-accent)]">
                   Pregunta {currentIndex + 1} de {questions.length}
                 </span>
                 <span className="text-xs text-zinc-500 line-clamp-1 max-w-[200px] sm:max-w-full" title={currentQ.block}>{currentQ.block}</span>
@@ -428,7 +428,7 @@ function TestExecutionContent() {
                       onClick={() => selectAnswer(optIdx)}
                       className={`w-full p-4 rounded-lg border text-left text-sm md:text-base font-medium transition-all flex items-center justify-between ${
                         isSelected
-                          ? 'bg-[var(--color-accent)]/10 border-[var(--color-accent)] text-[var(--color-accent)] font-semibold ring-1 ring-[var(--color-accent)]/20'
+                          ? 'bg-[var(--color-highlight)] border-[var(--color-accent)] text-black font-semibold ring-1 ring-[var(--color-accent)]'
                           : 'bg-white border-black/[0.08] text-zinc-800 hover:bg-zinc-50 active:bg-zinc-100'
                       }`}
                     >

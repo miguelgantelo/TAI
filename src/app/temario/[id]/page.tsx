@@ -224,8 +224,8 @@ export default function TopicDetailPage() {
   if (isAuthError) {
     return (
       <div className="flex flex-col items-center justify-center py-20 text-center space-y-6">
-        <div className="w-20 h-20 bg-[var(--color-bad)]/10 rounded-full flex items-center justify-center">
-          <LogIn className="w-10 h-10 text-[var(--color-bad)]" />
+        <div className="w-20 h-20 bg-[var(--color-highlight)] rounded-full flex items-center justify-center">
+          <LogIn className="w-10 h-10 text-[var(--color-accent)]" />
         </div>
         <div>
           <h2 className="text-2xl font-bold text-[var(--color-ink)]">Inicia sesión para continuar</h2>
@@ -248,9 +248,9 @@ export default function TopicDetailPage() {
   return (
     <div className="space-y-6 max-w-4xl mx-auto pb-12">
       {/* ── Reading Progress Bar ─────────────────────────────────────── */}
-      <div className="fixed top-0 left-0 right-0 h-1 z-50 bg-black/[0.05]">
+      <div className="fixed top-0 left-0 right-0 h-1 z-[60] bg-[var(--color-accent)]">
         <div
-          className="h-full bg-[var(--color-accent)] transition-all duration-150"
+          className="h-full bg-[var(--color-highlight)] transition-all duration-150"
           style={{ width: `${readProgress}%` }}
         />
       </div>
@@ -399,7 +399,7 @@ export default function TopicDetailPage() {
                   </button>
                   <button
                     onClick={() => removeBookmark(bm.id)}
-                    className="opacity-0 group-hover:opacity-100 text-zinc-300 hover:text-red-400 transition-all p-1"
+                    className="opacity-0 group-hover:opacity-100 text-zinc-300 hover:text-[var(--color-bad)] transition-all p-1"
                   >
                     <Trash2 className="w-3.5 h-3.5" />
                   </button>
@@ -510,7 +510,7 @@ export default function TopicDetailPage() {
             </div>
             {/* Progress indicator */}
             <div className="ml-auto flex items-center gap-2">
-              <div className="w-20 h-1.5 bg-black/[0.06] rounded-full overflow-hidden">
+              <div className="w-20 h-2 bg-[var(--color-highlight)] border border-[var(--color-accent)] rounded-full overflow-hidden">
                 <div
                   className="h-full bg-[var(--color-accent)] rounded-full transition-all"
                   style={{ width: `${readProgress}%` }}

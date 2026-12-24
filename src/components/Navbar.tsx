@@ -73,28 +73,26 @@ export default function Navbar() {
   }
 
   return (
-    <header className="sticky top-0 z-50 glass-panel border-b border-black/[0.08] px-4 lg:px-8 py-2.5">
+    <header className="sticky top-0 z-50 glass-panel px-4 lg:px-8 py-2.5">
       <div className="max-w-6xl mx-auto flex items-center justify-between">
         {/* Brand Logo */}
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="w-9 h-9 rounded-full bg-white flex items-center justify-center  shadow-[var(--color-accent)]/20 group-hover:scale-105 transition-transform duration-200 overflow-hidden">
-            <img src="/logo.png" alt="TAI Oposición Logo" className="w-full h-full object-cover" />
-          </div>
+          <img src="/logo.svg" alt="" width={62} height={40} className="h-10 w-auto rounded-lg bg-white px-1.5 py-1 group-hover:scale-105 transition-transform duration-200" />
           <div>
-            <div className="font-extrabold text-sm tracking-tight text-[var(--color-ink)] flex items-center gap-1.5">
+            <div className="font-extrabold text-sm tracking-tight text-white flex items-center gap-1.5">
               <span>TAI Oposición</span>
-              <span className="text-[9px] px-1.5 py-0.5 rounded-full bg-[var(--color-accent)]/10 text-[var(--color-accent)] font-bold  ">
+              <span className="text-[9px] px-1.5 py-0.5 rounded-full bg-[var(--color-highlight)] text-black font-bold">
                 AGE
               </span>
             </div>
-            <div className="text-[10px] text-zinc-500 font-medium">
+            <div className="text-[10px] text-white/80 font-medium">
               Preparación 2026
             </div>
           </div>
         </Link>
 
         {/* Desktop Navigation Links */}
-        <nav className="hidden md:flex items-center gap-1 bg-black/[0.04] p-1 rounded-xl">
+        <nav className="hidden xl:flex items-center gap-1 bg-white/10 p-1 rounded-xl">
           {navItems.map((item) => {
             const Icon = item.icon;
             const isActive = pathname === item.href || (item.href !== '/' && pathname.startsWith(item.href));
@@ -104,11 +102,11 @@ export default function Navbar() {
                 href={item.href}
                 className={`flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all duration-200 ${
                   isActive
-                    ? 'bg-white text-[var(--color-accent)] shadow-sm font-bold'
-                    : 'text-zinc-600 hover:text-[var(--color-ink)] hover:bg-white/50'
+                    ? 'bg-[var(--color-highlight)] text-black font-bold'
+                    : 'text-white hover:bg-white/15'
                 }`}
               >
-                <Icon className={`w-3.5 h-3.5 ${isActive ? 'text-[var(--color-accent)]' : 'text-zinc-400'}`} />
+                <Icon className={`w-3.5 h-3.5 ${isActive ? 'text-black' : 'text-white/80'}`} />
                 {item.label}
               </Link>
             );
@@ -120,7 +118,7 @@ export default function Navbar() {
           {isInstallable && (
             <button
               onClick={handleInstallClick}
-              className="hidden sm:flex items-center gap-2 bg-[var(--color-accent)] hover:bg-[var(--color-accent-hover)] text-white text-xs font-semibold px-3.5 py-1.5 rounded-xl shadow-sm transition-all duration-200 active:scale-95"
+              className="hidden sm:flex items-center gap-2 bg-[var(--color-highlight)] hover:bg-white text-black text-xs font-semibold px-3.5 py-1.5 rounded-xl shadow-sm transition-all duration-200 active:scale-95"
               title="Instalar aplicación"
             >
               <Download className="w-3.5 h-3.5" />
@@ -130,8 +128,10 @@ export default function Navbar() {
 
           {/* Mobile Menu Button */}
           <button 
-            className="md:hidden p-2 bg-black/[0.04] text-[var(--color-ink)] rounded-xl hover:bg-black/[0.08] transition-colors"
+            className="xl:hidden p-2 bg-white/10 text-white rounded-xl hover:bg-white/20 transition-colors"
             onClick={() => setMobileOpen(!mobileOpen)}
+            aria-label={mobileOpen ? 'Cerrar menú' : 'Abrir menú'}
+            aria-expanded={mobileOpen}
           >
             {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
@@ -140,7 +140,7 @@ export default function Navbar() {
 
       {/* Mobile Navigation Menu */}
       {mobileOpen && (
-        <nav className="md:hidden mt-4 bg-white/90 backdrop-blur-xl border border-black/[0.08] rounded-lg p-2  flex flex-col gap-1">
+        <nav className="xl:hidden mt-4 bg-white border border-black/[0.08] rounded-lg p-2  flex flex-col gap-1">
           {navItems.map((item) => {
             const Icon = item.icon;
             const isActive = pathname === item.href || (item.href !== '/' && pathname.startsWith(item.href));
@@ -151,11 +151,11 @@ export default function Navbar() {
                 onClick={() => setMobileOpen(false)}
                 className={`flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-semibold transition-all duration-200 ${
                   isActive
-                    ? 'bg-[var(--color-accent)]/10 text-[var(--color-accent)]'
+                    ? 'bg-[var(--color-highlight)] text-black'
                     : 'text-zinc-600 hover:bg-black/[0.04] hover:text-[var(--color-ink)]'
                 }`}
               >
-                <Icon className={`w-5 h-5 ${isActive ? 'text-[var(--color-accent)]' : 'text-zinc-400'}`} />
+                <Icon className={`w-5 h-5 ${isActive ? 'text-black' : 'text-zinc-400'}`} />
                 {item.label}
               </Link>
             );

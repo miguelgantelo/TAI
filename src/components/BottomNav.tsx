@@ -20,7 +20,7 @@ export default function BottomNav() {
 
   return (
     <nav
-      className="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-xl border-t border-black/[0.08] pb-[env(safe-area-inset-bottom)]"
+      className="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-[var(--color-accent)] pb-[env(safe-area-inset-bottom)]"
       aria-label="Navegación principal"
     >
       <div className="flex items-center justify-around px-2 py-2">
@@ -33,12 +33,12 @@ export default function BottomNav() {
               key={item.href}
               href={item.href}
               className={`flex flex-col items-center justify-center w-full py-1 gap-0.5 transition-all ${
-                isActive ? 'text-[var(--color-accent)]' : 'text-zinc-400 hover:text-zinc-600'
+                isActive ? 'text-[var(--color-highlight)]' : 'text-white/80 hover:text-white'
               }`}
               aria-current={isActive ? 'page' : undefined}
             >
-              <Icon className={`w-6 h-6 ${isActive ? 'fill-[var(--color-accent)]/10' : ''}`} />
-              <span className={`text-[10px] font-semibold ${isActive ? 'text-[var(--color-accent)]' : 'text-zinc-500'}`}>
+              <Icon className={`w-6 h-6`} />
+              <span className={`text-[10px] font-semibold`}>
                 {item.label}
               </span>
             </Link>

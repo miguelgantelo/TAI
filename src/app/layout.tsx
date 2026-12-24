@@ -78,7 +78,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: 'var(--color-paper)',
+  themeColor: '#12354e',
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,
@@ -93,9 +93,9 @@ export default function RootLayout({
   return (
     <html lang="es" className={`light ${newsreader.variable} ${plex.variable}`}>
       <head>
-        <link rel="apple-touch-icon" href="/icons/icon-192x192.png" />
+        <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
       </head>
-      <body className="bg-[var(--color-paper)] text-[var(--color-ink)] antialiased min-h-screen flex flex-col selection:bg-[var(--color-accent)] selection:text-white md:pb-0 pb-16">
+      <body className="bg-[var(--color-paper)] text-[var(--color-ink)] antialiased min-h-screen flex flex-col selection:bg-[var(--color-highlight)] selection:text-black md:pb-0 pb-16">
         <Navbar />
         <DonationBanner />
 

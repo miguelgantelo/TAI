@@ -17,7 +17,7 @@ export default function DonatePage() {
           </p>
         </div>
 
-        <Suspense fallback={<div className="h-96 bg-gray-100 rounded-lg animate-pulse" />}>
+        <Suspense fallback={<div className="h-96 bg-zinc-100 rounded-lg animate-pulse" />}>
           <DonateWidget />
         </Suspense>
 

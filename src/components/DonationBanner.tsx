@@ -5,13 +5,13 @@ import { Heart } from 'lucide-react';
 
 export default function DonationBanner() {
   return (
-    <div className="bg-[var(--color-accent)]/5 border-b border-[var(--color-accent)]/20 px-4 lg:px-8 py-3">
+    <div className="bg-[var(--color-highlight)] px-4 lg:px-8 py-3">
       <div className="max-w-6xl mx-auto flex items-center justify-between">
         <div className="flex items-center gap-3">
           <Heart className="w-4 h-4 text-[var(--color-accent)] fill-[var(--color-accent)]" />
           <p className="text-sm text-[var(--color-ink)] font-medium">
             TAI Oposición es <span className="font-bold">100% gratuito</span>.
-            <span className="text-zinc-600 ml-1">Si te ha sido útil, considera hacer una donación.</span>
+            <span className="ml-1">Si te ha sido útil, considera hacer una donación.</span>
           </p>
         </div>
         <Link

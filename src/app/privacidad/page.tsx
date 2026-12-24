@@ -76,7 +76,7 @@ export default function PrivacyPage() {
               <strong>Mecanismos de Seguridad:</strong> cifrado en tránsito (HTTPS), control de acceso
             </li>
           </ul>
-          <p className="text-xs text-gray-600 mt-2">
+          <p className="text-xs text-zinc-600 mt-2">
             [COMPLETAR: Verificar DPA con proveedores (Vercel, Stripe, Groq) antes del lanzamiento]
           </p>
         </section>

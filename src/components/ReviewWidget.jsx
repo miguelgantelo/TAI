@@ -141,7 +141,7 @@ export default function ReviewWidget() {
                     value={comment}
                     onChange={(e) => setComment(e.target.value)}
                     placeholder="Cuéntanos qué te parece..."
-                    className="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)] resize-none"
+                    className="w-full px-3 py-2 border border-zinc-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)] resize-none"
                     rows="3"
                   />
                 </div>
@@ -151,7 +151,7 @@ export default function ReviewWidget() {
                   disabled={loading || rating === 0}
                   className={`w-full py-2 rounded-lg text-white text-sm font-semibold flex items-center justify-center gap-2 transition-all ${
                     loading || rating === 0
-                      ? 'bg-gray-400 cursor-not-allowed'
+                      ? 'bg-zinc-400 cursor-not-allowed'
                       : 'bg-[var(--color-accent)] hover:bg-[var(--color-accent-hover)]'
                   }`}
                 >

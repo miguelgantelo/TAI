@@ -126,8 +126,8 @@ export default function FlashcardsPage() {
   if (isAuthError) {
     return (
       <div className="flex flex-col items-center justify-center py-20 text-center space-y-6">
-        <div className="w-20 h-20 bg-[var(--color-bad)]/10 rounded-full flex items-center justify-center">
-          <LogIn className="w-10 h-10 text-[var(--color-bad)]" />
+        <div className="w-20 h-20 bg-[var(--color-highlight)] rounded-full flex items-center justify-center">
+          <LogIn className="w-10 h-10 text-[var(--color-accent)]" />
         </div>
         <div>
           <h2 className="text-2xl font-bold text-[var(--color-ink)]">Inicia sesión para continuar</h2>
@@ -163,7 +163,7 @@ export default function FlashcardsPage() {
           <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[var(--color-paper)] text-[var(--color-accent)]">
             <span>Repaso: {stats.review}</span>
           </div>
-          <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-green-50 text-green-600">
+          <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[var(--color-ok)]/5 text-[var(--color-ok)]">
             <span>Completadas: {stats.done}</span>
           </div>
         </div>
@@ -171,8 +171,8 @@ export default function FlashcardsPage() {
 
       {isComplete ? (
         <div className="system-card p-12 rounded-xl text-center space-y-4">
-          <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
-            <CheckCircle className="w-10 h-10 text-green-500" />
+          <div className="w-20 h-20 bg-[var(--color-ok)]/10 rounded-full flex items-center justify-center mx-auto mb-6">
+            <CheckCircle className="w-10 h-10 text-[var(--color-ok)]" />
           </div>
           <h2 className="text-2xl font-bold text-[var(--color-ink)]">¡Todo al día!</h2>
           <p className="text-zinc-500">Has repasado todas las tarjetas programadas para hoy. Vuelve mañana para continuar consolidando tu memoria.</p>

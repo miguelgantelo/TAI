@@ -1,7 +1,7 @@
 // TAI Oposición Service Worker
 // Cache-first for static assets, network-first for API calls
 
-const CACHE_NAME = 'tai-oposicion-v1';
+const CACHE_NAME = 'tai-oposicion-v2';
 const STATIC_ASSETS = [
   '/',
   '/temario',
@@ -10,7 +10,7 @@ const STATIC_ASSETS = [
   '/esquemas',
   '/estadisticas',
   '/manifest.json',
-  '/logo.png',
+  '/logo.svg',
   '/icons/icon-192x192.png',
   '/icons/icon-512x512.png',
 ];

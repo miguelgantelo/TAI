@@ -17,15 +17,30 @@
   --font-serif: var(--font-newsreader), Georgia, serif;
   --font-sans: var(--font-plex), system-ui, sans-serif;
 
-  --color-paper: #f4f4f1;
+  /* Paleta: Sanzo Wada, combinación 60 (Dark Tyrian Blue + Pale Lemon Yellow), con blanco y negro.
+     ok/bad quedan fuera de la paleta: solo indican acierto y fallo. */
+  --color-paper: #ffffff;
   --color-surface: #ffffff;
-  --color-ink: #17191c;
-  --color-ink-muted: #5b5f66;
-  --color-rule: #d8d7d1;
-  --color-accent: #1f3a5f;
-  --color-accent-hover: #15294a;
+  --color-ink: #000000;
+  --color-ink-muted: #595959;
+  --color-rule: #d9d9d9;
+  --color-accent: #12354e;
+  --color-accent-hover: #0c2536;
+  --color-highlight: #ffefae;
   --color-ok: #2e6b45;
   --color-bad: #9b2d20;
+
+  /* Grises neutros (negro rebajado), en lugar del zinc azulado de Tailwind */
+  --color-zinc-50: #fafafa;
+  --color-zinc-100: #f4f4f4;
+  --color-zinc-200: #e6e6e6;
+  --color-zinc-300: #cfcfcf;
+  --color-zinc-400: #737373;
+  --color-zinc-500: #666666;
+  --color-zinc-600: #525252;
+  --color-zinc-700: #3d3d3d;
+  --color-zinc-800: #262626;
+  --color-zinc-900: #111111;
 }
 
 body {
@@ -53,8 +68,11 @@ h3 {
 
 /* Barra superior: sólida, sin desenfoque */
 .glass-panel {
-  background: var(--color-surface);
-  border-bottom: 1px solid var(--color-rule);
+  background: var(--color-accent);
+}
+
+.glass-panel :focus-visible {
+  outline-color: var(--color-highlight);
 }
 
 /* Superficie plana delimitada por filete */
@@ -113,12 +131,12 @@ h3 {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(23, 25, 28, 0.18);
+  background: rgba(0, 0, 0, 0.18);
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(23, 25, 28, 0.32);
+  background: rgba(0, 0, 0, 0.32);
 }
 
 /* Tarjeta de estudio (flashcards) */
