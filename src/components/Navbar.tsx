@@ -73,11 +73,11 @@ export default function Navbar() {
   }
 
   return (
-    <header className="sticky top-0 z-50 glass-panel px-4 lg:px-8 py-2.5">
+    <header className="sticky top-0 z-50 glass-panel px-4 lg:px-8 py-1.5">
       <div className="max-w-6xl mx-auto flex items-center justify-between">
         {/* Brand Logo */}
         <Link href="/" className="flex shrink-0 items-center gap-3 group">
-          <img src="/logo.svg" alt="" width={62} height={40} className="h-10 w-auto rounded-lg bg-white px-1.5 py-1 group-hover:scale-105 transition-transform duration-200" />
+          <img src="/logo-navbar.svg" alt="" width={86} height={56} className="h-14 w-auto group-hover:scale-105 transition-transform duration-200" />
           <div>
             <div className="font-extrabold text-sm tracking-tight text-white">TAI Oposición</div>
             <div className="text-[10px] text-white/80 font-medium">
