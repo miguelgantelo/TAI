@@ -59,7 +59,7 @@ export default function Navbar() {
     { href: '/donate', label: 'Donar', icon: GraduationCap },
     {
       href: session ? '/perfil' : '/login',
-      label: session?.user?.name ? session.user.name : (session ? 'Perfil' : 'Acceder'),
+      label: session ? session.user.name?.trim().split(/\s+/)[0] || 'Perfil' : 'Acceder',
       icon: User
     },
   ];
@@ -76,15 +76,10 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 glass-panel px-4 lg:px-8 py-2.5">
       <div className="max-w-6xl mx-auto flex items-center justify-between">
         {/* Brand Logo */}
-        <Link href="/" className="flex items-center gap-3 group">
+        <Link href="/" className="flex shrink-0 items-center gap-3 group">
           <img src="/logo.svg" alt="" width={62} height={40} className="h-10 w-auto rounded-lg bg-white px-1.5 py-1 group-hover:scale-105 transition-transform duration-200" />
           <div>
-            <div className="font-extrabold text-sm tracking-tight text-white flex items-center gap-1.5">
-              <span>TAI Oposición</span>
-              <span className="text-[9px] px-1.5 py-0.5 rounded-full bg-[var(--color-highlight)] text-black font-bold">
-                AGE
-              </span>
-            </div>
+            <div className="font-extrabold text-sm tracking-tight text-white">TAI Oposición</div>
             <div className="text-[10px] text-white/80 font-medium">
               Preparación 2026
             </div>
@@ -100,14 +95,14 @@ export default function Navbar() {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all duration-200 ${
+                className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition-all duration-200 ${
                   isActive
                     ? 'bg-[var(--color-highlight)] text-black font-bold'
                     : 'text-white hover:bg-white/15'
                 }`}
               >
-                <Icon className={`w-3.5 h-3.5 ${isActive ? 'text-black' : 'text-white/80'}`} />
-                {item.label}
+                <Icon className={`w-3.5 h-3.5 shrink-0 ${isActive ? 'text-black' : 'text-white/80'}`} />
+                <span className="max-w-20 truncate">{item.label}</span>
               </Link>
             );
           })}
@@ -120,9 +115,10 @@ export default function Navbar() {
               onClick={handleInstallClick}
               className="hidden sm:flex items-center gap-2 bg-[var(--color-highlight)] hover:bg-white text-black text-xs font-semibold px-3.5 py-1.5 rounded-xl shadow-sm transition-all duration-200 active:scale-95"
               title="Instalar aplicación"
+              aria-label="Instalar aplicación"
             >
               <Download className="w-3.5 h-3.5" />
-              <span>Instalar App</span>
+              <span className="xl:hidden">Instalar App</span>
             </button>
           )}
 
