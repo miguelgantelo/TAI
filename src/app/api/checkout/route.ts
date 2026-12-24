@@ -1,15 +1,17 @@
 import { NextRequest, NextResponse } from 'next/server';
 import Stripe from 'stripe';
 
+const MIN_AMOUNT_CENTS = 100;
+const MAX_AMOUNT_CENTS = 50000;
 
 export async function POST(req: NextRequest) {
   try {
     const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!);
     const { amount } = await req.json();
 
-    if (!amount || amount < 100) {
+    if (!Number.isInteger(amount) || amount < MIN_AMOUNT_CENTS || amount > MAX_AMOUNT_CENTS) {
       return NextResponse.json(
-        { error: 'Amount must be at least €1' },
+        { error: 'El importe debe estar entre 1 € y 500 €' },
         { status: 400 }
       );
     }
@@ -36,7 +38,7 @@ export async function POST(req: NextRequest) {
   } catch (error: any) {
     console.error('Checkout error:', error);
     return NextResponse.json(
-      { error: error.message },
+      { error: 'No se pudo iniciar el pago. Inténtalo de nuevo.' },
       { status: 500 }
     );
   }

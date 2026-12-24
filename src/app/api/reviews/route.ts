@@ -3,15 +3,20 @@ import { Pool } from 'pg';
 
 const pool = new Pool({
   connectionString: process.env.DATABASE_URL,
-  ssl: { rejectUnauthorized: false },
+  ssl: { rejectUnauthorized: true },
 });
+
+const MAX_COMMENT_LENGTH = 1000;
 
 export async function POST(req: NextRequest) {
   try {
     const { rating, comment } = await req.json();
 
-    if (!rating || rating < 1 || rating > 5) {
+    if (!Number.isInteger(rating) || rating < 1 || rating > 5) {
       return NextResponse.json({ error: 'Invalid rating' }, { status: 400 });
+    }
+    if (comment !== undefined && (typeof comment !== 'string' || comment.length > MAX_COMMENT_LENGTH)) {
+      return NextResponse.json({ error: 'Invalid comment' }, { status: 400 });
     }
 
     const query = `
@@ -22,8 +27,6 @@ export async function POST(req: NextRequest) {
 
     const result = await pool.query(query, [rating, comment || '']);
     const review = result.rows[0];
-
-    console.log('New review:', review);
 
     // Notifica a Telegram
     const botToken = process.env.TELEGRAM_BOT_TOKEN;
@@ -41,7 +44,7 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ success: true, id: review.id });
   } catch (error: any) {
     console.error('Review error:', error);
-    return NextResponse.json({ error: error.message }, { status: 500 });
+    return NextResponse.json({ error: 'No se pudo guardar la reseña' }, { status: 500 });
   }
 }
 
@@ -56,6 +59,7 @@ export async function GET() {
     const result = await pool.query(query);
     return NextResponse.json(result.rows);
   } catch (error: any) {
-    return NextResponse.json({ error: error.message }, { status: 500 });
+    console.error('Reviews GET error:', error);
+    return NextResponse.json({ error: 'No se pudieron cargar las reseñas' }, { status: 500 });
   }
 }

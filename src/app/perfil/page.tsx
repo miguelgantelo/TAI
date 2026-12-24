@@ -16,7 +16,7 @@ export default async function PerfilPage() {
   }
 
   const user = session.user;
-  const isAdmin = user.email === process.env.ADMIN_EMAIL;
+  const isAdmin = user.role === 'admin';
   
   let globalStats = null;
   

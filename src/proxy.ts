@@ -25,9 +25,8 @@ export default async function proxy(request: NextRequest) {
       return NextResponse.redirect(new URL('/login', request.url));
     }
   } catch (e) {
-    // If fetch fails (e.g. build time), let it pass or redirect to login?
-    // Redirecting might be safer, but could break things if origin is wrong.
     console.error("Proxy auth check error:", e);
+    return NextResponse.redirect(new URL('/login', request.url));
   }
 
   return NextResponse.next();
