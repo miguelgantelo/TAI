@@ -7,11 +7,9 @@ export default function PrivacyPage() {
         <section>
           <h2 className="text-xl font-semibold mt-6 mb-3">1. Responsable del Tratamiento</h2>
           <p>
-            [COMPLETAR: Nombre de la persona/entidad responsable]
+            Leon Carpe Studios
             <br />
-            [COMPLETAR: Domicilio completo]
-            <br />
-            [COMPLETAR: Email de contacto]
+            Email: <a href="mailto:info@leoncarpe.com" className="text-[var(--color-accent)] underline">info@leoncarpe.com</a>
           </p>
         </section>
 
@@ -76,9 +74,6 @@ export default function PrivacyPage() {
               <strong>Mecanismos de Seguridad:</strong> cifrado en tránsito (HTTPS), control de acceso
             </li>
           </ul>
-          <p className="text-xs text-zinc-600 mt-2">
-            [COMPLETAR: Verificar DPA con proveedores (Vercel, Stripe, Groq) antes del lanzamiento]
-          </p>
         </section>
 
         <section>
@@ -92,7 +87,7 @@ export default function PrivacyPage() {
             <li><strong>Revocación de Consentimiento:</strong> retirar consentimiento en cualquier momento</li>
           </ul>
           <p className="mt-2">
-            Contacta a: [COMPLETAR: Email de contacto para ejercer derechos]
+            Contacta a: <a href="mailto:info@leoncarpe.com" className="text-[var(--color-accent)] underline">info@leoncarpe.com</a>
           </p>
         </section>
 
@@ -130,9 +125,7 @@ export default function PrivacyPage() {
           <p>
             Para preguntas sobre privacidad:
             <br />
-            Email: [COMPLETAR]
-            <br />
-            Dirección: [COMPLETAR]
+            Email: <a href="mailto:info@leoncarpe.com" className="text-[var(--color-accent)] underline">info@leoncarpe.com</a>
           </p>
         </section>
 

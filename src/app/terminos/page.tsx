@@ -112,7 +112,6 @@ export default function TermsPage() {
           <h2 className="text-xl font-semibold mt-6 mb-3">11. Ley Aplicable</h2>
           <p>
             Estos términos se rigen por las leyes de España.
-            [COMPLETAR: Jurisdicción específica si es necesario]
           </p>
         </section>
 
@@ -121,7 +120,7 @@ export default function TermsPage() {
           <p>
             Para cuestiones legales o términos:
             <br />
-            Email: [COMPLETAR]
+            Email: <a href="mailto:info@leoncarpe.com" className="text-[var(--color-accent)] underline">info@leoncarpe.com</a>
           </p>
         </section>
 
