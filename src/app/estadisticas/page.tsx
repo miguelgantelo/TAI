@@ -146,7 +146,7 @@ export default function EstadisticasPage() {
               <PolarAngleAxis dataKey="subject" tick={{ fill: 'var(--color-ink)', fontSize: 12, fontWeight: 600 }} />
               <PolarRadiusAxis angle={30} domain={[0, 'dataMax']} tick={false} axisLine={false} />
               <Tooltip formatter={(value: any) => [`${value} Fallos`, 'Acumulados']} />
-              <Radar name="Fallos" dataKey="fallos" stroke="var(--color-accent)" fill="var(--color-accent)" fillOpacity={0.4} />
+              <Radar name="Fallos" dataKey="fallos" isAnimationActive={false} stroke="var(--color-accent)" fill="var(--color-accent)" fillOpacity={0.4} />
             </RadarChart>
           </ResponsiveContainer>
         </div>

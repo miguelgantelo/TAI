@@ -72,10 +72,16 @@ export default function NativeTopicRenderer({ content }: NativeTopicRendererProp
           ),
           h3: ({ children }) => (
             <h3 className="text-base font-bold text-[var(--color-ink)] tracking-tight mt-6 mb-3 flex items-center gap-2">
-              <span className="w-1.5 h-1.5 rounded-full bg-zinc-400" />
-              {children}
+              <span className="shrink-0 w-1.5 h-1.5 rounded-full bg-zinc-400" />
+              <span>{children}</span>
             </h3>
           ),
+          h4: ({ children }) => (
+            <h4 className="font-display text-sm font-bold text-[var(--color-accent)] mt-5 mb-2">
+              {children}
+            </h4>
+          ),
+          hr: () => <hr className="my-6 border-[var(--color-rule)]" />,
           p: ({ children }) => (
             <p className="text-sm text-zinc-700 leading-relaxed my-3 font-normal">
               {children}
@@ -90,19 +96,18 @@ export default function NativeTopicRenderer({ content }: NativeTopicRendererProp
             </div>
           ),
           ul: ({ children }) => (
-            <ul className="my-3 space-y-2 pl-1">
+            <ul className="my-3 space-y-2 pl-5 list-disc marker:text-[var(--color-accent)]">
               {children}
             </ul>
           ),
-          ol: ({ children }) => (
-            <ol className="my-3 space-y-2 pl-1 list-decimal list-inside text-sm text-zinc-700">
+          ol: ({ children, start }) => (
+            <ol start={start} className="my-3 space-y-2 pl-6 list-decimal text-sm text-zinc-700 marker:font-bold marker:text-[var(--color-accent)]">
               {children}
             </ol>
           ),
           li: ({ children }) => (
-            <li className="text-sm text-zinc-700 flex items-start gap-2.5 leading-relaxed">
-              <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-accent)] shrink-0 mt-2" />
-              <span>{children}</span>
+            <li className="text-sm text-zinc-700 pl-1 leading-relaxed">
+              {children}
             </li>
           ),
           table: ({ children }) => (

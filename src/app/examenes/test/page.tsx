@@ -324,7 +324,7 @@ function TestExecutionContent() {
           className="inline-flex items-center gap-1 md:gap-2 text-xs font-semibold text-zinc-500 hover:text-[var(--color-ink)] transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
-          <span className="hidden sm:inline">Salir</span>
+          <span className="sr-only sm:not-sr-only">Salir</span>
         </button>
 
         {/* Timer & Pause */}
@@ -350,7 +350,7 @@ function TestExecutionContent() {
             className="md:hidden flex items-center gap-1 px-3 py-1.5 rounded-xl bg-black/[0.04] text-zinc-700 text-xs font-semibold"
           >
             <Grid className="w-4 h-4" />
-            <span>Mapa</span>
+            <span className="sr-only sm:not-sr-only">Mapa</span>
           </button>
         )}
 

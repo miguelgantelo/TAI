@@ -6,6 +6,9 @@ import flashcardsData from '@/data/flashcards.json';
 import { getFlashcardProgress, saveFlashcardProgress, SM2Progress } from './actions';
 import { useRouter } from 'next/navigation';
 
+// A partir de esta longitud, el texto va más pequeño y alineado a la izquierda
+const LONG_CARD_CHARS = 180;
+
 export default function FlashcardsPage() {
   const router = useRouter();
   const [dueCards, setDueCards] = useState<any[]>([]);
@@ -190,13 +193,13 @@ export default function FlashcardsPage() {
             onClick={() => setIsFlipped(!isFlipped)}
             className="w-full min-h-[350px] cursor-pointer perspective-1000"
           >
-            <div className={`relative w-full min-h-[350px] rounded-xl transition-transform duration-500 transform-style-3d shadow-sm ${
+            <div className={`grid w-full min-h-[350px] rounded-xl transition-transform duration-500 transform-style-3d shadow-sm ${
               isFlipped ? 'rotate-y-180' : ''
             }`}>
               {/* Front Face */}
-              <div className="absolute inset-0 bg-white p-8 rounded-xl border border-black/[0.08] flex flex-col justify-between backface-hidden">
+              <div className="[grid-area:1/1] min-w-0 bg-white p-6 md:p-8 rounded-xl border border-black/[0.08] flex flex-col justify-between backface-hidden">
                 <div className="text-xs text-[var(--color-accent)] font-bold  ">Pregunta</div>
-                <div className="text-xl md:text-2xl font-bold text-[var(--color-ink)] text-center py-8 leading-relaxed">
+                <div className={`${dueCards[currentIndex].front.length > LONG_CARD_CHARS ? 'text-base md:text-lg' : 'text-xl md:text-2xl text-center'} font-bold text-[var(--color-ink)] py-8 leading-relaxed`}>
                   {dueCards[currentIndex].front}
                 </div>
                 <div className="text-center text-xs text-zinc-400 flex items-center justify-center gap-2">
@@ -206,10 +209,10 @@ export default function FlashcardsPage() {
               </div>
 
               {/* Back Face */}
-              <div className="absolute inset-0 bg-[var(--color-paper)] p-8 rounded-xl border border-[var(--color-accent)]/30 flex flex-col justify-between backface-hidden rotate-y-180">
+              <div className="[grid-area:1/1] min-w-0 bg-[var(--color-paper)] p-6 md:p-8 rounded-xl border border-[var(--color-accent)]/30 flex flex-col justify-between backface-hidden rotate-y-180">
                 <div className="text-xs text-[var(--color-accent)] font-bold  ">Respuesta</div>
-                <div className="text-base md:text-lg font-semibold text-[var(--color-ink)] text-center py-6 leading-relaxed whitespace-pre-line">
-                  {dueCards[currentIndex].back}
+                <div className={`${dueCards[currentIndex].back.length > LONG_CARD_CHARS ? 'text-sm md:text-base' : 'text-base md:text-lg font-semibold text-center'} text-[var(--color-ink)] py-6 leading-relaxed whitespace-pre-line`}>
+                  {dueCards[currentIndex].back.replace('**Explicación:**', 'Explicación:')}
                 </div>
                 <div className="text-center text-xs text-zinc-500 font-semibold">
                   Evalúa tu recuerdo
