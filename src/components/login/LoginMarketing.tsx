@@ -39,7 +39,7 @@ export default function LoginMarketing() {
         {/* Free badge */}
         <div className="text-left space-y-3 mb-8">
           <p className="text-xs text-[var(--color-ink-muted)]">Gratis, sin pago y sin publicidad.</p>
-          <h1 className="font-serif text-4xl sm:text-5xl text-[var(--color-ink)] leading-tight">
+          <h1 className="font-display text-4xl sm:text-5xl text-[var(--color-ink)] leading-tight">
             Prepara tu oposición <span className="text-[var(--color-accent)]">TAI AGE</span> sin gastar un euro
           </h1>
           <p className="text-[var(--color-ink-muted)] text-sm sm:text-base max-w-lg leading-relaxed">

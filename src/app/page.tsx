@@ -117,19 +117,19 @@ export default function Home() {
       <dl className="grid grid-cols-2 lg:grid-cols-4 border-y border-[var(--color-rule)]">
         <div className="py-5 px-1 lg:px-6 lg:border-l lg:border-[var(--color-rule)] lg:first:border-l-0">
           <dt className="text-xs text-[var(--color-ink-muted)]">Temas completados</dt>
-          <dd className="mt-1 font-serif text-3xl text-[var(--color-ink)]">{stats.completedTopics} / {totalTopics}</dd>
+          <dd className="mt-1 font-display font-bold text-3xl text-[var(--color-ink)]">{stats.completedTopics} / {totalTopics}</dd>
         </div>
         <div className="py-5 px-1 lg:px-6 lg:border-l lg:border-[var(--color-rule)]">
           <dt className="text-xs text-[var(--color-ink-muted)]">Preguntas</dt>
-          <dd className="mt-1 font-serif text-3xl text-[var(--color-ink)]">{formatCount(totalQuestions)}</dd>
+          <dd className="mt-1 font-display font-bold text-3xl text-[var(--color-ink)]">{formatCount(totalQuestions)}</dd>
         </div>
         <div className="py-5 px-1 lg:px-6 lg:border-l lg:border-[var(--color-rule)]">
           <dt className="text-xs text-[var(--color-ink-muted)]">Tests realizados</dt>
-          <dd className="mt-1 font-serif text-3xl text-[var(--color-ink)]">{stats.testsTaken}</dd>
+          <dd className="mt-1 font-display font-bold text-3xl text-[var(--color-ink)]">{stats.testsTaken}</dd>
         </div>
         <div className="py-5 px-1 lg:px-6 lg:border-l lg:border-[var(--color-rule)]">
           <dt className="text-xs text-[var(--color-ink-muted)]">Acierto medio</dt>
-          <dd className="mt-1 font-serif text-3xl text-[var(--color-ink)]">{stats.averageScore}%</dd>
+          <dd className="mt-1 font-display font-bold text-3xl text-[var(--color-ink)]">{stats.averageScore}%</dd>
         </div>
       </dl>
 
@@ -155,7 +155,7 @@ export default function Home() {
         <ol className="divide-y divide-[var(--color-rule)] border-y border-[var(--color-rule)]">
           {blocks.map((b, i) => (
             <li key={b.id} className="grid grid-cols-[2.5rem_1fr] gap-x-4 py-5 md:grid-cols-[3rem_1fr_auto] md:items-start">
-              <span className="font-serif text-2xl text-[var(--color-ink-muted)]">{ROMAN_NUMERALS[i]}</span>
+              <span className="font-display font-bold text-2xl text-[var(--color-ink-muted)]">{ROMAN_NUMERALS[i]}</span>
               <div className="space-y-1">
                 <h3 className="font-semibold text-[var(--color-ink)]">{b.title}</h3>
                 <p className="text-sm text-[var(--color-ink-muted)]">{b.description} · {b.count} temas</p>

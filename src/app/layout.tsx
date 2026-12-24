@@ -10,20 +10,19 @@ import localFont from 'next/font/local';
 import './globals.css';
 
 // Fuentes auto-hospedadas (src/fonts): evita depender de fonts.googleapis en el build
-// `newsreader` = títulos, `plex` = interfaz (variables CSS en globals.css)
-const newsreader = localFont({
-  src: '../fonts/newsreader-latin.woff2',
-  weight: '200 800',
-  variable: '--font-newsreader',
+// `outfit` = títulos, `workSans` = interfaz y lectura (variables CSS en globals.css)
+const outfit = localFont({
+  src: '../fonts/outfit-700.woff2',
+  weight: '700',
+  variable: '--font-outfit',
   display: 'swap',
 });
-const plex = localFont({
+const workSans = localFont({
   src: [
-    { path: '../fonts/plex-400.woff2', weight: '400', style: 'normal' },
-    { path: '../fonts/plex-500.woff2', weight: '500', style: 'normal' },
-    { path: '../fonts/plex-600.woff2', weight: '600', style: 'normal' },
+    { path: '../fonts/worksans-400.woff2', weight: '400', style: 'normal' },
+    { path: '../fonts/worksans-700.woff2', weight: '700', style: 'normal' },
   ],
-  variable: '--font-plex',
+  variable: '--font-worksans',
   display: 'swap',
 });
 
@@ -91,7 +90,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es" className={`light ${newsreader.variable} ${plex.variable}`}>
+    <html lang="es" className={`light ${outfit.variable} ${workSans.variable}`}>
       <head>
         <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
       </head>
