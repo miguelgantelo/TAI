@@ -1,3 +1,10 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Política de Privacidad',
+  alternates: { canonical: '/privacidad' },
+};
+
 export default function PrivacyPage() {
   return (
     <div className="max-w-4xl mx-auto py-12 px-4">

@@ -1,9 +1,12 @@
 import { NextResponse, type NextRequest } from 'next/server';
 
+// Textos legales: el banner de cookies los enlaza y deben leerse sin sesión
+const LEGAL_PATHS = ['/privacidad', '/terminos'];
+
 export default async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
-  if (pathname.startsWith('/login') || pathname.startsWith('/donate') || pathname.startsWith('/api/') || pathname.startsWith('/_next/')) {
+  if (pathname.startsWith('/login') || pathname.startsWith('/donate') || pathname.startsWith('/api/') || pathname.startsWith('/_next/') || LEGAL_PATHS.includes(pathname)) {
     return NextResponse.next();
   }
 

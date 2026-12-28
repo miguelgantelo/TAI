@@ -1,3 +1,10 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Términos de Uso',
+  alternates: { canonical: '/terminos' },
+};
+
 export default function TermsPage() {
   return (
     <div className="max-w-4xl mx-auto py-12 px-4">
