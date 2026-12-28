@@ -1,23 +1,26 @@
 'use client';
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import { CONSENT_ACCEPTED, COOKIE_CONSENT_EVENT, COOKIE_CONSENT_KEY } from './AnalyticsGate';
+
+type Consent = typeof CONSENT_ACCEPTED | 'reject';
 
 export default function CookieBanner() {
-  const [consent, setConsent] = useState<'accept' | 'reject' | null>(null);
+  const [consent, setConsent] = useState<Consent | null>(null);
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
     setMounted(true);
-    const stored = localStorage.getItem('cookie-consent');
-    if (stored) setConsent(stored as 'accept' | 'reject');
+    const stored = localStorage.getItem(COOKIE_CONSENT_KEY);
+    if (stored === CONSENT_ACCEPTED || stored === 'reject') setConsent(stored);
   }, []);
 
   if (!mounted || consent) return null;
 
-  const saveConsent = (value: 'accept' | 'reject') => {
+  const saveConsent = (value: Consent) => {
     setConsent(value);
-    localStorage.setItem('cookie-consent', value);
-    window.dispatchEvent(new Event('cookie-consent-change'));
+    localStorage.setItem(COOKIE_CONSENT_KEY, value);
+    window.dispatchEvent(new Event(COOKIE_CONSENT_EVENT));
   };
 
   return (
@@ -25,7 +28,7 @@ export default function CookieBanner() {
       <div className="max-w-6xl mx-auto px-4 py-4 md:py-3">
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 md:gap-6 text-sm">
           <p className="text-zinc-700">
-            Utilizamos cookies y análisis (Vercel Analytics) para mejorar tu experiencia.{' '}
+            Si aceptas, usamos Google Analytics (con cookies) y Vercel Analytics para medir el uso de la web y mejorarla.{' '}
             <Link href="/privacidad" className="text-[var(--color-accent)] hover:underline">
               Política de privacidad
             </Link>
@@ -38,7 +41,7 @@ export default function CookieBanner() {
               Rechazar
             </button>
             <button
-              onClick={() => saveConsent('accept')}
+              onClick={() => saveConsent(CONSENT_ACCEPTED)}
               className="px-4 py-2 rounded-lg bg-[var(--color-accent)] hover:bg-[var(--color-accent-hover)] text-white font-medium transition-colors text-xs"
             >
               Aceptar

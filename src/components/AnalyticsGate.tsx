@@ -5,13 +5,15 @@ import { Analytics } from '@vercel/analytics/next';
 
 export const COOKIE_CONSENT_KEY = 'cookie-consent';
 export const COOKIE_CONSENT_EVENT = 'cookie-consent-change';
+// v2: el aviso nombra Google Analytics. El 'accept' antiguo no lo cubría y se vuelve a preguntar
+export const CONSENT_ACCEPTED = 'accept-v2';
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 
 export default function AnalyticsGate() {
   const [allowed, setAllowed] = useState(false);
 
   useEffect(() => {
-    const sync = () => setAllowed(localStorage.getItem(COOKIE_CONSENT_KEY) === 'accept');
+    const sync = () => setAllowed(localStorage.getItem(COOKIE_CONSENT_KEY) === CONSENT_ACCEPTED);
     sync();
     window.addEventListener(COOKIE_CONSENT_EVENT, sync);
     return () => window.removeEventListener(COOKIE_CONSENT_EVENT, sync);
