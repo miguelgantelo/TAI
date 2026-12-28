@@ -16,6 +16,7 @@ export async function POST(req: NextRequest) {
       );
     }
 
+    const appUrl = process.env.NEXT_PUBLIC_APP_URL?.replace(/\/$/, '');
     const session = await stripe.checkout.sessions.create({
       line_items: [
         {
@@ -30,8 +31,8 @@ export async function POST(req: NextRequest) {
         },
       ],
       mode: 'payment',
-      success_url: `${process.env.NEXT_PUBLIC_APP_URL}/donate?status=success`,
-      cancel_url: `${process.env.NEXT_PUBLIC_APP_URL}/donate?status=canceled`,
+      success_url: `${appUrl}/donate?status=success`,
+      cancel_url: `${appUrl}/donate?status=canceled`,
     });
 
     return NextResponse.json({ sessionId: session.id });

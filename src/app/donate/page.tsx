@@ -4,6 +4,7 @@ import DonateWidget from '@/components/DonateWidget';
 export const metadata = {
   title: 'Donar - TAI Oposición',
   description: 'Apoya nuestro proyecto con una donación. Ayúdanos a mantener la plataforma gratuita.',
+  alternates: { canonical: '/donate' },
 };
 
 export default function DonatePage() {
